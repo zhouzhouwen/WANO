@@ -1,0 +1,19 @@
+series,statistic,sensor_set,rho_seed0_r,rho_three_seed_r,n_band_changed,n_N_changed,n_flows,n_sensor_resamples
+original sensors,value,,-0.89408867,-0.9039408867,,,29,
+Sobol sensor set,value,1,-0.8650246305,-0.8610837438,3,8,29,
+Sobol sensor set,value,2,-0.8768472906,-0.8802955665,0,6,29,
+Sobol sensor set,value,3,-0.8679802956,-0.8802955665,1,7,29,
+Sobol sensor set,value,4,-0.8807881773,-0.8866995074,3,8,29,
+Sobol sensor set,value,5,-0.8753694581,-0.8812807882,1,6,29,
+Sobol sensor set,value,6,-0.8679802956,-0.8783251232,3,7,29,
+Sobol sensor set,value,7,-0.8753694581,-0.8866995074,3,6,29,
+Sobol sensor set,value,8,-0.8467980296,-0.8487684729,2,10,29,
+Sobol sensor set,value,9,-0.8551724138,-0.8571428571,4,8,29,
+Sobol sensor set,value,10,-0.8822660099,-0.8871921182,3,7,29,
+sensor resamples,minimum,,-0.9118226601,-0.9246305419,,,29,2000
+sensor resamples,percentile 2.5,,-0.9024630542,-0.9123152709,,,29,2000
+sensor resamples,percentile 25,,-0.8857142857,-0.8942118227,,,29,2000
+sensor resamples,median,,-0.875862069,-0.8827586207,,,29,2000
+sensor resamples,percentile 75,,-0.8541871921,-0.8561576355,,,29,2000
+sensor resamples,percentile 97.5,,-0.8068965517,-0.797044335,,,29,2000
+sensor resamples,maximum,,-0.7837438424,-0.7748768473,,,29,2000

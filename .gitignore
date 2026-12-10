@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# outputs of the scripts: weights and training logs, evaluation references, run files, logs and figures
+/runs/
+/cache/
+/results/
+/logs/
+/figures/
+
+# the DNS data, downloaded or regenerated (data/README.md)
+/data/dns/
+
+# editors and operating systems
+.idea/
+.vscode/
+.DS_Store

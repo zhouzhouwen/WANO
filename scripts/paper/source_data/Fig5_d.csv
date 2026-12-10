@@ -1,0 +1,71 @@
+row_type,network,flow,family,dim,sigma1,n_flows,n_pairs,ratio_wano_over_network,ci95_lo,ci95_hi,reduction,flows_lower,W_wano,T,L_wano,wilcoxon_P,gpu_time_over_wano,gpu_min_over_flows,gpu_max_over_flows,network_detail
+pooled,single network (equal GPU time),,,,,13,185,0.4375502,0.3139092713,0.6010184253,0.5624498,12,12,1,0,0.00048828125,1.081081081,1.081081081,1.081081081,
+pooled,width 512,,,,,13,185,0.5220040561,0.3695453468,0.6900910532,0.4779959439,12,11,2,0,0.00048828125,3.377910198,3.188747227,3.377910198,
+pooled,best single network,,,,,13,185,0.6285814483,0.4584276378,0.8298457216,0.3714185517,11,10,2,1,0.006103515625,10.5220529,0.9009009009,11.6166989,
+pooled,equal parameters,,,,,13,185,0.589269014,0.4085204806,0.7940585944,0.410730986,12,12,0,1,0.004638671875,11.06968079,7.152298085,11.6166989,
+pooled,dense collocation,,,,,13,185,0.569518723,0.4380248459,0.7253316325,0.430481277,12,12,0,1,0.00048828125,24.45302445,15.44401544,30.88803089,
+flow,single network (equal GPU time),P5,P,3,1.829046593,,15,0.9590629331,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),I6,I,3,1.216720358,,15,0.6045723091,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),I7,I,3,1.595813705,,15,0.6663359421,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),T1,T,2,1.721376039,,15,0.6298211229,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),T2,T,2,3.425498964,,15,0.2376646558,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),T3,T,3,3.695431064,,15,0.5330779043,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),T4,T,2,3.983822437,,15,0.1919619242,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),T5,T,2,4.062885402,,15,0.1965097608,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),T6,T,3,4.614221323,,15,0.2916086552,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),S6,S,2,1.914249383,,10,0.1674268704,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),O3,O,2,1.386860978,,15,1.012836083,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),O4,O,2,1.795545167,,10,0.4533791728,,,,,,,,,1.081081081,,,
+flow,single network (equal GPU time),O5,O,2,2.219784714,,15,0.6070897323,,,,,,,,,1.081081081,,,
+flow,width 512,P5,P,3,1.829046593,,15,0.9851812589,,,,,,,,,3.188747227,,,
+flow,width 512,I6,I,3,1.216720358,,15,0.6352213069,,,,,,,,,3.188747227,,,
+flow,width 512,I7,I,3,1.595813705,,15,1.009517922,,,,,,,,,3.188747227,,,
+flow,width 512,T1,T,2,1.721376039,,15,0.6239877819,,,,,,,,,3.377910198,,,
+flow,width 512,T2,T,2,3.425498964,,15,0.2854786467,,,,,,,,,3.377910198,,,
+flow,width 512,T3,T,3,3.695431064,,15,0.8244360082,,,,,,,,,3.188747227,,,
+flow,width 512,T4,T,2,3.983822437,,15,0.4671011251,,,,,,,,,3.377910198,,,
+flow,width 512,T5,T,2,4.062885402,,15,0.2932916106,,,,,,,,,3.377910198,,,
+flow,width 512,T6,T,3,4.614221323,,15,0.4985777881,,,,,,,,,3.188747227,,,
+flow,width 512,S6,S,2,1.914249383,,10,0.07054471915,,,,,,,,,3.377910198,,,
+flow,width 512,O3,O,2,1.386860978,,15,0.6975437794,,,,,,,,,3.377910198,,,
+flow,width 512,O4,O,2,1.795545167,,10,0.4747704132,,,,,,,,,3.377910198,,,
+flow,width 512,O5,O,2,2.219784714,,15,0.7175775954,,,,,,,,,3.377910198,,,
+flow,best single network,P5,P,3,1.829046593,,15,0.9851812589,,,,,,,,,3.188747227,,,width 512
+flow,best single network,I6,I,3,1.216720358,,15,0.6487220015,,,,,,,,,7.152298085,,,equal parameters
+flow,best single network,I7,I,3,1.595813705,,15,1.009517922,,,,,,,,,3.188747227,,,width 512
+flow,best single network,T1,T,2,1.721376039,,15,0.6239877819,,,,,,,,,3.377910198,,,width 512
+flow,best single network,T2,T,2,3.425498964,,15,0.3163421473,,,,,,,,,11.6166989,,,equal parameters
+flow,best single network,T3,T,3,3.695431064,,15,0.8831930674,,,,,,,,,11.46437994,,,equal parameters
+flow,best single network,T4,T,2,3.983822437,,15,0.5413225816,,,,,,,,,11.6166989,,,equal parameters
+flow,best single network,T5,T,2,4.062885402,,15,0.3901284868,,,,,,,,,11.6166989,,,equal parameters
+flow,best single network,T6,T,3,4.614221323,,15,0.6608368226,,,,,,,,,11.46437994,,,equal parameters
+flow,best single network,S6,S,2,1.914249383,,10,0.1171735293,,,,,,,,,0.9009009009,,,width 192
+flow,best single network,O3,O,2,1.386860978,,15,1.574605134,,,,,,,,,8.354671063,,,equal parameters
+flow,best single network,O4,O,2,1.795545167,,10,0.5759523435,,,,,,,,,10.5220529,,,equal parameters
+flow,best single network,O5,O,2,2.219784714,,15,0.7955018997,,,,,,,,,11.6166989,,,equal parameters
+flow,equal parameters,P5,P,3,1.829046593,,15,0.8050702485,,,,,,,,,10.37279564,,,width 1161
+flow,equal parameters,I6,I,3,1.216720358,,15,0.6487220015,,,,,,,,,7.152298085,,,width 928
+flow,equal parameters,I7,I,3,1.595813705,,15,0.9421869985,,,,,,,,,9.300921909,,,width 1089
+flow,equal parameters,T1,T,2,1.721376039,,15,0.5382466028,,,,,,,,,9.990629838,,,width 1098
+flow,equal parameters,T2,T,2,3.425498964,,15,0.3163421473,,,,,,,,,11.6166989,,,width 1199
+flow,equal parameters,T3,T,3,3.695431064,,15,0.8831930674,,,,,,,,,11.46437994,,,width 1230
+flow,equal parameters,T4,T,2,3.983822437,,15,0.5413225816,,,,,,,,,11.6166989,,,width 1199
+flow,equal parameters,T5,T,2,4.062885402,,15,0.3901284868,,,,,,,,,11.6166989,,,width 1199
+flow,equal parameters,T6,T,3,4.614221323,,15,0.6608368226,,,,,,,,,11.46437994,,,width 1230
+flow,equal parameters,S6,S,2,1.914249383,,10,0.06648496925,,,,,,,,,11.06968079,,,width 1166
+flow,equal parameters,O3,O,2,1.386860978,,15,1.574605134,,,,,,,,,8.354671063,,,width 986
+flow,equal parameters,O4,O,2,1.795545167,,10,0.5759523435,,,,,,,,,10.5220529,,,width 1132
+flow,equal parameters,O5,O,2,2.219784714,,15,0.7955018997,,,,,,,,,11.6166989,,,width 1199
+flow,dense collocation,P5,P,3,1.829046593,,15,0.8912914469,,,,,,,,,21.62162162,,,16 x the points per step
+flow,dense collocation,I6,I,3,1.216720358,,15,1.102801641,,,,,,,,,22.97297297,,,17 x the points per step
+flow,dense collocation,I7,I,3,1.595813705,,15,0.713112945,,,,,,,,,29.72972973,,,22 x the points per step
+flow,dense collocation,T1,T,2,1.721376039,,15,0.7603223931,,,,,,,,,19.30501931,,,15 x the points per step
+flow,dense collocation,T2,T,2,3.425498964,,15,0.349373382,,,,,,,,,28.31402831,,,22 x the points per step
+flow,dense collocation,T3,T,3,3.695431064,,15,0.7683907135,,,,,,,,,28.37837838,,,21 x the points per step
+flow,dense collocation,T4,T,2,3.983822437,,15,0.4334572427,,,,,,,,,21.87902188,,,17 x the points per step
+flow,dense collocation,T5,T,2,4.062885402,,15,0.2883954668,,,,,,,,,23.16602317,,,18 x the points per step
+flow,dense collocation,T6,T,3,4.614221323,,15,0.4104950996,,,,,,,,,25.67567568,,,19 x the points per step
+flow,dense collocation,S6,S,2,1.914249383,,10,0.1824433476,,,,,,,,,27.02702703,,,21 x the points per step
+flow,dense collocation,O3,O,2,1.386860978,,15,0.8506626572,,,,,,,,,15.44401544,,,12 x the points per step
+flow,dense collocation,O4,O,2,1.795545167,,10,0.6916807608,,,,,,,,,24.45302445,,,19 x the points per step
+flow,dense collocation,O5,O,2,2.219784714,,15,0.6142771849,,,,,,,,,30.88803089,,,24 x the points per step

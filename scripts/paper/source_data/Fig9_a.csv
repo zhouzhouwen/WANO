@@ -1,0 +1,12 @@
+quantity,value,unit,source
+branch hidden layers,3,,WANO_release/wano/model.py (Branch)
+branch width,64,,WANO_release/wano/model.py (OperatorNet)
+Gaussian projections of the Fourier features,128,,WANO_release/wano/model.py (FourierFeatures)
+gated residual blocks,2,,WANO_release/wano/model.py (OperatorNet)
+trunk width,192,,WANO_release/wano/model.py (OperatorNet)
+branch and trunk outputs per field,128,,WANO_release/wano/model.py (OperatorNet.latent)
+parameters in 2D,510918,,"WANO_release/wano/model.py (OperatorNet.n_params, 4 fields)"
+parameters in 3D,543943,,"WANO_release/wano/model.py (OperatorNet.n_params, 5 fields)"
+training Re (sensor data),4,,WANO_release/wano/sampling.py (train_re)
+residual Re,26,,WANO_release/wano/sampling.py (re_levels)
+causal time bins,32,,WANO_release/wano/trainer.py (TrainConfig causal_bins)

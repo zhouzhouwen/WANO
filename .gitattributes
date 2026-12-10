@@ -1,0 +1,9 @@
+# Code, tables and small data files only: the largest file in git is a 16 MB gzipped table of
+# scripts/paper/source_data, so the repository needs no Git LFS.
+* text=auto eol=lf
+*.npz binary
+*.npy binary
+*.pt  binary
+*.png binary
+*.pdf binary
+*.gz  binary

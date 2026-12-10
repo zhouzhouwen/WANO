@@ -1,0 +1,661 @@
+element,flow,Re,field,method,learning_rate,seed,steps,t,value
+error_curve,I6,200,velocity,WANO,0.002,0,36000,0,0
+error_curve,I6,200,velocity,WANO,0.002,0,36000,0.4,0.003978345077
+error_curve,I6,200,velocity,WANO,0.002,0,36000,0.8,0.00617690431
+error_curve,I6,200,velocity,WANO,0.002,0,36000,1.2,0.008031510748
+error_curve,I6,200,velocity,WANO,0.002,0,36000,1.6,0.009583679028
+error_curve,I6,200,velocity,WANO,0.002,0,36000,2,0.01087012887
+error_curve,I6,200,velocity,WANO,0.002,0,36000,2.4,0.01206239685
+error_curve,I6,200,velocity,WANO,0.002,0,36000,2.8,0.01337361429
+error_curve,I6,200,velocity,WANO,0.002,0,36000,3.2,0.01496331207
+error_curve,I6,200,velocity,WANO,0.002,0,36000,3.6,0.01776946709
+error_curve,I6,200,velocity,WANO,0.002,0,36000,4,0.01165462751
+error_curve,I6,200,velocity,WANO,0.002,0,36000,4.4,0.00855107978
+error_curve,I6,200,velocity,WANO,0.002,0,36000,4.8,0.00927270297
+error_curve,I6,200,velocity,WANO,0.002,0,36000,5.2,0.0121506229
+error_curve,I6,200,velocity,WANO,0.002,0,36000,5.6,0.015150127
+error_curve,I6,200,velocity,WANO,0.002,0,36000,6,0.01952507719
+error_curve,I6,200,velocity,WANO,0.002,0,36000,6.4,0.01880201139
+error_curve,I6,200,velocity,WANO,0.002,0,36000,6.8,0.01789682172
+error_curve,I6,200,velocity,WANO,0.002,0,36000,7.2,0.01740695909
+error_curve,I6,200,velocity,WANO,0.002,0,36000,7.6,0.01721999981
+error_curve,I6,200,velocity,WANO,0.002,0,36000,8,0.01715553738
+error_curve,I6,200,velocity,WANO,0.002,0,36000,8.4,0.01705641299
+error_curve,I6,200,velocity,WANO,0.002,0,36000,8.8,0.01687699556
+error_curve,I6,200,velocity,WANO,0.002,0,36000,9.2,0.01670686714
+error_curve,I6,200,velocity,WANO,0.002,0,36000,9.6,0.01668014936
+error_curve,I6,200,velocity,WANO,0.002,0,36000,10,0.01677232422
+error_curve,I6,200,velocity,WANO,0.002,0,36000,10.4,0.01679596491
+error_curve,I6,200,velocity,WANO,0.002,0,36000,10.8,0.01664296724
+error_curve,I6,200,velocity,WANO,0.002,0,36000,11.2,0.01642657444
+error_curve,I6,200,velocity,WANO,0.002,0,36000,11.6,0.01611803286
+error_curve,I6,200,velocity,WANO,0.002,0,36000,12,0.01574465632
+error_curve,I6,200,velocity,WANO,0.002,0,36000,12.4,0.0157273449
+error_curve,I6,200,velocity,WANO,0.002,0,36000,12.8,0.01585190371
+error_curve,I6,200,velocity,WANO,0.002,0,36000,13.2,0.01600129716
+error_curve,I6,200,velocity,WANO,0.002,0,36000,13.6,0.01610583812
+error_curve,I6,200,velocity,WANO,0.002,0,36000,14,0.0161461886
+error_curve,I6,200,velocity,WANO,0.002,0,36000,14.4,0.01617244445
+error_curve,I6,200,velocity,WANO,0.002,0,36000,14.8,0.01624346897
+error_curve,I6,200,velocity,WANO,0.002,0,36000,15.2,0.01636982709
+error_curve,I6,200,velocity,WANO,0.002,0,36000,15.6,0.01654474996
+error_curve,I6,200,velocity,WANO,0.002,0,36000,16,0.01679164357
+error_curve,I6,200,velocity,WANO,0.002,0,36000,16.4,0.01730635576
+error_curve,I6,200,velocity,WANO,0.002,0,36000,16.8,0.01867557131
+error_curve,I6,200,velocity,WANO,0.002,0,36000,17.2,0.01818440109
+error_curve,I6,200,velocity,WANO,0.002,0,36000,17.6,0.01881306432
+error_curve,I6,200,velocity,WANO,0.002,0,36000,18,0.0194828026
+error_curve,I6,200,velocity,WANO,0.002,0,36000,18.4,0.02018327825
+error_curve,I6,200,velocity,WANO,0.002,0,36000,18.8,0.02100348845
+error_curve,I6,200,velocity,WANO,0.002,0,36000,19.2,0.02159190737
+error_curve,I6,200,velocity,WANO,0.002,0,36000,19.6,0.02146812528
+error_curve,I6,200,velocity,WANO,0.002,0,36000,20,0.02148547769
+error_curve,I6,200,velocity,WANO,0.002,0,36000,20.4,0.02165752649
+error_curve,I6,200,velocity,WANO,0.002,0,36000,20.8,0.02188025415
+error_curve,I6,200,velocity,WANO,0.002,0,36000,21.2,0.02207068913
+error_curve,I6,200,velocity,WANO,0.002,0,36000,21.6,0.02218856663
+error_curve,I6,200,velocity,WANO,0.002,0,36000,22,0.02223026752
+error_curve,I6,200,velocity,WANO,0.002,0,36000,22.4,0.02220700495
+error_curve,I6,200,velocity,WANO,0.002,0,36000,22.8,0.02214332484
+error_curve,I6,200,velocity,WANO,0.002,0,36000,23.2,0.02208561264
+error_curve,I6,200,velocity,WANO,0.002,0,36000,23.6,0.02209403366
+error_curve,I6,200,velocity,WANO,0.002,0,36000,24,0.02223497257
+error_curve,I6,200,velocity,WANO,0.002,0,36000,24.4,0.02225618623
+error_curve,I6,200,velocity,WANO,0.002,0,36000,24.8,0.02230411954
+error_curve,I6,200,velocity,WANO,0.002,0,36000,25.2,0.02245754749
+error_curve,I6,200,velocity,WANO,0.002,0,36000,25.6,0.022659095
+error_curve,I6,200,velocity,WANO,0.002,0,36000,26,0.02287738957
+error_curve,I6,200,velocity,WANO,0.002,0,36000,26.4,0.02307549305
+error_curve,I6,200,velocity,WANO,0.002,0,36000,26.8,0.02323053591
+error_curve,I6,200,velocity,WANO,0.002,0,36000,27.2,0.02336815558
+error_curve,I6,200,velocity,WANO,0.002,0,36000,27.6,0.02354490943
+error_curve,I6,200,velocity,WANO,0.002,0,36000,28,0.02378586866
+error_curve,I6,200,velocity,WANO,0.002,0,36000,28.4,0.02407486364
+error_curve,I6,200,velocity,WANO,0.002,0,36000,28.8,0.02441138774
+error_curve,I6,200,velocity,WANO,0.002,0,36000,29.2,0.0249417033
+error_curve,I6,200,velocity,WANO,0.002,0,36000,29.6,0.02541811764
+error_curve,I6,200,velocity,WANO,0.002,0,36000,30,0.03079347126
+error_curve,I6,200,velocity,WANO,0.002,0,36000,30.4,0.03544695303
+error_curve,I6,200,velocity,WANO,0.002,0,36000,30.8,0.0362784192
+error_curve,I6,200,velocity,WANO,0.002,0,36000,31.2,0.02093349956
+error_curve,I6,200,velocity,WANO,0.002,0,36000,31.6,0.02070181072
+error_curve,I6,200,velocity,WANO,0.002,0,36000,32,0.02071514167
+error_curve,I6,200,velocity,WANO,0.002,0,36000,32.4,0.02093216218
+error_curve,I6,200,velocity,WANO,0.002,0,36000,32.8,0.0212521553
+error_curve,I6,200,velocity,WANO,0.002,0,36000,33.2,0.02156676166
+error_curve,I6,200,velocity,WANO,0.002,0,36000,33.6,0.02178912796
+error_curve,I6,200,velocity,WANO,0.002,0,36000,34,0.02193646133
+error_curve,I6,200,velocity,WANO,0.002,0,36000,34.4,0.02217077836
+error_curve,I6,200,velocity,WANO,0.002,0,36000,34.8,0.02259041369
+error_curve,I6,200,velocity,WANO,0.002,0,36000,35.2,0.02303127758
+error_curve,I6,200,velocity,WANO,0.002,0,36000,35.6,0.02317557484
+error_curve,I6,200,velocity,WANO,0.002,0,36000,36,0.02288197912
+error_curve,I6,200,velocity,WANO,0.002,0,36000,36.4,0.02278603427
+error_curve,I6,200,velocity,WANO,0.002,0,36000,36.8,0.02272564732
+error_curve,I6,200,velocity,WANO,0.002,0,36000,37.2,0.02263332717
+error_curve,I6,200,velocity,WANO,0.002,0,36000,37.6,0.0225425344
+error_curve,I6,200,velocity,WANO,0.002,0,36000,38,0.02251414396
+error_curve,I6,200,velocity,WANO,0.002,0,36000,38.4,0.02259372547
+error_curve,I6,200,velocity,WANO,0.002,0,36000,38.8,0.0227148775
+error_curve,I6,200,velocity,WANO,0.002,0,36000,39.2,0.02293103002
+error_curve,I6,200,velocity,WANO,0.002,0,36000,39.6,0.02335233241
+error_curve,I6,200,velocity,WANO,0.002,0,36000,40,0.02413194627
+error_at_instant,I6,200,velocity,WANO,0.002,0,36000,5.6,0.015150127
+error_at_instant,I6,200,velocity,WANO,0.002,0,36000,18,0.0194828026
+error_at_instant,I6,200,velocity,WANO,0.002,0,36000,30.4,0.03544695303
+error_at_instant,I6,200,velocity,WANO,0.002,0,36000,40,0.02413194627
+error_curve,I6,200,p,WANO,0.002,0,36000,0,0
+error_curve,I6,200,p,WANO,0.002,0,36000,0.4,0.007058697287
+error_curve,I6,200,p,WANO,0.002,0,36000,0.8,0.009478521533
+error_curve,I6,200,p,WANO,0.002,0,36000,1.2,0.009984633885
+error_curve,I6,200,p,WANO,0.002,0,36000,1.6,0.0103501007
+error_curve,I6,200,p,WANO,0.002,0,36000,2,0.01120833866
+error_curve,I6,200,p,WANO,0.002,0,36000,2.4,0.01261496916
+error_curve,I6,200,p,WANO,0.002,0,36000,2.8,0.0141105717
+error_curve,I6,200,p,WANO,0.002,0,36000,3.2,0.01617799699
+error_curve,I6,200,p,WANO,0.002,0,36000,3.6,0.02730009332
+error_curve,I6,200,p,WANO,0.002,0,36000,4,0.02078238316
+error_curve,I6,200,p,WANO,0.002,0,36000,4.4,0.01047764998
+error_curve,I6,200,p,WANO,0.002,0,36000,4.8,0.009864605032
+error_curve,I6,200,p,WANO,0.002,0,36000,5.2,0.01761020347
+error_curve,I6,200,p,WANO,0.002,0,36000,5.6,0.01657095365
+error_curve,I6,200,p,WANO,0.002,0,36000,6,0.05041583255
+error_curve,I6,200,p,WANO,0.002,0,36000,6.4,0.01544875652
+error_curve,I6,200,p,WANO,0.002,0,36000,6.8,0.01376204938
+error_curve,I6,200,p,WANO,0.002,0,36000,7.2,0.01423334517
+error_curve,I6,200,p,WANO,0.002,0,36000,7.6,0.01496822108
+error_curve,I6,200,p,WANO,0.002,0,36000,8,0.01527818758
+error_curve,I6,200,p,WANO,0.002,0,36000,8.4,0.01530665718
+error_curve,I6,200,p,WANO,0.002,0,36000,8.8,0.01542828884
+error_curve,I6,200,p,WANO,0.002,0,36000,9.2,0.01571346261
+error_curve,I6,200,p,WANO,0.002,0,36000,9.6,0.01605188847
+error_curve,I6,200,p,WANO,0.002,0,36000,10,0.01617829502
+error_curve,I6,200,p,WANO,0.002,0,36000,10.4,0.01614024118
+error_curve,I6,200,p,WANO,0.002,0,36000,10.8,0.01608456112
+error_curve,I6,200,p,WANO,0.002,0,36000,11.2,0.0158074908
+error_curve,I6,200,p,WANO,0.002,0,36000,11.6,0.01612912118
+error_curve,I6,200,p,WANO,0.002,0,36000,12,0.01405423693
+error_curve,I6,200,p,WANO,0.002,0,36000,12.4,0.01468851883
+error_curve,I6,200,p,WANO,0.002,0,36000,12.8,0.01549789961
+error_curve,I6,200,p,WANO,0.002,0,36000,13.2,0.0158526469
+error_curve,I6,200,p,WANO,0.002,0,36000,13.6,0.01589451544
+error_curve,I6,200,p,WANO,0.002,0,36000,14,0.01607199758
+error_curve,I6,200,p,WANO,0.002,0,36000,14.4,0.01653351448
+error_curve,I6,200,p,WANO,0.002,0,36000,14.8,0.01714760251
+error_curve,I6,200,p,WANO,0.002,0,36000,15.2,0.01760677807
+error_curve,I6,200,p,WANO,0.002,0,36000,15.6,0.01751359738
+error_curve,I6,200,p,WANO,0.002,0,36000,16,0.01711181365
+error_curve,I6,200,p,WANO,0.002,0,36000,16.4,0.01765248552
+error_curve,I6,200,p,WANO,0.002,0,36000,16.8,0.02102340199
+error_curve,I6,200,p,WANO,0.002,0,36000,17.2,0.02094710991
+error_curve,I6,200,p,WANO,0.002,0,36000,17.6,0.02656039409
+error_curve,I6,200,p,WANO,0.002,0,36000,18,0.0216120556
+error_curve,I6,200,p,WANO,0.002,0,36000,18.4,0.02223582193
+error_curve,I6,200,p,WANO,0.002,0,36000,18.8,0.02423268743
+error_curve,I6,200,p,WANO,0.002,0,36000,19.2,0.02570518106
+error_curve,I6,200,p,WANO,0.002,0,36000,19.6,0.02446705475
+error_curve,I6,200,p,WANO,0.002,0,36000,20,0.02488657087
+error_curve,I6,200,p,WANO,0.002,0,36000,20.4,0.02561585046
+error_curve,I6,200,p,WANO,0.002,0,36000,20.8,0.02612229064
+error_curve,I6,200,p,WANO,0.002,0,36000,21.2,0.02630374394
+error_curve,I6,200,p,WANO,0.002,0,36000,21.6,0.02628924325
+error_curve,I6,200,p,WANO,0.002,0,36000,22,0.02622814476
+error_curve,I6,200,p,WANO,0.002,0,36000,22.4,0.02615506575
+error_curve,I6,200,p,WANO,0.002,0,36000,22.8,0.02600921504
+error_curve,I6,200,p,WANO,0.002,0,36000,23.2,0.02573672682
+error_curve,I6,200,p,WANO,0.002,0,36000,23.6,0.02534165792
+error_curve,I6,200,p,WANO,0.002,0,36000,24,0.02493337356
+error_curve,I6,200,p,WANO,0.002,0,36000,24.4,0.02660106495
+error_curve,I6,200,p,WANO,0.002,0,36000,24.8,0.02575552836
+error_curve,I6,200,p,WANO,0.002,0,36000,25.2,0.02632721141
+error_curve,I6,200,p,WANO,0.002,0,36000,25.6,0.02704210393
+error_curve,I6,200,p,WANO,0.002,0,36000,26,0.02757234126
+error_curve,I6,200,p,WANO,0.002,0,36000,26.4,0.02762038074
+error_curve,I6,200,p,WANO,0.002,0,36000,26.8,0.02699301206
+error_curve,I6,200,p,WANO,0.002,0,36000,27.2,0.02572500147
+error_curve,I6,200,p,WANO,0.002,0,36000,27.6,0.02407570928
+error_curve,I6,200,p,WANO,0.002,0,36000,28,0.02253770083
+error_curve,I6,200,p,WANO,0.002,0,36000,28.4,0.02193123847
+error_curve,I6,200,p,WANO,0.002,0,36000,28.8,0.02318876609
+error_curve,I6,200,p,WANO,0.002,0,36000,29.2,0.028252149
+error_curve,I6,200,p,WANO,0.002,0,36000,29.6,0.02394066937
+error_curve,I6,200,p,WANO,0.002,0,36000,30,0.03004919179
+error_curve,I6,200,p,WANO,0.002,0,36000,30.4,0.04545852542
+error_curve,I6,200,p,WANO,0.002,0,36000,30.8,0.05072813481
+error_curve,I6,200,p,WANO,0.002,0,36000,31.2,0.02137714624
+error_curve,I6,200,p,WANO,0.002,0,36000,31.6,0.01937864721
+error_curve,I6,200,p,WANO,0.002,0,36000,32,0.01834743097
+error_curve,I6,200,p,WANO,0.002,0,36000,32.4,0.01777249016
+error_curve,I6,200,p,WANO,0.002,0,36000,32.8,0.01736935787
+error_curve,I6,200,p,WANO,0.002,0,36000,33.2,0.01707561128
+error_curve,I6,200,p,WANO,0.002,0,36000,33.6,0.01689225249
+error_curve,I6,200,p,WANO,0.002,0,36000,34,0.01686574891
+error_curve,I6,200,p,WANO,0.002,0,36000,34.4,0.01700934395
+error_curve,I6,200,p,WANO,0.002,0,36000,34.8,0.01701090112
+error_curve,I6,200,p,WANO,0.002,0,36000,35.2,0.01675459743
+error_curve,I6,200,p,WANO,0.002,0,36000,35.6,0.02113163471
+error_curve,I6,200,p,WANO,0.002,0,36000,36,0.01940657571
+error_curve,I6,200,p,WANO,0.002,0,36000,36.4,0.01847876236
+error_curve,I6,200,p,WANO,0.002,0,36000,36.8,0.01789232157
+error_curve,I6,200,p,WANO,0.002,0,36000,37.2,0.01742189005
+error_curve,I6,200,p,WANO,0.002,0,36000,37.6,0.01699061878
+error_curve,I6,200,p,WANO,0.002,0,36000,38,0.01660835184
+error_curve,I6,200,p,WANO,0.002,0,36000,38.4,0.01630889066
+error_curve,I6,200,p,WANO,0.002,0,36000,38.8,0.01621303521
+error_curve,I6,200,p,WANO,0.002,0,36000,39.2,0.01623330638
+error_curve,I6,200,p,WANO,0.002,0,36000,39.6,0.01642637886
+error_curve,I6,200,p,WANO,0.002,0,36000,40,0.01735200733
+error_at_instant,I6,200,p,WANO,0.002,0,36000,5.6,0.01657095365
+error_at_instant,I6,200,p,WANO,0.002,0,36000,18,0.0216120556
+error_at_instant,I6,200,p,WANO,0.002,0,36000,30.4,0.04545852542
+error_at_instant,I6,200,p,WANO,0.002,0,36000,40,0.01735200733
+error_curve,I6,200,th,WANO,0.002,0,36000,0,0
+error_curve,I6,200,th,WANO,0.002,0,36000,0.4,0.009455001913
+error_curve,I6,200,th,WANO,0.002,0,36000,0.8,0.01598498411
+error_curve,I6,200,th,WANO,0.002,0,36000,1.2,0.02120789513
+error_curve,I6,200,th,WANO,0.002,0,36000,1.6,0.02560343035
+error_curve,I6,200,th,WANO,0.002,0,36000,2,0.02960772254
+error_curve,I6,200,th,WANO,0.002,0,36000,2.4,0.03389861062
+error_curve,I6,200,th,WANO,0.002,0,36000,2.8,0.03865820169
+error_curve,I6,200,th,WANO,0.002,0,36000,3.2,0.04352101311
+error_curve,I6,200,th,WANO,0.002,0,36000,3.6,0.0499602817
+error_curve,I6,200,th,WANO,0.002,0,36000,4,0.03172050044
+error_curve,I6,200,th,WANO,0.002,0,36000,4.4,0.02379249223
+error_curve,I6,200,th,WANO,0.002,0,36000,4.8,0.02646989748
+error_curve,I6,200,th,WANO,0.002,0,36000,5.2,0.03022136539
+error_curve,I6,200,th,WANO,0.002,0,36000,5.6,0.03066563234
+error_curve,I6,200,th,WANO,0.002,0,36000,6,0.03501767293
+error_curve,I6,200,th,WANO,0.002,0,36000,6.4,0.03334578872
+error_curve,I6,200,th,WANO,0.002,0,36000,6.8,0.0309063755
+error_curve,I6,200,th,WANO,0.002,0,36000,7.2,0.02939793654
+error_curve,I6,200,th,WANO,0.002,0,36000,7.6,0.02842846327
+error_curve,I6,200,th,WANO,0.002,0,36000,8,0.02763281576
+error_curve,I6,200,th,WANO,0.002,0,36000,8.4,0.02699261717
+error_curve,I6,200,th,WANO,0.002,0,36000,8.8,0.0267475713
+error_curve,I6,200,th,WANO,0.002,0,36000,9.2,0.02689787559
+error_curve,I6,200,th,WANO,0.002,0,36000,9.6,0.02730293199
+error_curve,I6,200,th,WANO,0.002,0,36000,10,0.02787123434
+error_curve,I6,200,th,WANO,0.002,0,36000,10.4,0.02843601443
+error_curve,I6,200,th,WANO,0.002,0,36000,10.8,0.02886429429
+error_curve,I6,200,th,WANO,0.002,0,36000,11.2,0.02927006595
+error_curve,I6,200,th,WANO,0.002,0,36000,11.6,0.02980894223
+error_curve,I6,200,th,WANO,0.002,0,36000,12,0.03020188771
+error_curve,I6,200,th,WANO,0.002,0,36000,12.4,0.03040583804
+error_curve,I6,200,th,WANO,0.002,0,36000,12.8,0.03041768074
+error_curve,I6,200,th,WANO,0.002,0,36000,13.2,0.03042030334
+error_curve,I6,200,th,WANO,0.002,0,36000,13.6,0.03063040413
+error_curve,I6,200,th,WANO,0.002,0,36000,14,0.0311771296
+error_curve,I6,200,th,WANO,0.002,0,36000,14.4,0.03195352852
+error_curve,I6,200,th,WANO,0.002,0,36000,14.8,0.03280263767
+error_curve,I6,200,th,WANO,0.002,0,36000,15.2,0.03374516591
+error_curve,I6,200,th,WANO,0.002,0,36000,15.6,0.03488742933
+error_curve,I6,200,th,WANO,0.002,0,36000,16,0.0363166891
+error_curve,I6,200,th,WANO,0.002,0,36000,16.4,0.03798666224
+error_curve,I6,200,th,WANO,0.002,0,36000,16.8,0.0399899967
+error_curve,I6,200,th,WANO,0.002,0,36000,17.2,0.04032328725
+error_curve,I6,200,th,WANO,0.002,0,36000,17.6,0.04291385785
+error_curve,I6,200,th,WANO,0.002,0,36000,18,0.04765219614
+error_curve,I6,200,th,WANO,0.002,0,36000,18.4,0.04997318238
+error_curve,I6,200,th,WANO,0.002,0,36000,18.8,0.0520785749
+error_curve,I6,200,th,WANO,0.002,0,36000,19.2,0.05473816022
+error_curve,I6,200,th,WANO,0.002,0,36000,19.6,0.05407634377
+error_curve,I6,200,th,WANO,0.002,0,36000,20,0.05296926573
+error_curve,I6,200,th,WANO,0.002,0,36000,20.4,0.05183745921
+error_curve,I6,200,th,WANO,0.002,0,36000,20.8,0.05091744661
+error_curve,I6,200,th,WANO,0.002,0,36000,21.2,0.05033757165
+error_curve,I6,200,th,WANO,0.002,0,36000,21.6,0.05010242015
+error_curve,I6,200,th,WANO,0.002,0,36000,22,0.05020188168
+error_curve,I6,200,th,WANO,0.002,0,36000,22.4,0.05062996224
+error_curve,I6,200,th,WANO,0.002,0,36000,22.8,0.05132297054
+error_curve,I6,200,th,WANO,0.002,0,36000,23.2,0.05218374729
+error_curve,I6,200,th,WANO,0.002,0,36000,23.6,0.05313468724
+error_curve,I6,200,th,WANO,0.002,0,36000,24,0.05431175977
+error_curve,I6,200,th,WANO,0.002,0,36000,24.4,0.05652312562
+error_curve,I6,200,th,WANO,0.002,0,36000,24.8,0.05958700553
+error_curve,I6,200,th,WANO,0.002,0,36000,25.2,0.06261896342
+error_curve,I6,200,th,WANO,0.002,0,36000,25.6,0.06526014954
+error_curve,I6,200,th,WANO,0.002,0,36000,26,0.06738758087
+error_curve,I6,200,th,WANO,0.002,0,36000,26.4,0.06910544634
+error_curve,I6,200,th,WANO,0.002,0,36000,26.8,0.07060525566
+error_curve,I6,200,th,WANO,0.002,0,36000,27.2,0.07216469198
+error_curve,I6,200,th,WANO,0.002,0,36000,27.6,0.07415005565
+error_curve,I6,200,th,WANO,0.002,0,36000,28,0.076859653
+error_curve,I6,200,th,WANO,0.002,0,36000,28.4,0.08051881194
+error_curve,I6,200,th,WANO,0.002,0,36000,28.8,0.08542088419
+error_curve,I6,200,th,WANO,0.002,0,36000,29.2,0.09126517177
+error_curve,I6,200,th,WANO,0.002,0,36000,29.6,0.09334938973
+error_curve,I6,200,th,WANO,0.002,0,36000,30,0.1257637143
+error_curve,I6,200,th,WANO,0.002,0,36000,30.4,0.1235009208
+error_curve,I6,200,th,WANO,0.002,0,36000,30.8,0.1207706109
+error_curve,I6,200,th,WANO,0.002,0,36000,31.2,0.04812469333
+error_curve,I6,200,th,WANO,0.002,0,36000,31.6,0.04610252753
+error_curve,I6,200,th,WANO,0.002,0,36000,32,0.04431911185
+error_curve,I6,200,th,WANO,0.002,0,36000,32.4,0.0426623337
+error_curve,I6,200,th,WANO,0.002,0,36000,32.8,0.04132086784
+error_curve,I6,200,th,WANO,0.002,0,36000,33.2,0.04053376988
+error_curve,I6,200,th,WANO,0.002,0,36000,33.6,0.0405163765
+error_curve,I6,200,th,WANO,0.002,0,36000,34,0.0415632464
+error_curve,I6,200,th,WANO,0.002,0,36000,34.4,0.04339391366
+error_curve,I6,200,th,WANO,0.002,0,36000,34.8,0.04570812359
+error_curve,I6,200,th,WANO,0.002,0,36000,35.2,0.04840612411
+error_curve,I6,200,th,WANO,0.002,0,36000,35.6,0.05026748404
+error_curve,I6,200,th,WANO,0.002,0,36000,36,0.04990591481
+error_curve,I6,200,th,WANO,0.002,0,36000,36.4,0.04896453395
+error_curve,I6,200,th,WANO,0.002,0,36000,36.8,0.04780336469
+error_curve,I6,200,th,WANO,0.002,0,36000,37.2,0.0469344072
+error_curve,I6,200,th,WANO,0.002,0,36000,37.6,0.04674366862
+error_curve,I6,200,th,WANO,0.002,0,36000,38,0.04714652523
+error_curve,I6,200,th,WANO,0.002,0,36000,38.4,0.04757203907
+error_curve,I6,200,th,WANO,0.002,0,36000,38.8,0.04835327715
+error_curve,I6,200,th,WANO,0.002,0,36000,39.2,0.05006252229
+error_curve,I6,200,th,WANO,0.002,0,36000,39.6,0.05296778679
+error_curve,I6,200,th,WANO,0.002,0,36000,40,0.05893887952
+error_at_instant,I6,200,th,WANO,0.002,0,36000,5.6,0.03066563234
+error_at_instant,I6,200,th,WANO,0.002,0,36000,18,0.04765219614
+error_at_instant,I6,200,th,WANO,0.002,0,36000,30.4,0.1235009208
+error_at_instant,I6,200,th,WANO,0.002,0,36000,40,0.05893887952
+error_curve,I6,200,velocity,single network,0.002,0,43200,0,0
+error_curve,I6,200,velocity,single network,0.002,0,43200,0.4,0.007150192279
+error_curve,I6,200,velocity,single network,0.002,0,43200,0.8,0.01265310589
+error_curve,I6,200,velocity,single network,0.002,0,43200,1.2,0.01688853279
+error_curve,I6,200,velocity,single network,0.002,0,43200,1.6,0.02047457546
+error_curve,I6,200,velocity,single network,0.002,0,43200,2,0.02419983409
+error_curve,I6,200,velocity,single network,0.002,0,43200,2.4,0.02884363383
+error_curve,I6,200,velocity,single network,0.002,0,43200,2.8,0.03492648154
+error_curve,I6,200,velocity,single network,0.002,0,43200,3.2,0.04223585501
+error_curve,I6,200,velocity,single network,0.002,0,43200,3.6,0.04621571675
+error_curve,I6,200,velocity,single network,0.002,0,43200,4,0.05091388896
+error_curve,I6,200,velocity,single network,0.002,0,43200,4.4,0.03972366825
+error_curve,I6,200,velocity,single network,0.002,0,43200,4.8,0.04071347043
+error_curve,I6,200,velocity,single network,0.002,0,43200,5.2,0.04576911777
+error_curve,I6,200,velocity,single network,0.002,0,43200,5.6,0.04671424255
+error_curve,I6,200,velocity,single network,0.002,0,43200,6,0.06034830213
+error_curve,I6,200,velocity,single network,0.002,0,43200,6.4,0.05113213509
+error_curve,I6,200,velocity,single network,0.002,0,43200,6.8,0.04886190966
+error_curve,I6,200,velocity,single network,0.002,0,43200,7.2,0.04581023008
+error_curve,I6,200,velocity,single network,0.002,0,43200,7.6,0.04265166819
+error_curve,I6,200,velocity,single network,0.002,0,43200,8,0.03976025805
+error_curve,I6,200,velocity,single network,0.002,0,43200,8.4,0.03725572303
+error_curve,I6,200,velocity,single network,0.002,0,43200,8.8,0.03515634313
+error_curve,I6,200,velocity,single network,0.002,0,43200,9.2,0.03341673315
+error_curve,I6,200,velocity,single network,0.002,0,43200,9.6,0.03197648376
+error_curve,I6,200,velocity,single network,0.002,0,43200,10,0.03080092929
+error_curve,I6,200,velocity,single network,0.002,0,43200,10.4,0.02987881005
+error_curve,I6,200,velocity,single network,0.002,0,43200,10.8,0.02919566818
+error_curve,I6,200,velocity,single network,0.002,0,43200,11.2,0.02872012556
+error_curve,I6,200,velocity,single network,0.002,0,43200,11.6,0.02840481885
+error_curve,I6,200,velocity,single network,0.002,0,43200,12,0.02819013782
+error_curve,I6,200,velocity,single network,0.002,0,43200,12.4,0.02801788226
+error_curve,I6,200,velocity,single network,0.002,0,43200,12.8,0.0278568808
+error_curve,I6,200,velocity,single network,0.002,0,43200,13.2,0.02770832181
+error_curve,I6,200,velocity,single network,0.002,0,43200,13.6,0.02757107094
+error_curve,I6,200,velocity,single network,0.002,0,43200,14,0.02740331925
+error_curve,I6,200,velocity,single network,0.002,0,43200,14.4,0.02712559327
+error_curve,I6,200,velocity,single network,0.002,0,43200,14.8,0.0266903881
+error_curve,I6,200,velocity,single network,0.002,0,43200,15.2,0.02617423236
+error_curve,I6,200,velocity,single network,0.002,0,43200,15.6,0.02579087391
+error_curve,I6,200,velocity,single network,0.002,0,43200,16,0.02580643073
+error_curve,I6,200,velocity,single network,0.002,0,43200,16.4,0.02636370249
+error_curve,I6,200,velocity,single network,0.002,0,43200,16.8,0.02790493146
+error_curve,I6,200,velocity,single network,0.002,0,43200,17.2,0.03309855238
+error_curve,I6,200,velocity,single network,0.002,0,43200,17.6,0.03489295021
+error_curve,I6,200,velocity,single network,0.002,0,43200,18,0.03234757856
+error_curve,I6,200,velocity,single network,0.002,0,43200,18.4,0.0337623395
+error_curve,I6,200,velocity,single network,0.002,0,43200,18.8,0.03346674517
+error_curve,I6,200,velocity,single network,0.002,0,43200,19.2,0.0287678726
+error_curve,I6,200,velocity,single network,0.002,0,43200,19.6,0.0279971119
+error_curve,I6,200,velocity,single network,0.002,0,43200,20,0.02744695358
+error_curve,I6,200,velocity,single network,0.002,0,43200,20.4,0.02654284239
+error_curve,I6,200,velocity,single network,0.002,0,43200,20.8,0.02557300217
+error_curve,I6,200,velocity,single network,0.002,0,43200,21.2,0.02471704036
+error_curve,I6,200,velocity,single network,0.002,0,43200,21.6,0.02403616533
+error_curve,I6,200,velocity,single network,0.002,0,43200,22,0.02351599745
+error_curve,I6,200,velocity,single network,0.002,0,43200,22.4,0.02310878597
+error_curve,I6,200,velocity,single network,0.002,0,43200,22.8,0.02276087552
+error_curve,I6,200,velocity,single network,0.002,0,43200,23.2,0.02243154868
+error_curve,I6,200,velocity,single network,0.002,0,43200,23.6,0.02211136185
+error_curve,I6,200,velocity,single network,0.002,0,43200,24,0.02181522176
+error_curve,I6,200,velocity,single network,0.002,0,43200,24.4,0.02156172879
+error_curve,I6,200,velocity,single network,0.002,0,43200,24.8,0.02136071585
+error_curve,I6,200,velocity,single network,0.002,0,43200,25.2,0.02121531777
+error_curve,I6,200,velocity,single network,0.002,0,43200,25.6,0.02112834342
+error_curve,I6,200,velocity,single network,0.002,0,43200,26,0.02110541798
+error_curve,I6,200,velocity,single network,0.002,0,43200,26.4,0.02115546167
+error_curve,I6,200,velocity,single network,0.002,0,43200,26.8,0.02128410339
+error_curve,I6,200,velocity,single network,0.002,0,43200,27.2,0.02148848213
+error_curve,I6,200,velocity,single network,0.002,0,43200,27.6,0.02176689357
+error_curve,I6,200,velocity,single network,0.002,0,43200,28,0.02213923819
+error_curve,I6,200,velocity,single network,0.002,0,43200,28.4,0.0227134116
+error_curve,I6,200,velocity,single network,0.002,0,43200,28.8,0.02384752035
+error_curve,I6,200,velocity,single network,0.002,0,43200,29.2,0.02592203952
+error_curve,I6,200,velocity,single network,0.002,0,43200,29.6,0.03184688091
+error_curve,I6,200,velocity,single network,0.002,0,43200,30,0.04491706565
+error_curve,I6,200,velocity,single network,0.002,0,43200,30.4,0.04963413626
+error_curve,I6,200,velocity,single network,0.002,0,43200,30.8,0.05222084001
+error_curve,I6,200,velocity,single network,0.002,0,43200,31.2,0.02809068002
+error_curve,I6,200,velocity,single network,0.002,0,43200,31.6,0.0242601186
+error_curve,I6,200,velocity,single network,0.002,0,43200,32,0.02277855575
+error_curve,I6,200,velocity,single network,0.002,0,43200,32.4,0.02124003507
+error_curve,I6,200,velocity,single network,0.002,0,43200,32.8,0.01996325329
+error_curve,I6,200,velocity,single network,0.002,0,43200,33.2,0.01903827116
+error_curve,I6,200,velocity,single network,0.002,0,43200,33.6,0.01843869314
+error_curve,I6,200,velocity,single network,0.002,0,43200,34,0.01814667508
+error_curve,I6,200,velocity,single network,0.002,0,43200,34.4,0.01814958453
+error_curve,I6,200,velocity,single network,0.002,0,43200,34.8,0.01840508357
+error_curve,I6,200,velocity,single network,0.002,0,43200,35.2,0.0188408643
+error_curve,I6,200,velocity,single network,0.002,0,43200,35.6,0.0193766728
+error_curve,I6,200,velocity,single network,0.002,0,43200,36,0.01994141564
+error_curve,I6,200,velocity,single network,0.002,0,43200,36.4,0.02048991248
+error_curve,I6,200,velocity,single network,0.002,0,43200,36.8,0.02101379447
+error_curve,I6,200,velocity,single network,0.002,0,43200,37.2,0.02153728344
+error_curve,I6,200,velocity,single network,0.002,0,43200,37.6,0.02209965326
+error_curve,I6,200,velocity,single network,0.002,0,43200,38,0.0227387026
+error_curve,I6,200,velocity,single network,0.002,0,43200,38.4,0.02349661477
+error_curve,I6,200,velocity,single network,0.002,0,43200,38.8,0.02448030561
+error_curve,I6,200,velocity,single network,0.002,0,43200,39.2,0.02601595595
+error_curve,I6,200,velocity,single network,0.002,0,43200,39.6,0.02887252346
+error_curve,I6,200,velocity,single network,0.002,0,43200,40,0.03441390023
+error_at_instant,I6,200,velocity,single network,0.002,0,43200,5.6,0.04671424255
+error_at_instant,I6,200,velocity,single network,0.002,0,43200,18,0.03234757856
+error_at_instant,I6,200,velocity,single network,0.002,0,43200,30.4,0.04963413626
+error_at_instant,I6,200,velocity,single network,0.002,0,43200,40,0.03441390023
+error_curve,I6,200,p,single network,0.002,0,43200,0,0
+error_curve,I6,200,p,single network,0.002,0,43200,0.4,0.0128896879
+error_curve,I6,200,p,single network,0.002,0,43200,0.8,0.02233892865
+error_curve,I6,200,p,single network,0.002,0,43200,1.2,0.02874028496
+error_curve,I6,200,p,single network,0.002,0,43200,1.6,0.03270400316
+error_curve,I6,200,p,single network,0.002,0,43200,2,0.03523856774
+error_curve,I6,200,p,single network,0.002,0,43200,2.4,0.03790717572
+error_curve,I6,200,p,single network,0.002,0,43200,2.8,0.04254158214
+error_curve,I6,200,p,single network,0.002,0,43200,3.2,0.05042450503
+error_curve,I6,200,p,single network,0.002,0,43200,3.6,0.0631987825
+error_curve,I6,200,p,single network,0.002,0,43200,4,0.09261166304
+error_curve,I6,200,p,single network,0.002,0,43200,4.4,0.04984887317
+error_curve,I6,200,p,single network,0.002,0,43200,4.8,0.05704571679
+error_curve,I6,200,p,single network,0.002,0,43200,5.2,0.05050965026
+error_curve,I6,200,p,single network,0.002,0,43200,5.6,0.06444898993
+error_curve,I6,200,p,single network,0.002,0,43200,6,0.08077351004
+error_curve,I6,200,p,single network,0.002,0,43200,6.4,0.05951729417
+error_curve,I6,200,p,single network,0.002,0,43200,6.8,0.05373136699
+error_curve,I6,200,p,single network,0.002,0,43200,7.2,0.05126402155
+error_curve,I6,200,p,single network,0.002,0,43200,7.6,0.04958787188
+error_curve,I6,200,p,single network,0.002,0,43200,8,0.04800478742
+error_curve,I6,200,p,single network,0.002,0,43200,8.4,0.04632564262
+error_curve,I6,200,p,single network,0.002,0,43200,8.8,0.04459211603
+error_curve,I6,200,p,single network,0.002,0,43200,9.2,0.04287841544
+error_curve,I6,200,p,single network,0.002,0,43200,9.6,0.04124899581
+error_curve,I6,200,p,single network,0.002,0,43200,10,0.03976563364
+error_curve,I6,200,p,single network,0.002,0,43200,10.4,0.03850049898
+error_curve,I6,200,p,single network,0.002,0,43200,10.8,0.03752926737
+error_curve,I6,200,p,single network,0.002,0,43200,11.2,0.0368969664
+error_curve,I6,200,p,single network,0.002,0,43200,11.6,0.03659028932
+error_curve,I6,200,p,single network,0.002,0,43200,12,0.03654548898
+error_curve,I6,200,p,single network,0.002,0,43200,12.4,0.0366711244
+error_curve,I6,200,p,single network,0.002,0,43200,12.8,0.03685646504
+error_curve,I6,200,p,single network,0.002,0,43200,13.2,0.03697514534
+error_curve,I6,200,p,single network,0.002,0,43200,13.6,0.03689751402
+error_curve,I6,200,p,single network,0.002,0,43200,14,0.03649905324
+error_curve,I6,200,p,single network,0.002,0,43200,14.4,0.03566108271
+error_curve,I6,200,p,single network,0.002,0,43200,14.8,0.03430752456
+error_curve,I6,200,p,single network,0.002,0,43200,15.2,0.03252245858
+error_curve,I6,200,p,single network,0.002,0,43200,15.6,0.03068103641
+error_curve,I6,200,p,single network,0.002,0,43200,16,0.02949155681
+error_curve,I6,200,p,single network,0.002,0,43200,16.4,0.03000106104
+error_curve,I6,200,p,single network,0.002,0,43200,16.8,0.03472176939
+error_curve,I6,200,p,single network,0.002,0,43200,17.2,0.04772934318
+error_curve,I6,200,p,single network,0.002,0,43200,17.6,0.05261700973
+error_curve,I6,200,p,single network,0.002,0,43200,18,0.03750539571
+error_curve,I6,200,p,single network,0.002,0,43200,18.4,0.04012671113
+error_curve,I6,200,p,single network,0.002,0,43200,18.8,0.04421268776
+error_curve,I6,200,p,single network,0.002,0,43200,19.2,0.03877162933
+error_curve,I6,200,p,single network,0.002,0,43200,19.6,0.03667522967
+error_curve,I6,200,p,single network,0.002,0,43200,20,0.03573681414
+error_curve,I6,200,p,single network,0.002,0,43200,20.4,0.03473895043
+error_curve,I6,200,p,single network,0.002,0,43200,20.8,0.03369732201
+error_curve,I6,200,p,single network,0.002,0,43200,21.2,0.03277940676
+error_curve,I6,200,p,single network,0.002,0,43200,21.6,0.03205666319
+error_curve,I6,200,p,single network,0.002,0,43200,22,0.0314958021
+error_curve,I6,200,p,single network,0.002,0,43200,22.4,0.03101788647
+error_curve,I6,200,p,single network,0.002,0,43200,22.8,0.03055583686
+error_curve,I6,200,p,single network,0.002,0,43200,23.2,0.03008149751
+error_curve,I6,200,p,single network,0.002,0,43200,23.6,0.02959645167
+error_curve,I6,200,p,single network,0.002,0,43200,24,0.02910960093
+error_curve,I6,200,p,single network,0.002,0,43200,24.4,0.028623119
+error_curve,I6,200,p,single network,0.002,0,43200,24.8,0.02812131122
+error_curve,I6,200,p,single network,0.002,0,43200,25.2,0.0275700409
+error_curve,I6,200,p,single network,0.002,0,43200,25.6,0.02693126537
+error_curve,I6,200,p,single network,0.002,0,43200,26,0.02618355304
+error_curve,I6,200,p,single network,0.002,0,43200,26.4,0.02533781342
+error_curve,I6,200,p,single network,0.002,0,43200,26.8,0.02445081808
+error_curve,I6,200,p,single network,0.002,0,43200,27.2,0.02364256047
+error_curve,I6,200,p,single network,0.002,0,43200,27.6,0.02311051823
+error_curve,I6,200,p,single network,0.002,0,43200,28,0.02312532626
+error_curve,I6,200,p,single network,0.002,0,43200,28.4,0.02409247309
+error_curve,I6,200,p,single network,0.002,0,43200,28.8,0.02680423297
+error_curve,I6,200,p,single network,0.002,0,43200,29.2,0.03434462473
+error_curve,I6,200,p,single network,0.002,0,43200,29.6,0.06919965893
+error_curve,I6,200,p,single network,0.002,0,43200,30,0.07244412601
+error_curve,I6,200,p,single network,0.002,0,43200,30.4,0.1007992849
+error_curve,I6,200,p,single network,0.002,0,43200,30.8,0.1049207151
+error_curve,I6,200,p,single network,0.002,0,43200,31.2,0.05082638562
+error_curve,I6,200,p,single network,0.002,0,43200,31.6,0.0239537172
+error_curve,I6,200,p,single network,0.002,0,43200,32,0.02038299292
+error_curve,I6,200,p,single network,0.002,0,43200,32.4,0.01930158399
+error_curve,I6,200,p,single network,0.002,0,43200,32.8,0.01936802268
+error_curve,I6,200,p,single network,0.002,0,43200,33.2,0.01982604526
+error_curve,I6,200,p,single network,0.002,0,43200,33.6,0.02035477571
+error_curve,I6,200,p,single network,0.002,0,43200,34,0.02083457075
+error_curve,I6,200,p,single network,0.002,0,43200,34.4,0.0212407466
+error_curve,I6,200,p,single network,0.002,0,43200,34.8,0.02160903066
+error_curve,I6,200,p,single network,0.002,0,43200,35.2,0.02197560295
+error_curve,I6,200,p,single network,0.002,0,43200,35.6,0.02232365683
+error_curve,I6,200,p,single network,0.002,0,43200,36,0.02259336412
+error_curve,I6,200,p,single network,0.002,0,43200,36.4,0.02274329588
+error_curve,I6,200,p,single network,0.002,0,43200,36.8,0.02279450372
+error_curve,I6,200,p,single network,0.002,0,43200,37.2,0.02283042483
+error_curve,I6,200,p,single network,0.002,0,43200,37.6,0.02296580747
+error_curve,I6,200,p,single network,0.002,0,43200,38,0.02331145853
+error_curve,I6,200,p,single network,0.002,0,43200,38.4,0.023978021
+error_curve,I6,200,p,single network,0.002,0,43200,38.8,0.02517357469
+error_curve,I6,200,p,single network,0.002,0,43200,39.2,0.0274126716
+error_curve,I6,200,p,single network,0.002,0,43200,39.6,0.0317078121
+error_curve,I6,200,p,single network,0.002,0,43200,40,0.03943476081
+error_at_instant,I6,200,p,single network,0.002,0,43200,5.6,0.06444898993
+error_at_instant,I6,200,p,single network,0.002,0,43200,18,0.03750539571
+error_at_instant,I6,200,p,single network,0.002,0,43200,30.4,0.1007992849
+error_at_instant,I6,200,p,single network,0.002,0,43200,40,0.03943476081
+error_curve,I6,200,th,single network,0.002,0,43200,0,0
+error_curve,I6,200,th,single network,0.002,0,43200,0.4,0.01431252062
+error_curve,I6,200,th,single network,0.002,0,43200,0.8,0.02579573542
+error_curve,I6,200,th,single network,0.002,0,43200,1.2,0.03528403863
+error_curve,I6,200,th,single network,0.002,0,43200,1.6,0.04371070117
+error_curve,I6,200,th,single network,0.002,0,43200,2,0.05191141367
+error_curve,I6,200,th,single network,0.002,0,43200,2.4,0.06052257866
+error_curve,I6,200,th,single network,0.002,0,43200,2.8,0.06986816972
+error_curve,I6,200,th,single network,0.002,0,43200,3.2,0.07981329411
+error_curve,I6,200,th,single network,0.002,0,43200,3.6,0.0914805159
+error_curve,I6,200,th,single network,0.002,0,43200,4,0.08309495449
+error_curve,I6,200,th,single network,0.002,0,43200,4.4,0.06226716191
+error_curve,I6,200,th,single network,0.002,0,43200,4.8,0.07499983162
+error_curve,I6,200,th,single network,0.002,0,43200,5.2,0.07924779505
+error_curve,I6,200,th,single network,0.002,0,43200,5.6,0.07737743109
+error_curve,I6,200,th,single network,0.002,0,43200,6,0.07604258507
+error_curve,I6,200,th,single network,0.002,0,43200,6.4,0.05690841377
+error_curve,I6,200,th,single network,0.002,0,43200,6.8,0.05412269011
+error_curve,I6,200,th,single network,0.002,0,43200,7.2,0.05171284452
+error_curve,I6,200,th,single network,0.002,0,43200,7.6,0.04916227609
+error_curve,I6,200,th,single network,0.002,0,43200,8,0.04670303687
+error_curve,I6,200,th,single network,0.002,0,43200,8.4,0.0443700999
+error_curve,I6,200,th,single network,0.002,0,43200,8.8,0.04221359268
+error_curve,I6,200,th,single network,0.002,0,43200,9.2,0.04027383775
+error_curve,I6,200,th,single network,0.002,0,43200,9.6,0.03857279196
+error_curve,I6,200,th,single network,0.002,0,43200,10,0.03715128824
+error_curve,I6,200,th,single network,0.002,0,43200,10.4,0.03608787432
+error_curve,I6,200,th,single network,0.002,0,43200,10.8,0.03546360135
+error_curve,I6,200,th,single network,0.002,0,43200,11.2,0.03528636321
+error_curve,I6,200,th,single network,0.002,0,43200,11.6,0.0354362838
+error_curve,I6,200,th,single network,0.002,0,43200,12,0.03573766351
+error_curve,I6,200,th,single network,0.002,0,43200,12.4,0.03608625382
+error_curve,I6,200,th,single network,0.002,0,43200,12.8,0.03646327183
+error_curve,I6,200,th,single network,0.002,0,43200,13.2,0.03685838729
+error_curve,I6,200,th,single network,0.002,0,43200,13.6,0.0372335352
+error_curve,I6,200,th,single network,0.002,0,43200,14,0.03754715621
+error_curve,I6,200,th,single network,0.002,0,43200,14.4,0.03781773522
+error_curve,I6,200,th,single network,0.002,0,43200,14.8,0.03822223842
+error_curve,I6,200,th,single network,0.002,0,43200,15.2,0.03907508031
+error_curve,I6,200,th,single network,0.002,0,43200,15.6,0.0405405201
+error_curve,I6,200,th,single network,0.002,0,43200,16,0.04249172658
+error_curve,I6,200,th,single network,0.002,0,43200,16.4,0.0446761325
+error_curve,I6,200,th,single network,0.002,0,43200,16.8,0.04727616161
+error_curve,I6,200,th,single network,0.002,0,43200,17.2,0.0539964214
+error_curve,I6,200,th,single network,0.002,0,43200,17.6,0.0598513782
+error_curve,I6,200,th,single network,0.002,0,43200,18,0.06340620667
+error_curve,I6,200,th,single network,0.002,0,43200,18.4,0.06368850172
+error_curve,I6,200,th,single network,0.002,0,43200,18.8,0.06082924828
+error_curve,I6,200,th,single network,0.002,0,43200,19.2,0.05049781874
+error_curve,I6,200,th,single network,0.002,0,43200,19.6,0.04715642706
+error_curve,I6,200,th,single network,0.002,0,43200,20,0.04634706303
+error_curve,I6,200,th,single network,0.002,0,43200,20.4,0.04591174051
+error_curve,I6,200,th,single network,0.002,0,43200,20.8,0.04568469524
+error_curve,I6,200,th,single network,0.002,0,43200,21.2,0.04584807903
+error_curve,I6,200,th,single network,0.002,0,43200,21.6,0.04657432437
+error_curve,I6,200,th,single network,0.002,0,43200,22,0.04786857963
+error_curve,I6,200,th,single network,0.002,0,43200,22.4,0.04957585782
+error_curve,I6,200,th,single network,0.002,0,43200,22.8,0.05146319047
+error_curve,I6,200,th,single network,0.002,0,43200,23.2,0.05331565812
+error_curve,I6,200,th,single network,0.002,0,43200,23.6,0.05502532795
+error_curve,I6,200,th,single network,0.002,0,43200,24,0.05657422543
+error_curve,I6,200,th,single network,0.002,0,43200,24.4,0.05798595771
+error_curve,I6,200,th,single network,0.002,0,43200,24.8,0.05932102352
+error_curve,I6,200,th,single network,0.002,0,43200,25.2,0.06067955866
+error_curve,I6,200,th,single network,0.002,0,43200,25.6,0.0621756278
+error_curve,I6,200,th,single network,0.002,0,43200,26,0.06391234696
+error_curve,I6,200,th,single network,0.002,0,43200,26.4,0.06600638479
+error_curve,I6,200,th,single network,0.002,0,43200,26.8,0.06864443421
+error_curve,I6,200,th,single network,0.002,0,43200,27.2,0.07207461447
+error_curve,I6,200,th,single network,0.002,0,43200,27.6,0.07651504874
+error_curve,I6,200,th,single network,0.002,0,43200,28,0.08204893023
+error_curve,I6,200,th,single network,0.002,0,43200,28.4,0.08860149235
+error_curve,I6,200,th,single network,0.002,0,43200,28.8,0.09601397812
+error_curve,I6,200,th,single network,0.002,0,43200,29.2,0.1036314666
+error_curve,I6,200,th,single network,0.002,0,43200,29.6,0.1119777635
+error_curve,I6,200,th,single network,0.002,0,43200,30,0.1751138121
+error_curve,I6,200,th,single network,0.002,0,43200,30.4,0.172727406
+error_curve,I6,200,th,single network,0.002,0,43200,30.8,0.1972928196
+error_curve,I6,200,th,single network,0.002,0,43200,31.2,0.07644028217
+error_curve,I6,200,th,single network,0.002,0,43200,31.6,0.06607798487
+error_curve,I6,200,th,single network,0.002,0,43200,32,0.06228478625
+error_curve,I6,200,th,single network,0.002,0,43200,32.4,0.06006002054
+error_curve,I6,200,th,single network,0.002,0,43200,32.8,0.05852926895
+error_curve,I6,200,th,single network,0.002,0,43200,33.2,0.05760367215
+error_curve,I6,200,th,single network,0.002,0,43200,33.6,0.05732185021
+error_curve,I6,200,th,single network,0.002,0,43200,34,0.05762820318
+error_curve,I6,200,th,single network,0.002,0,43200,34.4,0.05844745412
+error_curve,I6,200,th,single network,0.002,0,43200,34.8,0.05973006412
+error_curve,I6,200,th,single network,0.002,0,43200,35.2,0.06144909561
+error_curve,I6,200,th,single network,0.002,0,43200,35.6,0.06358254701
+error_curve,I6,200,th,single network,0.002,0,43200,36,0.06605692953
+error_curve,I6,200,th,single network,0.002,0,43200,36.4,0.06872402877
+error_curve,I6,200,th,single network,0.002,0,43200,36.8,0.07141352445
+error_curve,I6,200,th,single network,0.002,0,43200,37.2,0.07401112467
+error_curve,I6,200,th,single network,0.002,0,43200,37.6,0.07649671286
+error_curve,I6,200,th,single network,0.002,0,43200,38,0.07893224061
+error_curve,I6,200,th,single network,0.002,0,43200,38.4,0.08150285482
+error_curve,I6,200,th,single network,0.002,0,43200,38.8,0.08473046124
+error_curve,I6,200,th,single network,0.002,0,43200,39.2,0.08990301192
+error_curve,I6,200,th,single network,0.002,0,43200,39.6,0.09956766665
+error_curve,I6,200,th,single network,0.002,0,43200,40,0.1174966916
+error_at_instant,I6,200,th,single network,0.002,0,43200,5.6,0.07737743109
+error_at_instant,I6,200,th,single network,0.002,0,43200,18,0.06340620667
+error_at_instant,I6,200,th,single network,0.002,0,43200,30.4,0.172727406
+error_at_instant,I6,200,th,single network,0.002,0,43200,40,0.1174966916
+switch,I6,200,,,,,,4,0.1
+switch,I6,200,,,,,,5.2,0.2
+switch,I6,200,,,,,,5.9,0.08
+switch,I6,200,,,,,,18,0.4
+switch,I6,200,,,,,,30,0.15
+switch,I6,200,,,,,,31,0.06
+color_low,I6,200,velocity,reference,,,,5.6,0.2217184901
+color_high,I6,200,velocity,reference,,,,5.6,1.900070667
+color_low,I6,200,velocity,reference,,,,18,0.1988854408
+color_high,I6,200,velocity,reference,,,,18,1.620564103
+color_low,I6,200,velocity,reference,,,,30.4,0.4623530805
+color_high,I6,200,velocity,reference,,,,30.4,0.7195816636
+color_low,I6,200,velocity,reference,,,,40,0.7926543951
+color_high,I6,200,velocity,reference,,,,40,1.010055184
+color_low,I6,200,p,reference,,,,5.6,-1.931268169
+color_high,I6,200,p,reference,,,,5.6,-0.02200371958
+color_low,I6,200,p,reference,,,,18,-1.308911681
+color_high,I6,200,p,reference,,,,18,-0.007967662582
+color_low,I6,200,p,reference,,,,30.4,-0.2581450535
+color_high,I6,200,p,reference,,,,30.4,-0.1033983082
+color_low,I6,200,p,reference,,,,40,-0.5089905262
+color_high,I6,200,p,reference,,,,40,-0.3154528873
+color_low,I6,200,th,reference,,,,5.6,-1.759182334
+color_high,I6,200,th,reference,,,,5.6,1.759182334
+color_low,I6,200,th,reference,,,,18,-1.182695627
+color_high,I6,200,th,reference,,,,18,1.182695627
+color_low,I6,200,th,reference,,,,30.4,-0.4837470055
+color_high,I6,200,th,reference,,,,30.4,0.4837470055
+color_low,I6,200,th,reference,,,,40,-0.6749768853
+color_high,I6,200,th,reference,,,,40,0.6749768853

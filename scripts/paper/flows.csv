@@ -1,0 +1,45 @@
+flow,key,family,family_name,dim,sigma1
+P1,P1_womersley_heat,P,Periodic or pulsating forcing,2,0.4609
+P2,P2_womersley_pipe_heat_3d,P,Periodic or pulsating forcing,3,0.5228
+P3,P3_internal_gravity_wave,P,Periodic or pulsating forcing,2,1.0383
+P4,P4_stokes_beats,P,Periodic or pulsating forcing,2,1.1206
+P5,P5_burgers_breathing_3d,P,Periodic or pulsating forcing,3,1.8290
+I1,I1_surge_pipe_heat_3d,I,Impulsive events,3,0.3153
+I2,I2_couette_startstop_heat_2d,I,Impulsive events,2,0.5536
+I3,I3_surge_channel_heat_2d,I,Impulsive events,2,0.7883
+I4,I4_pulsed_lattice_even_control_2d,I,Impulsive events,2,0.9255
+I5,I5_pulsed_lattice_switching_2d,I,Impulsive events,2,1.0300
+I6,I6_abc_switching_3d,I,Impulsive events,3,1.2167
+I7,I7_burgers_stretch_episodes_3d,I,Impulsive events,3,1.5958
+T1,T1_lamb_oseen_shuttle,T,Bulk translation,2,1.7214
+T2,T2_eigen_lattice_jerks,T,Bulk translation,2,3.4255
+T3,T3_ethier_steinman_jerks_3d,T,Bulk translation,3,3.6954
+T4,T4_tg_uniform_sweep,T,Bulk translation,2,3.9838
+T5,T5_tg_chirp_sweep,T,Bulk translation,2,4.0629
+T6,T6_abc_chirp_sweep_3d,T,Bulk translation,3,4.6142
+S1,S1_shear_echo_2d,S,Shear transients,2,0.1131
+S2,S2_kelvin_liftup_3d,S,Shear transients,3,0.1942
+S3,S3_kelvin_orr_burst,S,Shear transients,2,0.5542
+S4,S4_kelvin_liftup_jerks_3d,S,Shear transients,3,0.9631
+S5,S5_kelvin_multi_orr_2d,S,Shear transients,2,1.1542
+S6,S6_couette_filaments,S,Shear transients,2,1.9142
+O1,O1_mms_kh_rollup,O,Onset or merger,2,1.1618
+O2,O2_mms_vortex_merger,O,Onset or merger,2,1.1773
+O3,O3_rotating_hills_spinup,O,Onset or merger,2,1.3869
+O4,O4_couette_startup_gust,O,Onset or merger,2,1.7955
+O5,O5_mms_rb_onset,O,Onset or merger,2,2.2198
+DNS1,DNS1_osc_heat,DNS,DNS flows,2,0.9208
+DNS2,DNS2_hot_spot,DNS,DNS flows,2,1.4687
+DNS3,DNS3_vortices_passive,DNS,DNS flows,2,1.7201
+DNS4,DNS4_vortex_heat_pulse,DNS,DNS flows,2,0.1721
+DNS5,DNS5_pulsing_shear_mode,DNS,DNS flows,2,0.5070
+DNS6,DNS6_pulsing_shear_spots,DNS,DNS flows,2,0.5599
+DNS7,DNS7_pulsing_offset_mode,DNS,DNS flows,2,0.5636
+DNS8,DNS8_systolic_shear_spots,DNS,DNS flows,2,0.6170
+DNS9,DNS9_pulsing_offset_spots,DNS,DNS flows,2,0.6190
+DNS10,DNS10_travelling_heat,DNS,DNS flows,2,0.9047
+DNS11,DNS11_jet_front,DNS,DNS flows,2,0.9507
+DNS12,DNS12_patch_collapse,DNS,DNS flows,2,0.9871
+DNS13,DNS13_heat_pulse_train,DNS,DNS flows,2,1.0131
+DNS14,DNS14_thermal_pair,DNS,DNS flows,2,1.5015
+DNS15,DNS15_counterflow_heat,DNS,DNS flows,2,1.5179

@@ -1,0 +1,707 @@
+layer,scheme,flow,family,k,bin_lo,bin_hi,value
+window_load_over_mean_load,WANO,P3,P,0,,,1.0129132032734076
+window_load_over_mean_load,WANO,P3,P,1,,,1.0106275026431715
+window_load_over_mean_load,WANO,P3,P,2,,,1.0458545030350297
+window_load_over_mean_load,WANO,P3,P,3,,,0.9044592296031392
+window_load_over_mean_load,WANO,P3,P,4,,,1.0046923892625348
+window_load_over_mean_load,WANO,P3,P,5,,,1.0040947508334561
+window_load_over_mean_load,WANO,P3,P,6,,,1.0420433163512353
+window_load_over_mean_load,WANO,P3,P,7,,,1.0377507593501802
+window_load_over_mean_load,WANO,P3,P,8,,,0.9003433437915487
+window_load_over_mean_load,WANO,P3,P,9,,,1.0372210018562962
+window_load_over_mean_load,equal windows,P3,P,0,,,1.0129132032734076
+window_load_over_mean_load,equal windows,P3,P,1,,,1.0106275026431715
+window_load_over_mean_load,equal windows,P3,P,2,,,1.0018272275291238
+window_load_over_mean_load,equal windows,P3,P,3,,,0.9914766075424204
+window_load_over_mean_load,equal windows,P3,P,4,,,1.001165441664246
+window_load_over_mean_load,equal windows,P3,P,5,,,1.0043205375934472
+window_load_over_mean_load,equal windows,P3,P,6,,,1.0023543747561576
+window_load_over_mean_load,equal windows,P3,P,7,,,0.9940927871983561
+window_load_over_mean_load,equal windows,P3,P,8,,,0.9864236092652531
+window_load_over_mean_load,equal windows,P3,P,9,,,0.9947987085344157
+window_load_over_mean_load,WANO,P4,P,0,,,0.9905827300739624
+window_load_over_mean_load,WANO,P4,P,1,,,1.068752076833349
+window_load_over_mean_load,WANO,P4,P,2,,,1.021433147869442
+window_load_over_mean_load,WANO,P4,P,3,,,0.9465622769923817
+window_load_over_mean_load,WANO,P4,P,4,,,0.9151167196697699
+window_load_over_mean_load,WANO,P4,P,5,,,1.007158114464674
+window_load_over_mean_load,WANO,P4,P,6,,,1.0132151192924046
+window_load_over_mean_load,WANO,P4,P,7,,,1.0041485341348126
+window_load_over_mean_load,WANO,P4,P,8,,,1.0391660125092361
+window_load_over_mean_load,WANO,P4,P,9,,,0.9427015584049506
+window_load_over_mean_load,WANO,P4,P,10,,,1.0511637097550182
+window_load_over_mean_load,equal windows,P4,P,0,,,0.8608224813786489
+window_load_over_mean_load,equal windows,P4,P,1,,,0.9963409528257814
+window_load_over_mean_load,equal windows,P4,P,2,,,1.3435685279164387
+window_load_over_mean_load,equal windows,P4,P,3,,,1.0018453854814504
+window_load_over_mean_load,equal windows,P4,P,4,,,0.882973386917287
+window_load_over_mean_load,equal windows,P4,P,5,,,0.8612708504203154
+window_load_over_mean_load,equal windows,P4,P,6,,,0.8094838474929934
+window_load_over_mean_load,equal windows,P4,P,7,,,1.177743017259535
+window_load_over_mean_load,equal windows,P4,P,8,,,1.0402008288856153
+window_load_over_mean_load,equal windows,P4,P,9,,,1.031621071889109
+window_load_over_mean_load,equal windows,P4,P,10,,,0.9941296495328267
+window_load_over_mean_load,WANO,P5,P,0,,,1.0005442758599445
+window_load_over_mean_load,WANO,P5,P,1,,,0.9972808926351441
+window_load_over_mean_load,WANO,P5,P,2,,,1.0073036649506204
+window_load_over_mean_load,WANO,P5,P,3,,,1.0420853741632383
+window_load_over_mean_load,WANO,P5,P,4,,,0.8578138379070881
+window_load_over_mean_load,WANO,P5,P,5,,,1.0534360407919134
+window_load_over_mean_load,WANO,P5,P,6,,,1.0146746775483817
+window_load_over_mean_load,WANO,P5,P,7,,,1.0528331866454426
+window_load_over_mean_load,WANO,P5,P,8,,,1.027983851997995
+window_load_over_mean_load,WANO,P5,P,9,,,1.0595482041816537
+window_load_over_mean_load,WANO,P5,P,10,,,1.034182305980872
+window_load_over_mean_load,WANO,P5,P,11,,,0.9169728339356139
+window_load_over_mean_load,WANO,P5,P,12,,,1.0439734523497881
+window_load_over_mean_load,WANO,P5,P,13,,,1.0586562236927346
+window_load_over_mean_load,WANO,P5,P,14,,,0.8534519546020105
+window_load_over_mean_load,WANO,P5,P,15,,,0.9100788425417808
+window_load_over_mean_load,WANO,P5,P,16,,,0.8880523695206397
+window_load_over_mean_load,WANO,P5,P,17,,,1.1811280106951396
+window_load_over_mean_load,equal windows,P5,P,0,,,1.1726684145148136
+window_load_over_mean_load,equal windows,P5,P,1,,,0.9281980095000064
+window_load_over_mean_load,equal windows,P5,P,2,,,1.1126028190588888
+window_load_over_mean_load,equal windows,P5,P,3,,,1.1605873085721075
+window_load_over_mean_load,equal windows,P5,P,4,,,1.1372664381087463
+window_load_over_mean_load,equal windows,P5,P,5,,,0.7569857792883101
+window_load_over_mean_load,equal windows,P5,P,6,,,0.9576074408480932
+window_load_over_mean_load,equal windows,P5,P,7,,,0.7850265687275793
+window_load_over_mean_load,equal windows,P5,P,8,,,0.6088795162763498
+window_load_over_mean_load,equal windows,P5,P,9,,,0.6438480391329836
+window_load_over_mean_load,equal windows,P5,P,10,,,0.9814751868640296
+window_load_over_mean_load,equal windows,P5,P,11,,,1.116752781087437
+window_load_over_mean_load,equal windows,P5,P,12,,,0.8493601368508693
+window_load_over_mean_load,equal windows,P5,P,13,,,1.0732846147657373
+window_load_over_mean_load,equal windows,P5,P,14,,,1.3446678347385044
+window_load_over_mean_load,equal windows,P5,P,15,,,1.181605395713406
+window_load_over_mean_load,equal windows,P5,P,16,,,0.8809660121820867
+window_load_over_mean_load,equal windows,P5,P,17,,,1.3082177037700522
+window_load_over_mean_load,WANO,I4,I,0,,,1.0668667511768846
+window_load_over_mean_load,WANO,I4,I,1,,,1.25193519328259
+window_load_over_mean_load,WANO,I4,I,2,,,0.6004723076962661
+window_load_over_mean_load,WANO,I4,I,3,,,1.0221088504102367
+window_load_over_mean_load,WANO,I4,I,4,,,1.0190106375531787
+window_load_over_mean_load,WANO,I4,I,5,,,1.0220958016045791
+window_load_over_mean_load,WANO,I4,I,6,,,1.001845661758641
+window_load_over_mean_load,WANO,I4,I,7,,,1.0098568992858783
+window_load_over_mean_load,WANO,I4,I,8,,,1.0058078972317457
+window_load_over_mean_load,equal windows,I4,I,0,,,0.9854669749812829
+window_load_over_mean_load,equal windows,I4,I,1,,,1.5042860931513349
+window_load_over_mean_load,equal windows,I4,I,2,,,0.9905620294366249
+window_load_over_mean_load,equal windows,I4,I,3,,,1.0482341790407
+window_load_over_mean_load,equal windows,I4,I,4,,,0.6856820672049029
+window_load_over_mean_load,equal windows,I4,I,5,,,0.9147777950292203
+window_load_over_mean_load,equal windows,I4,I,6,,,0.7983462212960472
+window_load_over_mean_load,equal windows,I4,I,7,,,1.0749767202484726
+window_load_over_mean_load,equal windows,I4,I,8,,,0.9976679196114145
+window_load_over_mean_load,WANO,I5,I,0,,,1.0075587959700094
+window_load_over_mean_load,WANO,I5,I,1,,,0.8715423115794317
+window_load_over_mean_load,WANO,I5,I,2,,,1.023075932825598
+window_load_over_mean_load,WANO,I5,I,3,,,0.982640501317555
+window_load_over_mean_load,WANO,I5,I,4,,,1.0071826268082187
+window_load_over_mean_load,WANO,I5,I,5,,,1.0303467628771723
+window_load_over_mean_load,WANO,I5,I,6,,,1.0044752015470093
+window_load_over_mean_load,WANO,I5,I,7,,,0.9926703508577911
+window_load_over_mean_load,WANO,I5,I,8,,,1.0031097541362757
+window_load_over_mean_load,WANO,I5,I,9,,,1.0773977620809383
+window_load_over_mean_load,equal windows,I5,I,0,,,1.1132962210295763
+window_load_over_mean_load,equal windows,I5,I,1,,,1.6211046622509189
+window_load_over_mean_load,equal windows,I5,I,2,,,0.6515062527525425
+window_load_over_mean_load,equal windows,I5,I,3,,,1.0779254691764406
+window_load_over_mean_load,equal windows,I5,I,4,,,0.8477679005780641
+window_load_over_mean_load,equal windows,I5,I,5,,,0.6645013810791177
+window_load_over_mean_load,equal windows,I5,I,6,,,1.2778296022218827
+window_load_over_mean_load,equal windows,I5,I,7,,,0.9732692437495719
+window_load_over_mean_load,equal windows,I5,I,8,,,0.6682733991190929
+window_load_over_mean_load,equal windows,I5,I,9,,,1.104525868042792
+window_load_over_mean_load,WANO,I6,I,0,,,0.6980289545548909
+window_load_over_mean_load,WANO,I6,I,1,,,0.96586922144161
+window_load_over_mean_load,WANO,I6,I,2,,,1.2864968225603555
+window_load_over_mean_load,WANO,I6,I,3,,,1.016244442810359
+window_load_over_mean_load,WANO,I6,I,4,,,1.0172597529298293
+window_load_over_mean_load,WANO,I6,I,5,,,0.9969938757326597
+window_load_over_mean_load,WANO,I6,I,6,,,0.9841769325479859
+window_load_over_mean_load,WANO,I6,I,7,,,1.015873089541899
+window_load_over_mean_load,WANO,I6,I,8,,,1.4168953329315546
+window_load_over_mean_load,WANO,I6,I,9,,,0.9210535519705714
+window_load_over_mean_load,WANO,I6,I,10,,,0.8248757708715497
+window_load_over_mean_load,WANO,I6,I,11,,,0.8562322521067345
+window_load_over_mean_load,equal windows,I6,I,0,,,0.6353524848419392
+window_load_over_mean_load,equal windows,I6,I,1,,,2.410025853423857
+window_load_over_mean_load,equal windows,I6,I,2,,,0.6353524848968294
+window_load_over_mean_load,equal windows,I6,I,3,,,0.6353524848969512
+window_load_over_mean_load,equal windows,I6,I,4,,,0.6355176623373929
+window_load_over_mean_load,equal windows,I6,I,5,,,1.2192785258986663
+window_load_over_mean_load,equal windows,I6,I,6,,,0.635352385057496
+window_load_over_mean_load,equal windows,I6,I,7,,,0.6353524848953613
+window_load_over_mean_load,equal windows,I6,I,8,,,1.2300658145078882
+window_load_over_mean_load,equal windows,I6,I,9,,,2.0598491701001236
+window_load_over_mean_load,equal windows,I6,I,10,,,0.6342566628921816
+window_load_over_mean_load,equal windows,I6,I,11,,,0.6342439862513134
+window_load_over_mean_load,WANO,I7,I,0,,,1.1144159712125132
+window_load_over_mean_load,WANO,I7,I,1,,,0.817138211670638
+window_load_over_mean_load,WANO,I7,I,2,,,1.828282518637602
+window_load_over_mean_load,WANO,I7,I,3,,,1.058218546363348
+window_load_over_mean_load,WANO,I7,I,4,,,0.776338630655203
+window_load_over_mean_load,WANO,I7,I,5,,,0.7885850311816359
+window_load_over_mean_load,WANO,I7,I,6,,,0.7831386701054351
+window_load_over_mean_load,WANO,I7,I,7,,,0.7701884974025338
+window_load_over_mean_load,WANO,I7,I,8,,,0.8932092108623843
+window_load_over_mean_load,WANO,I7,I,9,,,0.790951319959674
+window_load_over_mean_load,WANO,I7,I,10,,,0.7716751215511685
+window_load_over_mean_load,WANO,I7,I,11,,,0.7822604246461332
+window_load_over_mean_load,WANO,I7,I,12,,,1.8085111742459365
+window_load_over_mean_load,WANO,I7,I,13,,,1.0698785049665847
+window_load_over_mean_load,WANO,I7,I,14,,,0.9646042948197441
+window_load_over_mean_load,WANO,I7,I,15,,,0.9826038717194656
+window_load_over_mean_load,equal windows,I7,I,0,,,0.5194853466672172
+window_load_over_mean_load,equal windows,I7,I,1,,,1.8096463059121666
+window_load_over_mean_load,equal windows,I7,I,2,,,3.334554733782313
+window_load_over_mean_load,equal windows,I7,I,3,,,0.5142889279679351
+window_load_over_mean_load,equal windows,I7,I,4,,,0.5119086511871508
+window_load_over_mean_load,equal windows,I7,I,5,,,0.5102035184751594
+window_load_over_mean_load,equal windows,I7,I,6,,,0.5091441219665845
+window_load_over_mean_load,equal windows,I7,I,7,,,0.8691506706078804
+window_load_over_mean_load,equal windows,I7,I,8,,,0.9740448938302169
+window_load_over_mean_load,equal windows,I7,I,9,,,0.5043407237931582
+window_load_over_mean_load,equal windows,I7,I,10,,,0.5030336250252773
+window_load_over_mean_load,equal windows,I7,I,11,,,0.5028771411932326
+window_load_over_mean_load,equal windows,I7,I,12,,,3.3431345951450604
+window_load_over_mean_load,equal windows,I7,I,13,,,0.5776344988439894
+window_load_over_mean_load,equal windows,I7,I,14,,,0.5087347126271513
+window_load_over_mean_load,equal windows,I7,I,15,,,0.5078175329755075
+window_load_over_mean_load,WANO,T1,T,0,,,0.9971962344610688
+window_load_over_mean_load,WANO,T1,T,1,,,0.9699504569893239
+window_load_over_mean_load,WANO,T1,T,2,,,0.9264266440259336
+window_load_over_mean_load,WANO,T1,T,3,,,0.9489536369853172
+window_load_over_mean_load,WANO,T1,T,4,,,0.9430582397700399
+window_load_over_mean_load,WANO,T1,T,5,,,1.0965790293157953
+window_load_over_mean_load,WANO,T1,T,6,,,1.0691121373216463
+window_load_over_mean_load,WANO,T1,T,7,,,0.9273476223255346
+window_load_over_mean_load,WANO,T1,T,8,,,0.9962669097859089
+window_load_over_mean_load,WANO,T1,T,9,,,0.9467063040647893
+window_load_over_mean_load,WANO,T1,T,10,,,0.9858679198615719
+window_load_over_mean_load,WANO,T1,T,11,,,1.0370149967676683
+window_load_over_mean_load,WANO,T1,T,12,,,0.962145420325802
+window_load_over_mean_load,WANO,T1,T,13,,,0.9991069633378344
+window_load_over_mean_load,WANO,T1,T,14,,,0.9928781195946635
+window_load_over_mean_load,WANO,T1,T,15,,,1.1049923991513053
+window_load_over_mean_load,WANO,T1,T,16,,,1.0963969659157953
+window_load_over_mean_load,equal windows,T1,T,0,,,1.0470459228924345
+window_load_over_mean_load,equal windows,T1,T,1,,,0.629133021574108
+window_load_over_mean_load,equal windows,T1,T,2,,,0.8987362609434147
+window_load_over_mean_load,equal windows,T1,T,3,,,1.1070730664195252
+window_load_over_mean_load,equal windows,T1,T,4,,,0.6881125839724812
+window_load_over_mean_load,equal windows,T1,T,5,,,1.1621422005695454
+window_load_over_mean_load,equal windows,T1,T,6,,,0.8236521073977744
+window_load_over_mean_load,equal windows,T1,T,7,,,1.1829606568318833
+window_load_over_mean_load,equal windows,T1,T,8,,,0.805265384993172
+window_load_over_mean_load,equal windows,T1,T,9,,,1.171975039511964
+window_load_over_mean_load,equal windows,T1,T,10,,,0.9399196171177637
+window_load_over_mean_load,equal windows,T1,T,11,,,1.0696453833954374
+window_load_over_mean_load,equal windows,T1,T,12,,,1.1361424655016068
+window_load_over_mean_load,equal windows,T1,T,13,,,1.1126726987812183
+window_load_over_mean_load,equal windows,T1,T,14,,,1.00308607196757
+window_load_over_mean_load,equal windows,T1,T,15,,,1.1746308076811685
+window_load_over_mean_load,equal windows,T1,T,16,,,1.0478067104489315
+window_load_over_mean_load,WANO,T2,T,0,,,0.9659808695371025
+window_load_over_mean_load,WANO,T2,T,1,,,1.0077015136471787
+window_load_over_mean_load,WANO,T2,T,2,,,1.1826781584722417
+window_load_over_mean_load,WANO,T2,T,3,,,0.7840113245293644
+window_load_over_mean_load,WANO,T2,T,4,,,0.7899575322327944
+window_load_over_mean_load,WANO,T2,T,5,,,1.0834402541480643
+window_load_over_mean_load,WANO,T2,T,6,,,1.029116738204185
+window_load_over_mean_load,WANO,T2,T,7,,,0.9722067226537456
+window_load_over_mean_load,WANO,T2,T,8,,,1.3973707466874525
+window_load_over_mean_load,WANO,T2,T,9,,,0.9072980790700385
+window_load_over_mean_load,WANO,T2,T,10,,,0.8643627140407101
+window_load_over_mean_load,WANO,T2,T,11,,,0.9086263932403319
+window_load_over_mean_load,WANO,T2,T,12,,,0.9092227099478787
+window_load_over_mean_load,WANO,T2,T,13,,,0.8606528863907087
+window_load_over_mean_load,WANO,T2,T,14,,,0.8497306971386793
+window_load_over_mean_load,WANO,T2,T,15,,,0.914312000452744
+window_load_over_mean_load,WANO,T2,T,16,,,0.8775706500083652
+window_load_over_mean_load,WANO,T2,T,17,,,1.2125799973315772
+window_load_over_mean_load,WANO,T2,T,18,,,1.331903739959649
+window_load_over_mean_load,WANO,T2,T,19,,,1.1512762723071879
+window_load_over_mean_load,equal windows,T2,T,0,,,0.5519910744536759
+window_load_over_mean_load,equal windows,T2,T,1,,,0.5521342989775829
+window_load_over_mean_load,equal windows,T2,T,2,,,2.052235168225264
+window_load_over_mean_load,equal windows,T2,T,3,,,0.6460137331995097
+window_load_over_mean_load,equal windows,T2,T,4,,,0.5522922457951622
+window_load_over_mean_load,equal windows,T2,T,5,,,1.2858602803106391
+window_load_over_mean_load,equal windows,T2,T,6,,,1.4264431608857515
+window_load_over_mean_load,equal windows,T2,T,7,,,2.409018373686724
+window_load_over_mean_load,equal windows,T2,T,8,,,0.5520004738190512
+window_load_over_mean_load,equal windows,T2,T,9,,,0.5480719459381536
+window_load_over_mean_load,equal windows,T2,T,10,,,0.543716318836913
+window_load_over_mean_load,equal windows,T2,T,11,,,0.5585314024309691
+window_load_over_mean_load,equal windows,T2,T,12,,,1.4664508790639226
+window_load_over_mean_load,equal windows,T2,T,13,,,1.5042563400161395
+window_load_over_mean_load,equal windows,T2,T,14,,,0.5549571768508378
+window_load_over_mean_load,equal windows,T2,T,15,,,0.5340496622015956
+window_load_over_mean_load,equal windows,T2,T,16,,,0.9147204180382168
+window_load_over_mean_load,equal windows,T2,T,17,,,2.2760660578824443
+window_load_over_mean_load,equal windows,T2,T,18,,,0.5475016840262671
+window_load_over_mean_load,equal windows,T2,T,19,,,0.5236893053611799
+window_load_over_mean_load,WANO,T3,T,0,,,1.093048814257782
+window_load_over_mean_load,WANO,T3,T,1,,,1.067505864650824
+window_load_over_mean_load,WANO,T3,T,2,,,1.0178823793315919
+window_load_over_mean_load,WANO,T3,T,3,,,1.007904807191624
+window_load_over_mean_load,WANO,T3,T,4,,,0.9760275424028889
+window_load_over_mean_load,WANO,T3,T,5,,,1.1436335003436284
+window_load_over_mean_load,WANO,T3,T,6,,,1.0984925283331362
+window_load_over_mean_load,WANO,T3,T,7,,,0.607017961647276
+window_load_over_mean_load,WANO,T3,T,8,,,0.9325993026950199
+window_load_over_mean_load,WANO,T3,T,9,,,0.9926529767954745
+window_load_over_mean_load,WANO,T3,T,10,,,0.8600215464475843
+window_load_over_mean_load,WANO,T3,T,11,,,0.8532098488695431
+window_load_over_mean_load,WANO,T3,T,12,,,0.8545950922940581
+window_load_over_mean_load,WANO,T3,T,13,,,1.3255562331530146
+window_load_over_mean_load,WANO,T3,T,14,,,1.306952885376522
+window_load_over_mean_load,WANO,T3,T,15,,,0.9917023768511486
+window_load_over_mean_load,WANO,T3,T,16,,,1.16216945143894
+window_load_over_mean_load,WANO,T3,T,17,,,1.2002509130280512
+window_load_over_mean_load,WANO,T3,T,18,,,0.759538035946631
+window_load_over_mean_load,WANO,T3,T,19,,,0.7492379389452605
+window_load_over_mean_load,equal windows,T3,T,0,,,0.5460913059486644
+window_load_over_mean_load,equal windows,T3,T,1,,,0.5469575083091177
+window_load_over_mean_load,equal windows,T3,T,2,,,1.1598473939840734
+window_load_over_mean_load,equal windows,T3,T,3,,,1.2485273216758266
+window_load_over_mean_load,equal windows,T3,T,4,,,0.5483954134215128
+window_load_over_mean_load,equal windows,T3,T,5,,,0.5460943322433166
+window_load_over_mean_load,equal windows,T3,T,6,,,0.6780028024125969
+window_load_over_mean_load,equal windows,T3,T,7,,,2.1305793585163673
+window_load_over_mean_load,equal windows,T3,T,8,,,1.4598458955137286
+window_load_over_mean_load,equal windows,T3,T,9,,,1.3111355438854746
+window_load_over_mean_load,equal windows,T3,T,10,,,0.5762949469965312
+window_load_over_mean_load,equal windows,T3,T,11,,,0.5393794522754629
+window_load_over_mean_load,equal windows,T3,T,12,,,0.5381109920944745
+window_load_over_mean_load,equal windows,T3,T,13,,,0.6753298979832838
+window_load_over_mean_load,equal windows,T3,T,14,,,2.6325091185295366
+window_load_over_mean_load,equal windows,T3,T,15,,,0.7310023888671369
+window_load_over_mean_load,equal windows,T3,T,16,,,1.5010343299544338
+window_load_over_mean_load,equal windows,T3,T,17,,,1.5333664604206538
+window_load_over_mean_load,equal windows,T3,T,18,,,0.5690715602711919
+window_load_over_mean_load,equal windows,T3,T,19,,,0.5284239766966149
+window_load_over_mean_load,WANO,T4,T,0,,,0.9277390314007795
+window_load_over_mean_load,WANO,T4,T,1,,,0.9671402547707406
+window_load_over_mean_load,WANO,T4,T,2,,,0.9672063667597559
+window_load_over_mean_load,WANO,T4,T,3,,,0.9590851793135621
+window_load_over_mean_load,WANO,T4,T,4,,,0.9628112369796807
+window_load_over_mean_load,WANO,T4,T,5,,,1.0039066428729937
+window_load_over_mean_load,WANO,T4,T,6,,,0.998973657880161
+window_load_over_mean_load,WANO,T4,T,7,,,1.0378698689112649
+window_load_over_mean_load,WANO,T4,T,8,,,0.9759616737136049
+window_load_over_mean_load,WANO,T4,T,9,,,1.0435260075285084
+window_load_over_mean_load,WANO,T4,T,10,,,1.0290912489813948
+window_load_over_mean_load,WANO,T4,T,11,,,1.0295237567145539
+window_load_over_mean_load,WANO,T4,T,12,,,1.0803358584907816
+window_load_over_mean_load,WANO,T4,T,13,,,0.9420670012857651
+window_load_over_mean_load,WANO,T4,T,14,,,0.9588438996437211
+window_load_over_mean_load,WANO,T4,T,15,,,0.9388039493465183
+window_load_over_mean_load,WANO,T4,T,16,,,1.0472373348736734
+window_load_over_mean_load,WANO,T4,T,17,,,1.0400835336106047
+window_load_over_mean_load,WANO,T4,T,18,,,1.070909250788527
+window_load_over_mean_load,WANO,T4,T,19,,,1.0188842461334082
+window_load_over_mean_load,equal windows,T4,T,0,,,0.9277390314007795
+window_load_over_mean_load,equal windows,T4,T,1,,,0.9671402547707406
+window_load_over_mean_load,equal windows,T4,T,2,,,0.8891059188200676
+window_load_over_mean_load,equal windows,T4,T,3,,,0.9630368829797817
+window_load_over_mean_load,equal windows,T4,T,4,,,0.9622835790897873
+window_load_over_mean_load,equal windows,T4,T,5,,,0.9290127620338389
+window_load_over_mean_load,equal windows,T4,T,6,,,0.9828429659452051
+window_load_over_mean_load,equal windows,T4,T,7,,,0.9803042308112838
+window_load_over_mean_load,equal windows,T4,T,8,,,0.9814757790355504
+window_load_over_mean_load,equal windows,T4,T,9,,,0.9720674699907194
+window_load_over_mean_load,equal windows,T4,T,10,,,1.0251301695867763
+window_load_over_mean_load,equal windows,T4,T,11,,,1.0390490563562482
+window_load_over_mean_load,equal windows,T4,T,12,,,0.935832591894861
+window_load_over_mean_load,equal windows,T4,T,13,,,1.0859037881456022
+window_load_over_mean_load,equal windows,T4,T,14,,,1.097266614707497
+window_load_over_mean_load,equal windows,T4,T,15,,,0.9140706685043758
+window_load_over_mean_load,equal windows,T4,T,16,,,1.1417128299790094
+window_load_over_mean_load,equal windows,T4,T,17,,,1.116231909025941
+window_load_over_mean_load,equal windows,T4,T,18,,,0.9134689026621878
+window_load_over_mean_load,equal windows,T4,T,19,,,1.1763245942597473
+window_load_over_mean_load,WANO,T5,T,0,,,1.0172947239866077
+window_load_over_mean_load,WANO,T5,T,1,,,0.9885556279344048
+window_load_over_mean_load,WANO,T5,T,2,,,1.0520389141746238
+window_load_over_mean_load,WANO,T5,T,3,,,1.0014220967015273
+window_load_over_mean_load,WANO,T5,T,4,,,1.0174885288836995
+window_load_over_mean_load,WANO,T5,T,5,,,1.0063916731150933
+window_load_over_mean_load,WANO,T5,T,6,,,0.9799882019653393
+window_load_over_mean_load,WANO,T5,T,7,,,0.9801313400716531
+window_load_over_mean_load,WANO,T5,T,8,,,0.9634245588425128
+window_load_over_mean_load,WANO,T5,T,9,,,0.9207915329719287
+window_load_over_mean_load,WANO,T5,T,10,,,0.8928253059328091
+window_load_over_mean_load,WANO,T5,T,11,,,0.9511626010073811
+window_load_over_mean_load,WANO,T5,T,12,,,0.9866839880531929
+window_load_over_mean_load,WANO,T5,T,13,,,0.8706204938041824
+window_load_over_mean_load,WANO,T5,T,14,,,1.0164772227563288
+window_load_over_mean_load,WANO,T5,T,15,,,1.0897265657898139
+window_load_over_mean_load,WANO,T5,T,16,,,1.0850632356705177
+window_load_over_mean_load,WANO,T5,T,17,,,0.7523350855677813
+window_load_over_mean_load,WANO,T5,T,18,,,1.217875485812346
+window_load_over_mean_load,WANO,T5,T,19,,,1.2097028169582569
+window_load_over_mean_load,equal windows,T5,T,0,,,0.6421027783282499
+window_load_over_mean_load,equal windows,T5,T,1,,,0.6229091012200766
+window_load_over_mean_load,equal windows,T5,T,2,,,0.5765574527703741
+window_load_over_mean_load,equal windows,T5,T,3,,,0.729588194860022
+window_load_over_mean_load,equal windows,T5,T,4,,,0.7215126897808821
+window_load_over_mean_load,equal windows,T5,T,5,,,0.705211500481458
+window_load_over_mean_load,equal windows,T5,T,6,,,0.8172325688640247
+window_load_over_mean_load,equal windows,T5,T,7,,,0.8088622101358245
+window_load_over_mean_load,equal windows,T5,T,8,,,0.867356462916378
+window_load_over_mean_load,equal windows,T5,T,9,,,0.9169567478983492
+window_load_over_mean_load,equal windows,T5,T,10,,,1.020229354854379
+window_load_over_mean_load,equal windows,T5,T,11,,,0.947035767970726
+window_load_over_mean_load,equal windows,T5,T,12,,,1.0942570568438479
+window_load_over_mean_load,equal windows,T5,T,13,,,1.214433149408828
+window_load_over_mean_load,equal windows,T5,T,14,,,1.2411746652619442
+window_load_over_mean_load,equal windows,T5,T,15,,,1.2659282739727604
+window_load_over_mean_load,equal windows,T5,T,16,,,1.3781246160659808
+window_load_over_mean_load,equal windows,T5,T,17,,,1.3601012981190153
+window_load_over_mean_load,equal windows,T5,T,18,,,1.5041348060684612
+window_load_over_mean_load,equal windows,T5,T,19,,,1.566291304178418
+window_load_over_mean_load,WANO,T6,T,0,,,0.9509655228586092
+window_load_over_mean_load,WANO,T6,T,1,,,0.9033222657678601
+window_load_over_mean_load,WANO,T6,T,2,,,0.9028782665889141
+window_load_over_mean_load,WANO,T6,T,3,,,0.9516967668933961
+window_load_over_mean_load,WANO,T6,T,4,,,0.9532015150380125
+window_load_over_mean_load,WANO,T6,T,5,,,0.9402871227687205
+window_load_over_mean_load,WANO,T6,T,6,,,0.9104796396533994
+window_load_over_mean_load,WANO,T6,T,7,,,0.968221612101236
+window_load_over_mean_load,WANO,T6,T,8,,,0.9249428475368038
+window_load_over_mean_load,WANO,T6,T,9,,,0.9865737400220843
+window_load_over_mean_load,WANO,T6,T,10,,,0.9869002644610746
+window_load_over_mean_load,WANO,T6,T,11,,,0.97622659994106
+window_load_over_mean_load,WANO,T6,T,12,,,1.046910147237369
+window_load_over_mean_load,WANO,T6,T,13,,,1.044130111373103
+window_load_over_mean_load,WANO,T6,T,14,,,0.997495628988674
+window_load_over_mean_load,WANO,T6,T,15,,,1.081211194397942
+window_load_over_mean_load,WANO,T6,T,16,,,1.0507123764795518
+window_load_over_mean_load,WANO,T6,T,17,,,1.0095365083400545
+window_load_over_mean_load,WANO,T6,T,18,,,1.0850207974786181
+window_load_over_mean_load,WANO,T6,T,19,,,1.3292870720735157
+window_load_over_mean_load,equal windows,T6,T,0,,,0.6328216891952169
+window_load_over_mean_load,equal windows,T6,T,1,,,0.6304270419062236
+window_load_over_mean_load,equal windows,T6,T,2,,,0.5910390575250286
+window_load_over_mean_load,equal windows,T6,T,3,,,0.6127492349315636
+window_load_over_mean_load,equal windows,T6,T,4,,,0.7281962146142811
+window_load_over_mean_load,equal windows,T6,T,5,,,0.7601899697711562
+window_load_over_mean_load,equal windows,T6,T,6,,,0.7066411292033223
+window_load_over_mean_load,equal windows,T6,T,7,,,0.7973790655571318
+window_load_over_mean_load,equal windows,T6,T,8,,,0.8397949860611064
+window_load_over_mean_load,equal windows,T6,T,9,,,0.8831563304817354
+window_load_over_mean_load,equal windows,T6,T,10,,,0.9076463068902938
+window_load_over_mean_load,equal windows,T6,T,11,,,1.0602598704777078
+window_load_over_mean_load,equal windows,T6,T,12,,,0.9645241768350933
+window_load_over_mean_load,equal windows,T6,T,13,,,1.2408710901813103
+window_load_over_mean_load,equal windows,T6,T,14,,,1.046910147237369
+window_load_over_mean_load,equal windows,T6,T,15,,,1.3908460976791948
+window_load_over_mean_load,equal windows,T6,T,16,,,1.512219686074351
+window_load_over_mean_load,equal windows,T6,T,17,,,1.1401750068367484
+window_load_over_mean_load,equal windows,T6,T,18,,,1.7191512879122532
+window_load_over_mean_load,equal windows,T6,T,19,,,1.8350016106289118
+window_load_over_mean_load,WANO,S4,S,0,,,1.1530073489622457
+window_load_over_mean_load,WANO,S4,S,1,,,0.7938858342617721
+window_load_over_mean_load,WANO,S4,S,2,,,0.7221723824594789
+window_load_over_mean_load,WANO,S4,S,3,,,0.8110421735142554
+window_load_over_mean_load,WANO,S4,S,4,,,0.8021392171802554
+window_load_over_mean_load,WANO,S4,S,5,,,1.107288467004472
+window_load_over_mean_load,WANO,S4,S,6,,,1.0881239352929295
+window_load_over_mean_load,WANO,S4,S,7,,,1.2689065040254106
+window_load_over_mean_load,WANO,S4,S,8,,,1.0028363475598685
+window_load_over_mean_load,WANO,S4,S,9,,,1.2505977897393121
+window_load_over_mean_load,equal windows,S4,S,0,,,0.9860194254177199
+window_load_over_mean_load,equal windows,S4,S,1,,,2.159206524425215
+window_load_over_mean_load,equal windows,S4,S,2,,,0.5023225986186917
+window_load_over_mean_load,equal windows,S4,S,3,,,0.5023224345248354
+window_load_over_mean_load,equal windows,S4,S,4,,,1.2179372624794094
+window_load_over_mean_load,equal windows,S4,S,5,,,0.5214466521710265
+window_load_over_mean_load,equal windows,S4,S,6,,,0.5217761695385736
+window_load_over_mean_load,equal windows,S4,S,7,,,1.8029888521706934
+window_load_over_mean_load,equal windows,S4,S,8,,,0.5051453005157158
+window_load_over_mean_load,equal windows,S4,S,9,,,1.2808347801381195
+window_load_over_mean_load,WANO,S5,S,0,,,0.8918580568653353
+window_load_over_mean_load,WANO,S5,S,1,,,1.1636919871581715
+window_load_over_mean_load,WANO,S5,S,2,,,1.0911368332847533
+window_load_over_mean_load,WANO,S5,S,3,,,1.0286035728942935
+window_load_over_mean_load,WANO,S5,S,4,,,1.0203079741336858
+window_load_over_mean_load,WANO,S5,S,5,,,1.2261387629135292
+window_load_over_mean_load,WANO,S5,S,6,,,0.8604839808426772
+window_load_over_mean_load,WANO,S5,S,7,,,0.8831448678246266
+window_load_over_mean_load,WANO,S5,S,8,,,1.3268185661213951
+window_load_over_mean_load,WANO,S5,S,9,,,0.9531509768456493
+window_load_over_mean_load,WANO,S5,S,10,,,1.0611423770894755
+window_load_over_mean_load,WANO,S5,S,11,,,0.4935220440264073
+window_load_over_mean_load,equal windows,S5,S,0,,,0.5053919561220438
+window_load_over_mean_load,equal windows,S5,S,1,,,2.3157014201922004
+window_load_over_mean_load,equal windows,S5,S,2,,,1.1043725204341543
+window_load_over_mean_load,equal windows,S5,S,3,,,0.4996488455734253
+window_load_over_mean_load,equal windows,S5,S,4,,,0.49964781313045875
+window_load_over_mean_load,equal windows,S5,S,5,,,1.5359315608541804
+window_load_over_mean_load,equal windows,S5,S,6,,,0.5150347003814328
+window_load_over_mean_load,equal windows,S5,S,7,,,0.5107457025089587
+window_load_over_mean_load,equal windows,S5,S,8,,,1.006799027010314
+window_load_over_mean_load,equal windows,S5,S,9,,,1.6514913125774604
+window_load_over_mean_load,equal windows,S5,S,10,,,1.3000834067783653
+window_load_over_mean_load,equal windows,S5,S,11,,,0.5551517344370052
+window_load_over_mean_load,WANO,S6,S,0,,,1.0300907425336039
+window_load_over_mean_load,WANO,S6,S,1,,,1.1098131127278956
+window_load_over_mean_load,WANO,S6,S,2,,,1.289543865212146
+window_load_over_mean_load,WANO,S6,S,3,,,0.5791018929830722
+window_load_over_mean_load,WANO,S6,S,4,,,0.9439105942359555
+window_load_over_mean_load,WANO,S6,S,5,,,1.078684732877088
+window_load_over_mean_load,WANO,S6,S,6,,,1.054366285712029
+window_load_over_mean_load,WANO,S6,S,7,,,1.0762286948854107
+window_load_over_mean_load,WANO,S6,S,8,,,1.0248152029237572
+window_load_over_mean_load,WANO,S6,S,9,,,1.0019446160953682
+window_load_over_mean_load,WANO,S6,S,10,,,1.0081833651877694
+window_load_over_mean_load,WANO,S6,S,11,,,0.9892871676029927
+window_load_over_mean_load,WANO,S6,S,12,,,1.0283762407733887
+window_load_over_mean_load,WANO,S6,S,13,,,0.9740073987071234
+window_load_over_mean_load,WANO,S6,S,14,,,0.9958194285065899
+window_load_over_mean_load,WANO,S6,S,15,,,0.9808587097424963
+window_load_over_mean_load,WANO,S6,S,16,,,0.9722685071991672
+window_load_over_mean_load,WANO,S6,S,17,,,0.9376806752861031
+window_load_over_mean_load,WANO,S6,S,18,,,0.925018766808043
+window_load_over_mean_load,equal windows,S6,S,0,,,2.0743637603497533
+window_load_over_mean_load,equal windows,S6,S,1,,,2.1578833195548612
+window_load_over_mean_load,equal windows,S6,S,2,,,2.0619779130387323
+window_load_over_mean_load,equal windows,S6,S,3,,,1.4864557793326012
+window_load_over_mean_load,equal windows,S6,S,4,,,1.3302507105620038
+window_load_over_mean_load,equal windows,S6,S,5,,,1.1470314417240002
+window_load_over_mean_load,equal windows,S6,S,6,,,1.1306533756361667
+window_load_over_mean_load,equal windows,S6,S,7,,,0.9488372324798284
+window_load_over_mean_load,equal windows,S6,S,8,,,0.8572824620108207
+window_load_over_mean_load,equal windows,S6,S,9,,,0.7362371053144149
+window_load_over_mean_load,equal windows,S6,S,10,,,0.6781012237024394
+window_load_over_mean_load,equal windows,S6,S,11,,,0.6529542903492377
+window_load_over_mean_load,equal windows,S6,S,12,,,0.5934368328371751
+window_load_over_mean_load,equal windows,S6,S,13,,,0.5608082063156925
+window_load_over_mean_load,equal windows,S6,S,14,,,0.5299912797487853
+window_load_over_mean_load,equal windows,S6,S,15,,,0.5258685059727084
+window_load_over_mean_load,equal windows,S6,S,16,,,0.5114319753579206
+window_load_over_mean_load,equal windows,S6,S,17,,,0.5088129095224192
+window_load_over_mean_load,equal windows,S6,S,18,,,0.5076216761904389
+window_load_over_mean_load,WANO,O1,O,0,,,0.7948269412798051
+window_load_over_mean_load,WANO,O1,O,1,,,0.9406941985837519
+window_load_over_mean_load,WANO,O1,O,2,,,1.11726262834276
+window_load_over_mean_load,WANO,O1,O,3,,,1.0855875478039694
+window_load_over_mean_load,WANO,O1,O,4,,,0.9782219282984
+window_load_over_mean_load,WANO,O1,O,5,,,0.9303002924432472
+window_load_over_mean_load,WANO,O1,O,6,,,1.1185245748673323
+window_load_over_mean_load,WANO,O1,O,7,,,0.9432278373754489
+window_load_over_mean_load,WANO,O1,O,8,,,0.9771820842247899
+window_load_over_mean_load,WANO,O1,O,9,,,0.965925292017557
+window_load_over_mean_load,WANO,O1,O,10,,,1.121187323978721
+window_load_over_mean_load,WANO,O1,O,11,,,1.0270593507842172
+window_load_over_mean_load,equal windows,O1,O,0,,,0.5203270392287774
+window_load_over_mean_load,equal windows,O1,O,1,,,0.565066078118373
+window_load_over_mean_load,equal windows,O1,O,2,,,0.6501280225164067
+window_load_over_mean_load,equal windows,O1,O,3,,,0.8995078008241549
+window_load_over_mean_load,equal windows,O1,O,4,,,0.9935710537972227
+window_load_over_mean_load,equal windows,O1,O,5,,,1.1338748367781224
+window_load_over_mean_load,equal windows,O1,O,6,,,1.140485741631833
+window_load_over_mean_load,equal windows,O1,O,7,,,1.2181698165844896
+window_load_over_mean_load,equal windows,O1,O,8,,,1.2098396917013472
+window_load_over_mean_load,equal windows,O1,O,9,,,1.2198610299604438
+window_load_over_mean_load,equal windows,O1,O,10,,,1.2243352917738453
+window_load_over_mean_load,equal windows,O1,O,11,,,1.224833597084984
+window_load_over_mean_load,WANO,O2,O,0,,,1.0571648223430192
+window_load_over_mean_load,WANO,O2,O,1,,,1.0864972652546887
+window_load_over_mean_load,WANO,O2,O,2,,,0.8175821654890731
+window_load_over_mean_load,WANO,O2,O,3,,,1.1206198943510863
+window_load_over_mean_load,WANO,O2,O,4,,,1.0860930310130434
+window_load_over_mean_load,WANO,O2,O,5,,,1.1122229585181624
+window_load_over_mean_load,WANO,O2,O,6,,,1.1271726836788174
+window_load_over_mean_load,WANO,O2,O,7,,,1.0697297975105116
+window_load_over_mean_load,WANO,O2,O,8,,,0.9271024502819233
+window_load_over_mean_load,WANO,O2,O,9,,,0.866995423852132
+window_load_over_mean_load,WANO,O2,O,10,,,0.8542230456794027
+window_load_over_mean_load,WANO,O2,O,11,,,0.874596462028139
+window_load_over_mean_load,equal windows,O2,O,0,,,1.7413004732685133
+window_load_over_mean_load,equal windows,O2,O,1,,,1.0970022776458714
+window_load_over_mean_load,equal windows,O2,O,2,,,1.366783105057048
+window_load_over_mean_load,equal windows,O2,O,3,,,1.1795685940984795
+window_load_over_mean_load,equal windows,O2,O,4,,,1.223708342499641
+window_load_over_mean_load,equal windows,O2,O,5,,,1.1529639897517
+window_load_over_mean_load,equal windows,O2,O,6,,,1.152091947607646
+window_load_over_mean_load,equal windows,O2,O,7,,,0.938942808433112
+window_load_over_mean_load,equal windows,O2,O,8,,,0.6022832500518912
+window_load_over_mean_load,equal windows,O2,O,9,,,0.5161787261151161
+window_load_over_mean_load,equal windows,O2,O,10,,,0.5149660764218177
+window_load_over_mean_load,equal windows,O2,O,11,,,0.5142104090491629
+window_load_over_mean_load,WANO,O3,O,0,,,1.1436665056491901
+window_load_over_mean_load,WANO,O3,O,1,,,1.0446146409293822
+window_load_over_mean_load,WANO,O3,O,2,,,1.0029028886568259
+window_load_over_mean_load,WANO,O3,O,3,,,0.9702746290593899
+window_load_over_mean_load,WANO,O3,O,4,,,0.9252172829350008
+window_load_over_mean_load,WANO,O3,O,5,,,0.9579724049437575
+window_load_over_mean_load,WANO,O3,O,6,,,1.0293160346232677
+window_load_over_mean_load,WANO,O3,O,7,,,0.9917882765452583
+window_load_over_mean_load,WANO,O3,O,8,,,0.9768195741540853
+window_load_over_mean_load,WANO,O3,O,9,,,0.9898035413858964
+window_load_over_mean_load,WANO,O3,O,10,,,0.976662836718291
+window_load_over_mean_load,WANO,O3,O,11,,,1.0702463704363816
+window_load_over_mean_load,WANO,O3,O,12,,,0.9229411453651174
+window_load_over_mean_load,WANO,O3,O,13,,,0.9977738685981562
+window_load_over_mean_load,equal windows,O3,O,0,,,1.1514319255076093
+window_load_over_mean_load,equal windows,O3,O,1,,,1.050452632198676
+window_load_over_mean_load,equal windows,O3,O,2,,,0.9233170695867189
+window_load_over_mean_load,equal windows,O3,O,3,,,0.8361388221571581
+window_load_over_mean_load,equal windows,O3,O,4,,,0.8404141033028151
+window_load_over_mean_load,equal windows,O3,O,5,,,0.7994326028448496
+window_load_over_mean_load,equal windows,O3,O,6,,,0.7863082537796812
+window_load_over_mean_load,equal windows,O3,O,7,,,0.7862353662605286
+window_load_over_mean_load,equal windows,O3,O,8,,,1.084849763826624
+window_load_over_mean_load,equal windows,O3,O,9,,,1.1712680890028278
+window_load_over_mean_load,equal windows,O3,O,10,,,1.1429005811595718
+window_load_over_mean_load,equal windows,O3,O,11,,,1.1850748325512648
+window_load_over_mean_load,equal windows,O3,O,12,,,1.1766736600647791
+window_load_over_mean_load,equal windows,O3,O,13,,,1.0655022977568962
+window_load_over_mean_load,WANO,O4,O,0,,,0.9721065848320491
+window_load_over_mean_load,WANO,O4,O,1,,,1.0118291115852571
+window_load_over_mean_load,WANO,O4,O,2,,,0.9426668796843032
+window_load_over_mean_load,WANO,O4,O,3,,,0.9657528521058814
+window_load_over_mean_load,WANO,O4,O,4,,,0.9703985083921721
+window_load_over_mean_load,WANO,O4,O,5,,,0.953048637639954
+window_load_over_mean_load,WANO,O4,O,6,,,0.9571210909212623
+window_load_over_mean_load,WANO,O4,O,7,,,0.9805117112083972
+window_load_over_mean_load,WANO,O4,O,8,,,0.9949950055300193
+window_load_over_mean_load,WANO,O4,O,9,,,0.9731618711196863
+window_load_over_mean_load,WANO,O4,O,10,,,1.028514971207094
+window_load_over_mean_load,WANO,O4,O,11,,,0.8991516418092768
+window_load_over_mean_load,WANO,O4,O,12,,,0.936099958215881
+window_load_over_mean_load,WANO,O4,O,13,,,0.8907038268303379
+window_load_over_mean_load,WANO,O4,O,14,,,1.0117290019300105
+window_load_over_mean_load,WANO,O4,O,15,,,1.0470906596988403
+window_load_over_mean_load,WANO,O4,O,16,,,1.1812671705867381
+window_load_over_mean_load,WANO,O4,O,17,,,1.2838505167028391
+window_load_over_mean_load,equal windows,O4,O,0,,,1.8424211211712518
+window_load_over_mean_load,equal windows,O4,O,1,,,0.9963423964598246
+window_load_over_mean_load,equal windows,O4,O,2,,,0.824062827530658
+window_load_over_mean_load,equal windows,O4,O,3,,,0.7432690278477365
+window_load_over_mean_load,equal windows,O4,O,4,,,0.6961803725466756
+window_load_over_mean_load,equal windows,O4,O,5,,,0.6646468521167597
+window_load_over_mean_load,equal windows,O4,O,6,,,0.6429800613033212
+window_load_over_mean_load,equal windows,O4,O,7,,,0.6299280706096622
+window_load_over_mean_load,equal windows,O4,O,8,,,0.6217729543004377
+window_load_over_mean_load,equal windows,O4,O,9,,,0.6240391431779366
+window_load_over_mean_load,equal windows,O4,O,10,,,0.649564356804819
+window_load_over_mean_load,equal windows,O4,O,11,,,0.6799606976554413
+window_load_over_mean_load,equal windows,O4,O,12,,,0.7557792323779632
+window_load_over_mean_load,equal windows,O4,O,13,,,0.8975008754171198
+window_load_over_mean_load,equal windows,O4,O,14,,,1.079996970444834
+window_load_over_mean_load,equal windows,O4,O,15,,,1.2901023408303987
+window_load_over_mean_load,equal windows,O4,O,16,,,1.8421132656478276
+window_load_over_mean_load,equal windows,O4,O,17,,,2.5193394337573327
+window_load_over_mean_load,WANO,O5,O,0,,,0.9461438339391482
+window_load_over_mean_load,WANO,O5,O,1,,,0.9161898641194014
+window_load_over_mean_load,WANO,O5,O,2,,,1.0023379117824356
+window_load_over_mean_load,WANO,O5,O,3,,,0.9735397838969008
+window_load_over_mean_load,WANO,O5,O,4,,,1.0468485583111342
+window_load_over_mean_load,WANO,O5,O,5,,,1.0529568139390224
+window_load_over_mean_load,WANO,O5,O,6,,,1.0319346913806122
+window_load_over_mean_load,WANO,O5,O,7,,,1.0026172462772285
+window_load_over_mean_load,WANO,O5,O,8,,,0.9521356029372198
+window_load_over_mean_load,WANO,O5,O,9,,,1.0128673011926346
+window_load_over_mean_load,WANO,O5,O,10,,,0.9854658714042417
+window_load_over_mean_load,WANO,O5,O,11,,,1.0322249320539834
+window_load_over_mean_load,WANO,O5,O,12,,,0.9690772273576894
+window_load_over_mean_load,WANO,O5,O,13,,,1.0233092903682701
+window_load_over_mean_load,WANO,O5,O,14,,,0.9945394426219427
+window_load_over_mean_load,WANO,O5,O,15,,,1.005338010344726
+window_load_over_mean_load,WANO,O5,O,16,,,1.0150008071136334
+window_load_over_mean_load,WANO,O5,O,17,,,0.9995016056830461
+window_load_over_mean_load,WANO,O5,O,18,,,0.9982416414993943
+window_load_over_mean_load,WANO,O5,O,19,,,1.0397295637773358
+window_load_over_mean_load,equal windows,O5,O,0,,,0.6717987598502985
+window_load_over_mean_load,equal windows,O5,O,1,,,0.970754352686916
+window_load_over_mean_load,equal windows,O5,O,2,,,1.7912285249286795
+window_load_over_mean_load,equal windows,O5,O,3,,,2.504235128522149
+window_load_over_mean_load,equal windows,O5,O,4,,,2.424718141679335
+window_load_over_mean_load,equal windows,O5,O,5,,,2.0209612797476195
+window_load_over_mean_load,equal windows,O5,O,6,,,1.466677873750433
+window_load_over_mean_load,equal windows,O5,O,7,,,1.1649641898560184
+window_load_over_mean_load,equal windows,O5,O,8,,,1.0094256954212144
+window_load_over_mean_load,equal windows,O5,O,9,,,0.8037202714152478
+window_load_over_mean_load,equal windows,O5,O,10,,,0.6232636481262681
+window_load_over_mean_load,equal windows,O5,O,11,,,0.5391771984333765
+window_load_over_mean_load,equal windows,O5,O,12,,,0.5108885876382716
+window_load_over_mean_load,equal windows,O5,O,13,,,0.5024509190602681
+window_load_over_mean_load,equal windows,O5,O,14,,,0.5000268906575088
+window_load_over_mean_load,equal windows,O5,O,15,,,0.49933807641791206
+window_load_over_mean_load,equal windows,O5,O,16,,,0.4991429524232005
+window_load_over_mean_load,equal windows,O5,O,17,,,0.4990877275552508
+window_load_over_mean_load,equal windows,O5,O,18,,,0.499072101484892
+window_load_over_mean_load,equal windows,O5,O,19,,,0.499067680345142
+histogram_bin,WANO,,,,0.4,0.5,1.0
+histogram_bin,WANO,,,,0.5,0.6,1.0
+histogram_bin,WANO,,,,0.6,0.7,3.0
+histogram_bin,WANO,,,,0.7,0.8,15.0
+histogram_bin,WANO,,,,0.8,0.9,28.0
+histogram_bin,WANO,,,,0.9,1.0,113.0
+histogram_bin,WANO,,,,1.0,1.1,120.0
+histogram_bin,WANO,,,,1.1,1.2,19.0
+histogram_bin,WANO,,,,1.2,1.3,11.0
+histogram_bin,WANO,,,,1.3,1.4,6.0
+histogram_bin,WANO,,,,1.4,1.5,1.0
+histogram_bin,WANO,,,,1.5,1.6,0.0
+histogram_bin,WANO,,,,1.6,1.7,0.0
+histogram_bin,WANO,,,,1.7,1.8,0.0
+histogram_bin,WANO,,,,1.8,1.9,2.0
+histogram_bin,WANO,,,,1.9,2.0,0.0
+histogram_bin,WANO,,,,2.0,2.1,0.0
+histogram_bin,WANO,,,,2.1,2.2,0.0
+histogram_bin,WANO,,,,2.2,2.3,0.0
+histogram_bin,WANO,,,,2.3,2.4,0.0
+histogram_bin,WANO,,,,2.4,2.5,0.0
+histogram_bin,WANO,,,,2.5,2.6,0.0
+histogram_bin,WANO,,,,2.6,2.7,0.0
+histogram_bin,WANO,,,,2.7,2.8,0.0
+histogram_bin,WANO,,,,2.8,2.9,0.0
+histogram_bin,WANO,,,,2.9,3.0,0.0
+histogram_bin,WANO,,,,3.0,3.1,0.0
+histogram_bin,WANO,,,,3.1,3.2,0.0
+histogram_bin,WANO,,,,3.2,3.3,0.0
+histogram_bin,WANO,,,,3.3,3.4,0.0
+count_within_10pct,WANO,,,,,,233.0
+share_within_10pct,WANO,,,,,,0.728125
+histogram_bin,equal windows,,,,0.4,0.5,7.0
+histogram_bin,equal windows,,,,0.5,0.6,58.0
+histogram_bin,equal windows,,,,0.6,0.7,38.0
+histogram_bin,equal windows,,,,0.7,0.8,17.0
+histogram_bin,equal windows,,,,0.8,0.9,24.0
+histogram_bin,equal windows,,,,0.9,1.0,40.0
+histogram_bin,equal windows,,,,1.0,1.1,32.0
+histogram_bin,equal windows,,,,1.1,1.2,35.0
+histogram_bin,equal windows,,,,1.2,1.3,18.0
+histogram_bin,equal windows,,,,1.3,1.4,10.0
+histogram_bin,equal windows,,,,1.4,1.5,5.0
+histogram_bin,equal windows,,,,1.5,1.6,8.0
+histogram_bin,equal windows,,,,1.6,1.7,2.0
+histogram_bin,equal windows,,,,1.7,1.8,3.0
+histogram_bin,equal windows,,,,1.8,1.9,5.0
+histogram_bin,equal windows,,,,1.9,2.0,0.0
+histogram_bin,equal windows,,,,2.0,2.1,5.0
+histogram_bin,equal windows,,,,2.1,2.2,3.0
+histogram_bin,equal windows,,,,2.2,2.3,1.0
+histogram_bin,equal windows,,,,2.3,2.4,1.0
+histogram_bin,equal windows,,,,2.4,2.5,3.0
+histogram_bin,equal windows,,,,2.5,2.6,2.0
+histogram_bin,equal windows,,,,2.6,2.7,1.0
+histogram_bin,equal windows,,,,2.7,2.8,0.0
+histogram_bin,equal windows,,,,2.8,2.9,0.0
+histogram_bin,equal windows,,,,2.9,3.0,0.0
+histogram_bin,equal windows,,,,3.0,3.1,0.0
+histogram_bin,equal windows,,,,3.1,3.2,0.0
+histogram_bin,equal windows,,,,3.2,3.3,0.0
+histogram_bin,equal windows,,,,3.3,3.4,2.0
+count_within_10pct,equal windows,,,,,,72.0
+share_within_10pct,equal windows,,,,,,0.225
+n_windows,,,,,,,320.0
+n_flows,,,,,,,21.0

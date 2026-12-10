@@ -1,0 +1,117 @@
+flow,family,dim,sigma1,band,field,has_field,re_kind,n_re,method,run_label,lr,seed,error
+P1,P,2,0.46088351508715203,<0.8,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.005458327326304726
+P1,P,2,0.46088351508715203,<0.8,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.007329485145253869
+P1,P,2,0.46088351508715203,<0.8,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.043289249974533796
+P1,P,2,0.46088351508715203,<0.8,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.052332565110645775
+P2,P,3,0.5228034207514141,<0.8,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.013067797552848053
+P2,P,3,0.5228034207514141,<0.8,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.004,0,0.014045573753797851
+P2,P,3,0.5228034207514141,<0.8,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.10640602645486062
+P2,P,3,0.5228034207514141,<0.8,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.004,0,0.10376475353028951
+P3,P,2,1.0383435083160504,0.8-1.2,temperature,1,interpolation,3,single network,single_x1.2,0.004,0,0.0031726291571299308
+P3,P,2,1.0383435083160504,0.8-1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.004,0,0.004583065393479682
+P3,P,2,1.0383435083160504,0.8-1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.004,0,0.011106954142010088
+P3,P,2,1.0383435083160504,0.8-1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.004,0,0.01886265427863719
+P4,P,2,1.12060481698803,0.8-1.2,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.017683606788106588
+P4,P,2,1.12060481698803,0.8-1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.004,0,0.031051105689329384
+P4,P,2,1.12060481698803,0.8-1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.390784200926078
+P4,P,2,1.12060481698803,0.8-1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.004,0,0.3284975896299595
+P5,P,3,1.8290465927241375,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,0.05180787237810572
+P5,P,3,1.8290465927241375,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.001,0,0.052419480296867424
+P5,P,3,1.8290465927241375,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,0.18088511835781687
+P5,P,3,1.8290465927241375,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.001,0,0.15420267965761933
+I1,I,3,0.3153311718352961,<0.8,temperature,1,interpolation,3,single network,single_x1.2,0.004,0,0.010407704264252145
+I1,I,3,0.3153311718352961,<0.8,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.004,0,0.007143364499959556
+I1,I,3,0.3153311718352961,<0.8,temperature,1,extrapolation,2,single network,single_x1.2,0.004,0,0.029651525223478907
+I1,I,3,0.3153311718352961,<0.8,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.004,0,0.03041594951183119
+I2,I,2,0.5535661019058485,<0.8,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.009865256932193976
+I2,I,2,0.5535661019058485,<0.8,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.013924480450363153
+I2,I,2,0.5535661019058485,<0.8,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.09230965139877759
+I2,I,2,0.5535661019058485,<0.8,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.10153463596858368
+I3,I,2,0.788306536745601,<0.8,temperature,1,interpolation,3,single network,single_x1.2,0.004,0,0.006401270902157223
+I3,I,2,0.788306536745601,<0.8,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.00408130645548741
+I3,I,2,0.788306536745601,<0.8,temperature,1,extrapolation,2,single network,single_x1.2,0.004,0,0.02476658413435575
+I3,I,2,0.788306536745601,<0.8,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.014258890334277161
+I4,I,2,0.9255334609917852,0.8-1.2,temperature,1,interpolation,3,single network,single_x1.2,0.0005,0,0.6829653265863752
+I4,I,2,0.9255334609917852,0.8-1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.45145217742805044
+I4,I,2,0.9255334609917852,0.8-1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.0005,0,0.8866928967463086
+I4,I,2,0.9255334609917852,0.8-1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.5875029133714901
+I5,I,2,1.0300325820740697,0.8-1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,0.6919008083515651
+I5,I,2,1.0300325820740697,0.8-1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.39211832824713494
+I5,I,2,1.0300325820740697,0.8-1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,1.0917282624539757
+I5,I,2,1.0300325820740697,0.8-1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.637908391721054
+I6,I,3,1.2167203579840038,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.07780648827778604
+I6,I,3,1.2167203579840038,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.0539478728651793
+I6,I,3,1.2167203579840038,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.18870357592320483
+I6,I,3,1.2167203579840038,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.13283603917729336
+I7,I,3,1.5958137050813066,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,0.07574128226587806
+I7,I,3,1.5958137050813066,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.001,0,0.06271730301686372
+I7,I,3,1.5958137050813066,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,0.2931604158920829
+I7,I,3,1.5958137050813066,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.001,0,0.13522825660501384
+T1,T,2,1.7213760387454133,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,1.728214219152774
+T1,T,2,1.7213760387454133,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,1.2799930024509665
+T1,T,2,1.7213760387454133,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,2.026961417394272
+T1,T,2,1.7213760387454133,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,1.7206972483076324
+T2,T,2,3.4254989635882453,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,0.5594883702425246
+T2,T,2,3.4254989635882453,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.11170711397267569
+T2,T,2,3.4254989635882453,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,1.409450945554287
+T2,T,2,3.4254989635882453,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.2851952814053643
+T3,T,3,3.6954310644457085,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.013453566351215801
+T3,T,3,3.6954310644457085,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.009287075746188015
+T3,T,3,3.6954310644457085,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.06385910367820237
+T3,T,3,3.6954310644457085,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.04236268423989834
+T4,T,2,3.9838224373815163,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.0723450855431412
+T4,T,2,3.9838224373815163,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.004,0,0.013981349757568496
+T4,T,2,3.9838224373815163,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.5828487551609104
+T4,T,2,3.9838224373815163,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.004,0,0.11904908520019562
+T5,T,2,4.062885401871259,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,0.08206795398015357
+T5,T,2,4.062885401871259,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.004,0,0.012642507511536375
+T5,T,2,4.062885401871259,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,0.2863475469247512
+T5,T,2,4.062885401871259,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.004,0,0.0841948092626138
+T6,T,3,4.614221323483039,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,0.1543511206357467
+T6,T,3,4.614221323483039,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.04961113448311276
+T6,T,3,4.614221323483039,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,0.5175539760381427
+T6,T,3,4.614221323483039,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.17879992186492277
+S1,S,2,0.11314648957950413,<0.8,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.40620838569179907
+S1,S,2,0.11314648957950413,<0.8,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.001,0,1.0686887068488482
+S1,S,2,0.11314648957950413,<0.8,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.4917233735476986
+S1,S,2,0.11314648957950413,<0.8,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.001,0,1.08568667273935
+S2,S,3,0.19417074411947932,<0.8,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.002711768531408265
+S2,S,3,0.19417074411947932,<0.8,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.004,0,0.004183431242629175
+S2,S,3,0.19417074411947932,<0.8,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.004398475874074402
+S2,S,3,0.19417074411947932,<0.8,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.004,0,0.005619475377351067
+S3,S,2,0.5541632379038184,<0.8,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.0038007731874337915
+S3,S,2,0.5541632379038184,<0.8,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.004,0,0.0042030709227139935
+S3,S,2,0.5541632379038184,<0.8,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.00874254774654488
+S3,S,2,0.5541632379038184,<0.8,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.004,0,0.008102550878222625
+S4,S,3,0.9630872629804679,0.8-1.2,temperature,1,interpolation,3,single network,single_x1.2,0.004,0,0.0692603860658233
+S4,S,3,0.9630872629804679,0.8-1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.07235368674156936
+S4,S,3,0.9630872629804679,0.8-1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.004,0,0.20285187461384005
+S4,S,3,0.9630872629804679,0.8-1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.1465579302281465
+S5,S,2,1.154193238947657,0.8-1.2,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.020902965739272878
+S5,S,2,1.154193238947657,0.8-1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.029107490406368924
+S5,S,2,1.154193238947657,0.8-1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.05967332326924328
+S5,S,2,1.154193238947657,0.8-1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.07073448700857599
+S6,S,2,1.9142493834861154,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,0.037953561866324155
+S6,S,2,1.9142493834861154,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.007703915803835761
+S6,S,2,1.9142493834861154,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,0.1263984468321311
+S6,S,2,1.9142493834861154,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.05437255004716151
+O1,O,2,1.1617627782960642,0.8-1.2,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.01069014848976853
+O1,O,2,1.1617627782960642,0.8-1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.00806219390842587
+O1,O,2,1.1617627782960642,0.8-1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.023817967839791416
+O1,O,2,1.1617627782960642,0.8-1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.020749317015490387
+O2,O,2,1.1773373290080862,0.8-1.2,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,1.5145276529380753
+O2,O,2,1.1773373290080862,0.8-1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.710176224693577
+O2,O,2,1.1773373290080862,0.8-1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,1.6507121026238576
+O2,O,2,1.1773373290080862,0.8-1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,1.0377022998121697
+O3,O,2,1.3868609781177939,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,0.7711321216904369
+O3,O,2,1.3868609781177939,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.001,0,0.7022233315978148
+O3,O,2,1.3868609781177939,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,0.9351852266743441
+O3,O,2,1.3868609781177939,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.001,0,0.7156117204114377
+O4,O,2,1.795545166574391,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.001,0,0.002213805801670751
+O4,O,2,1.795545166574391,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.002,0,0.001017780932584043
+O4,O,2,1.795545166574391,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.001,0,0.04066557437142054
+O4,O,2,1.795545166574391,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.002,0,0.017686675737232798
+O5,O,2,2.2197847144160603,>=1.2,temperature,1,interpolation,3,single network,single_x1.2,0.002,0,0.0010459912175619134
+O5,O,2,2.2197847144160603,>=1.2,temperature,1,interpolation,3,WANO split chain,wano_noguard,0.004,0,0.0006977519149836866
+O5,O,2,2.2197847144160603,>=1.2,temperature,1,extrapolation,2,single network,single_x1.2,0.002,0,0.019918162440094804
+O5,O,2,2.2197847144160603,>=1.2,temperature,1,extrapolation,2,WANO split chain,wano_noguard,0.004,0,0.017203331775614245

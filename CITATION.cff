@@ -1,0 +1,109 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "WANO: window-adaptive neural operator"
+abstract: >-
+  WANO (window-adaptive neural operator) decides in milliseconds before training, from sparse sensor records, whether
+  to split a physics-informed neural operator in time, into how many windows and where to cut. The repository holds
+  the planner, the window chain and its comparators, the 29 benchmark flows, the 15 DNS flows with their solver, the
+  interactive walkthrough of the paper, and the scripts that rebuild the paper's statistics, tables and figures.
+authors:
+  - family-names: Zhou
+    given-names: Wen
+    email: zhouwen@g.ecc.u-tokyo.ac.jp
+    affiliation: "School of Engineering, The University of Tokyo"
+  - family-names: Miwa
+    given-names: Shuichiro
+    email: miwa@n.t.u-tokyo.ac.jp
+    affiliation: "School of Engineering, The University of Tokyo"
+  - family-names: Xu
+    given-names: Ruicong
+    affiliation: "School of Engineering, The University of Tokyo"
+  - family-names: Wang
+    given-names: Xiaowen
+    affiliation: "School of Engineering, The University of Tokyo"
+  - family-names: Wang
+    given-names: Hanyu
+    affiliation: "School of Engineering, The University of Tokyo"
+  - family-names: Wang
+    given-names: Kai
+    affiliation: "Sino-French Institute of Nuclear Engineering & Technology, Sun Yat-sen University"
+  - family-names: Huang
+    given-names: Yangkai
+    affiliation: "School of Engineering, The University of Tokyo"
+  - family-names: Kumar
+    given-names: Ravinder
+    affiliation: "School of Engineering, The University of Tokyo"
+  - family-names: Nishimura
+    given-names: Yosuke
+    affiliation: "School of Engineering, The University of Tokyo"
+  - family-names: Yokoyama
+    given-names: Ryo
+    affiliation: "School of Engineering, The University of Tokyo"
+  - family-names: Suzuki
+    given-names: Shunichi
+    affiliation: "Institute of Engineering Innovation, The University of Tokyo"
+  - family-names: Okamoto
+    given-names: Koji
+    affiliation: "School of Engineering, The University of Tokyo"
+repository-code: "https://github.com/zhouzhouwen/WANO"
+url: "https://github.com/zhouzhouwen/WANO"
+license: MIT
+version: 1.0.0
+doi: 10.5281/zenodo.25051242
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25051242
+    description: "Archived code (this software)"
+  - type: doi
+    value: 10.5281/zenodo.25051233
+    description: "DNS data of the paper"
+date-released: 2026-12-10
+keywords:
+  - physics-informed neural networks
+  - neural operators
+  - DeepONet
+  - temporal decomposition
+  - computational fluid dynamics
+preferred-citation:
+  type: article
+  title: "Sparse sensors reveal before training whether time windows help or hurt physics-informed neural operators"
+  authors:
+    - family-names: Zhou
+      given-names: Wen
+      email: zhouwen@g.ecc.u-tokyo.ac.jp
+      affiliation: "School of Engineering, The University of Tokyo"
+    - family-names: Miwa
+      given-names: Shuichiro
+      email: miwa@n.t.u-tokyo.ac.jp
+      affiliation: "School of Engineering, The University of Tokyo"
+    - family-names: Xu
+      given-names: Ruicong
+      affiliation: "School of Engineering, The University of Tokyo"
+    - family-names: Wang
+      given-names: Xiaowen
+      affiliation: "School of Engineering, The University of Tokyo"
+    - family-names: Wang
+      given-names: Hanyu
+      affiliation: "School of Engineering, The University of Tokyo"
+    - family-names: Wang
+      given-names: Kai
+      affiliation: "Sino-French Institute of Nuclear Engineering & Technology, Sun Yat-sen University"
+    - family-names: Huang
+      given-names: Yangkai
+      affiliation: "School of Engineering, The University of Tokyo"
+    - family-names: Kumar
+      given-names: Ravinder
+      affiliation: "School of Engineering, The University of Tokyo"
+    - family-names: Nishimura
+      given-names: Yosuke
+      affiliation: "School of Engineering, The University of Tokyo"
+    - family-names: Yokoyama
+      given-names: Ryo
+      affiliation: "School of Engineering, The University of Tokyo"
+    - family-names: Suzuki
+      given-names: Shunichi
+      affiliation: "Institute of Engineering Innovation, The University of Tokyo"
+    - family-names: Okamoto
+      given-names: Koji
+      affiliation: "School of Engineering, The University of Tokyo"
+  status: submitted
