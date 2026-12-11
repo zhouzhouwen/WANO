@@ -4,16 +4,17 @@ source_data/Fig5_{a,b,c,d}.csv).
 a  geometric-mean test error of the single network at equal GPU time and of WANO as deployed over all test pairs of
    the 29 benchmark flows and the three seeds (the overall number, with the reduction; these two bars carry the names
    of the methods) and of each sigma1 band; where sigma1 < 0.8 WANO itself trains a single network
-b  the 13 flows with sigma1 >= 1.2 by field: for velocity, pressure and temperature one line per flow from the single
-   network's test error to WANO's (markers that would cover each other sit side by side), the geometric means over
-   the flows with their ends outside the two columns of flows, the reduction and the flows with a lower error
+b  the 13 flows with sigma1 >= 1.2 by field: for velocity, pressure and temperature one line per flow from the test
+   error of the single network at equal GPU time to WANO's (markers that would cover each other sit side by side),
+   the geometric means over the flows with their ends outside the two columns of flows, the reduction and the flows
+   with a lower error
 c  the same flows along the Reynolds-number range of each flow, shaded outside the range of the training Re:
    geometric-mean test error of both methods at the five test Re (three between the training Re, two outside their
    range), the pooled error ratio at the interpolation Re and at the extrapolation Re, and the error ratio of every
    flow at each test Re
 d  WANO's test error over that of single networks (pooled ratio and 95% bootstrap interval) and the GPU time of each
-   network relative to WANO (median over the flows), the same 13 flows; the first row is the single network of a to c,
-   and the four stronger networks follow in the order of the text and the legend
+   network relative to WANO (median over the flows), the same 13 flows; the first row is the single network at equal
+   GPU time of a to c, and the four stronger networks follow in the order of the text and the legend
 
 Panel a is over the three seeds 0, 1000003 and 2000003 (the flow rows of Fig5_a hold each flow's error over the seeds
 and at each seed), panels b to d at seed 0. The printed numbers are the rounded values of the pooled rows of the
@@ -183,7 +184,7 @@ for g, x in GROUP_X.items():
                 va="bottom", fontsize=fs, color=SINGLE_DARK, fontweight="bold" if hero else "normal")
     ax.annotate(pct(row.error_wano), (x + d, ew), xytext=(0, 2.0), textcoords="offset points", ha="center",
                 va="bottom", fontsize=fs, color=WANO_DARK, fontweight="bold" if hero else "normal")
-# the reduction of the overall number: a bracket from the single network's bar to WANO's
+# the reduction of the overall number: a bracket from the bar of the single network at equal GPU time to WANO's
 row = A_POOL.loc["all"]
 xb0, xb1 = GROUP_X["all"] - D_HERO, GROUP_X["all"] + D_HERO
 yb = 100 * row.error_single_network + 3.75
@@ -222,11 +223,11 @@ FIELD_KEY = {"velocity": "u", "pressure": "p", "temperature": "th"}
 
 
 def slope_axes(x, y, w, h, flows, row, ylim, xlim=B_XLIM, ylabel=False):
-    """One line per flow from the single network's test error (left) to WANO's (right), in the colour and marker of
-    the flow's family, dashed where WANO's error is the higher one. Markers that would cover each other within a
-    column are set side by side. The geometric means run from just left of the left column to just right of the
-    right column, under the lines of the flows, so that every flow stays visible. The decade lines span the two columns
-    only and stay clear of the labels of the means."""
+    """One line per flow from the test error of the single network at equal GPU time (left) to WANO's (right), in the
+    color and marker of the flow's family, dashed where WANO's error is the higher one. Markers that would cover each
+    other within a column are set side by side. The geometric means run from just left of the left column to just
+    right of the right column, under the lines of the flows, so that every flow stays visible. The decade lines span
+    the two columns only and stay clear of the labels of the means."""
     a = axes_mm(fig, x, y, w, h)
     a.set_yscale("log")
     a.set_xlim(*xlim)
@@ -369,7 +370,8 @@ title(fig, 6.0, C_LET, "Inside and outside the range of\nthe training Reynolds n
 # One row per network, in the order of the text and the legend: the name and WANO's pooled error ratio on the upper
 # line, the ratio with its interval on the lower line of the left axes, and the GPU time of the network on the right
 # axes.
-# The first row is the single network of a to c (the reference), set off from the four stronger networks by a rule.
+# The first row is the single network at equal GPU time of a to c (the reference), set off from the four stronger
+# networks by a rule.
 D_LET_X = 99.5                      # left edge of the panel letter
 D_X = D_LET_X + 9.0                 # left edge of the ratio axes
 D_Y = C_LET + 11.5

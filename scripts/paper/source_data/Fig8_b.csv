@@ -248,7 +248,7 @@ sigma1,DNS4,DNS,,,,0.1720862304286305,,,sensor index
 N_windows,DNS4,DNS,,,,4.0,,,window count of the plan (the split chain's windows)
 T,DNS4,DNS,,,,49.6,,,horizon
 band,DNS4,DNS,,,,,,,<0.8
-wano_as_deployed,DNS4,DNS,,,,1.0,,,"WANO trains one network over [0, T] (sigma1 < 0.8); the split chain is the comparison"
+wano_as_deployed,DNS4,DNS,,,,1.0,,,"WANO trains a single network over [0, T] (sigma1 < 0.8); the split chain is the comparison"
 M_over_Mmean,DNS1,DNS,,0.0,0.0,2.930839328426741,,,
 M_over_Mmean,DNS1,DNS,,0.3490658503988659,0.004166666666666667,2.5549615888596704,,,
 M_over_Mmean,DNS1,DNS,,0.6981317007977318,0.008333333333333333,2.0381701020931806,,,

@@ -9,9 +9,10 @@ Panels
      flow-bootstrap interval (shading) and the ratio of each flow of the band (thin grey lines; the flows whose ratio
      leaves the range 0.05 to 5 carry their id); the dashed line r = 1 is drawn above the shading and below the lines
   b  error growth from the first to the second half of the horizon (mean error over the second half over the mean
-     error over the first half) of the single network and of the split chain: one pair of dots per flow, joined by a
-     line (dots that would overlap stand side by side), and the geometric means over the flows of the band (large
-     markers beside the two columns of dots, each with its value printed above it); the key stands above the plots
+     error over the first half) of the single network at equal GPU time and of the split chain: one pair of dots per
+     flow, joined by a line (dots that would overlap stand side by side), and the geometric means over the flows of
+     the band (large markers beside the two columns of dots, each with its value printed above it); the key stands
+     above the plots
 
     python scripts/paper/suppfig6.py    # writes si/SuppFig6 into the figure folder (wano_style.py)
 """

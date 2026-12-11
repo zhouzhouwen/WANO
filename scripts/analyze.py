@@ -9,9 +9,9 @@ Without --results the script reads data/paper_errors.csv (wano/runs.py describes
 every run file <results>/<flow>/<name>.json that scripts/train.py or scripts/evaluate.py wrote with the paper's
 settings, and the runs that differ from them only in their steps per window (train.py --window-steps, label suffix
 _ws<steps>, the split chains of the fixed-budget check). The configurations are 'split' (WANO's window chain in every
-flow, train.py --method wano --no-guard), 'single' (one network with the same total steps), 'single x1.2' (one network
-with 1.2 times the steps, equal GPU time) and 'equal' (equal windows). WANO as deployed is the split chain where
-sigma1 >= 0.8 and the single network where sigma1 < 0.8.
+flow, train.py --method wano --no-guard), 'single' (a single network with the same total steps), 'single x1.2' (a
+single network with 1.2 times the steps, equal GPU time) and 'equal' (equal windows). WANO as deployed is the split
+chain where sigma1 >= 0.8 and WANO's single network where sigma1 < 0.8.
 
 Each flow and configuration uses the seed-0 learning rate with the lowest error at the 4 training Re; the seeds 1000003
 and 2000003 reuse it, and equal windows run at 1e-3 (in I5 and I6 also at the split chain's rate). A pick is settled
@@ -22,17 +22,17 @@ Sections:
   1  learning-rate picks, checked against the pick column of the run table
   2  Table 1: lr 1e-3, same total steps, by sigma1 band, at seed 0 and over the three seeds (the paper's Table 1)
   3  split chain / single network at equal GPU time, seed 0, picked rates
-  4  the one-network rule and WANO as deployed, seed 0 and three seeds (against the single network at equal GPU time
-     and at the same steps; the split chain against the one network where sigma1 < 0.8)
+  4  the single-network rule and WANO as deployed, seed 0 and three seeds (against the single network at equal GPU
+     time and at the same steps; the split chain against WANO's single network where sigma1 < 0.8)
   5  three seeds: split chain / single x1.2 by band, the relation to sigma1 (Spearman rho of sigma1 and the three-seed
      log r with its exact two-sided permutation P and, for comparison, its t-approximation P, rho with each flow left
      out in turn, AUC, leave-one-out accuracy with its exact permutation P, logistic crossing), split chain / equal
      windows
   6  the DNS flows: seed 0; the three seeds per flow and pooled by sigma1 band (two-level bootstrap), the split chain
      against the single network at equal GPU time (r, also per field), WANO as deployed against it, the split chain
-     against the one network that WANO trains where sigma1 < 0.8 and against equal windows; the three bands of r and of
-     WANO as deployed for the benchmark flows, the DNS flows and all flows (Supplementary Tables 10 and 11)
-  7  the time bandwidth of the single network: where the cap of 48 binds, the networks without it (single_nocap,
+     against WANO's single network where sigma1 < 0.8 and against equal windows; the three bands of r and of
+     WANO as deployed for the benchmark flows, the DNS flows and all flows (Supplementary Tables 9 and 10)
+  7  the time bandwidth of single networks: where the cap of 48 binds, the networks without it (single_nocap,
      single_x1.2_nocap) at their own picks, the better of the capped and the uncapped network by the training-Re
      error, and the comparisons of sections 2 to 4 and 6 against both baselines
   8  I5 and I6: equal windows at the split chain's learning rate / split chain, per seed, with the diverged networks
@@ -99,9 +99,9 @@ def table_label(meta):
 
 def budget_labels(sigma1):
     """The labels of the split chain and the single network at the common BUDGET steps of a flow with this sigma1:
-    the chain at round(BUDGET / N) steps per window (N = clip(round(10 sigma1), 4, 20)), the single network with the
-    steps factor BUDGET / (3,000 N) (train.py --steps-factor); at N = 10 both are the paper's runs at 3,000 steps per
-    window."""
+    the split chain at round(BUDGET / N) steps per window (N = clip(round(10 sigma1), 4, 20)), the single network with
+    the steps factor BUDGET / (3,000 N) (train.py --steps-factor); at N = 10 both are the paper's runs at 3,000 steps
+    per window."""
     n = window_count(sigma1)
     ws = int(round(BUDGET / n))
     return (SPLIT if ws == WINDOW_STEPS else f"{SPLIT}_ws{ws}",
@@ -243,7 +243,7 @@ def section_picks(runs, table):
 
 
 def section_table1(runs):
-    out, lines = {}, ["2. Table 1: seed 0, lr 1e-3, same total steps (equal = equal windows, split = WANO's chain)"]
+    out, lines = {}, ["2. Table 1: seed 0, lr 1e-3, same total steps (equal = equal windows, split = the split chain)"]
     e = {lab: runs.errors(FLOWS, lab, 0, 1e-3) for lab in (SPLIT, SINGLE, EQUAL)}
     cols = (("equal_over_single", "equal / single"), ("split_over_equal", "split / equal"),
             ("split_over_single", "split / single"))
@@ -357,17 +357,17 @@ def section_equal_gpu(runs):
 
 
 def section_rule(runs):
-    """The one-network rule (sigma1 < 0.8) and WANO as deployed, seed 0, picked learning rates."""
+    """The single-network rule (sigma1 < 0.8) and WANO as deployed, seed 0, picked learning rates."""
     es, eg, ec = runs.errors(FLOWS, SPLIT), runs.errors(FLOWS, SINGLE), runs.errors(FLOWS, SINGLE12)
     low = band_flows(runs, FLOWS, 0.0, 0.8)
     wano = {c: (eg if c in low else es)[c] for c in FLOWS if c in (eg if c in low else es)}
     out = dict(one_network_over_split=st.compare(eg, es, low), wano_over_single_x12=st.compare(wano, ec, list(FLOWS)),
                wano_over_single=st.compare(wano, eg, list(FLOWS)), one_network_flows=[short(c) for c in low])
-    lines = ["4. The one-network rule (sigma1 < 0.8: " + " ".join(out["one_network_flows"]) + ") and WANO as deployed,"
-             " seed 0, picked learning rates",
-             f"   sigma1 < 0.8: one network / split chain       {fmt(out['one_network_over_split'])}",
-             f"   all {len(FLOWS)}: WANO / single x1.2 (equal GPU time)    {fmt(out['wano_over_single_x12'])}",
-             f"   all {len(FLOWS)}: WANO / single (same steps)             {fmt(out['wano_over_single'])}"]
+    lines = ["4. The single-network rule (sigma1 < 0.8: " + " ".join(out["one_network_flows"]) + ") and WANO as "
+             "deployed, seed 0, picked learning rates",
+             f"   sigma1 < 0.8: WANO's single network / split chain {fmt(out['one_network_over_split'])}",
+             f"   all {len(FLOWS)}: WANO / single x1.2 (equal GPU time)       {fmt(out['wano_over_single_x12'])}",
+             f"   all {len(FLOWS)}: WANO / single (same steps)                {fmt(out['wano_over_single'])}"]
     return out, lines
 
 
@@ -379,8 +379,8 @@ def deployed_labels(runs, flows=FLOWS):
 
 def section_rule_seeds(runs):
     """WANO as deployed over the three seeds, rates frozen at the seed-0 picks: against the single network at equal
-    GPU time and at the same steps by sigma1 band, and where sigma1 < 0.8 the split chain against the one network that
-    WANO trains (two-level bootstrap with BAND_BOOT_SEED, Holm over the bands). A band whose runs are not all there
+    GPU time and at the same steps by sigma1 band, and where sigma1 < 0.8 the split chain against WANO's single network
+    (two-level bootstrap with BAND_BOOT_SEED, Holm over the bands). A band whose runs are not all there
     is pending."""
     out = {}
     lines = ["   three seeds (" + ", ".join(map(str, SEEDS)) + "), learning rates frozen at the seed-0 picks:"]
@@ -404,7 +404,7 @@ def section_rule_seeds(runs):
     names, logr, logr_sum, pairs = seed_matrix(runs, low, SPLIT, SINGLE)
     r = st.pooled_seeds(logr, logr_sum, pairs, seed=BAND_BOOT_SEED["sigma1 < 0.8"]) if low and names == low else None
     out["split_over_one_network"] = r
-    lines.append(f"   [sigma1 < 0.8, n {len(low)}] split chain / the one network WANO trains: "
+    lines.append(f"   [sigma1 < 0.8, n {len(low)}] split chain / WANO's single network: "
                  + (fmt_seeds(r) if r else "pending"))
     return out, lines
 
@@ -536,11 +536,11 @@ def band_pools(runs, flows, label_m, label_b, lr_b=None, field=None):
 
 
 def dns_bands(runs):
-    """The DNS flows by sigma1 band over the three seeds, rates frozen at the seed-0 picks (Supplementary Tables 10 and
-    11): per DNS flow and pooled per band, r = split chain / single network at equal GPU time (also per field group),
+    """The DNS flows by sigma1 band over the three seeds, rates frozen at the seed-0 picks (Supplementary Tables 9 and
+    10): per DNS flow and pooled per band, r = split chain / single network at equal GPU time (also per field group),
     WANO as deployed / single network at equal GPU time (the single network at the same steps where sigma1 < 0.8) and
-    the split chain (picked rate) / equal windows (1e-3); where sigma1 < 0.8 the split chain against the one network
-    that WANO trains; the split chain / equal windows over the flows that WANO splits and over all DNS flows; and the
+    the split chain (picked rate) / equal windows (1e-3); where sigma1 < 0.8 the split chain against WANO's single
+    network; the split chain / equal windows over the flows that WANO splits and over all DNS flows; and the
     bands of r and of WANO as deployed for the benchmark flows, the DNS flows and all flows."""
     dns = [c for c in DNS_FLOWS if c in runs.sigma1]
     groups = (("benchmark", [c for c in FLOWS if c in runs.sigma1]), ("DNS", dns),
@@ -564,7 +564,7 @@ def dns_bands(runs):
                 lines.append(f"      [{name}, n {len(band_flows(runs, fl, lo, hi))}] {text}: "
                              + (fmt_seeds(r) if r else "pending"))
         r = rec["split_over_one_network"]
-        lines.append(f"      [sigma1 < 0.8, n {len(low)}] split chain / the one network WANO trains: "
+        lines.append(f"      [sigma1 < 0.8, n {len(low)}] split chain / WANO's single network: "
                      + (fmt_seeds(r) if r else "pending"))
     d = out["DNS"]
     for field in ("velocity", "p", "th"):
@@ -632,7 +632,7 @@ def dns_seeds(runs, fl):
     return out, lines
 
 
-# ----------------------------- the time cap of the single network -----------------------------
+# ----------------------------- the time cap of single networks -----------------------------
 def time_capped(flows):
     """flow -> (capped, uncapped) time bandwidth of its single network over [0, T], for the flows where the cap binds
     (1.5 kappa_t_hat > 48, kappa_t_hat from data/scales)."""
@@ -706,14 +706,14 @@ def section_time_cap(runs, table=()):
     the two bandwidths, the picks (an uncapped pick counts once its learning-rate bracket is closed, Runs.bracket with
     the picks of the run table ``table``), the test-error ratio uncapped / capped and the better of the two by the
     training-Re error; the paper's comparisons with the capped baseline and with the better-of baseline by sigma1
-    band (WANO as deployed keeps its capped one network where sigma1 < 0.8; WANO with the better-of one network is
-    listed as well); the DNS flow where the cap binds (single network at equal GPU time only)."""
+    band (WANO as deployed trains the capped single network where sigma1 < 0.8; WANO with the better-of single
+    network is listed as well); the DNS flow where the cap binds (single network at equal GPU time only)."""
     capped = time_capped(FLOWS + DNS_FLOWS)
     tab = {(c, lab): lr for c, lab, lr in table_picks(table)}
     bench = [c for c in FLOWS if c in capped and c in runs.sigma1]
     dns = [c for c in DNS_FLOWS if c in capped and c in runs.sigma1]
     out = dict(flows={})
-    lines = ["7. Time bandwidth of the single network over [0, T], seed 0: clip(1.5 kappa_t_hat, 1, 48) as in the "
+    lines = ["7. Time bandwidth of single networks over [0, T], seed 0: clip(1.5 kappa_t_hat, 1, 48) as in the "
              "paper (capped) or max(1, 1.5 kappa_t_hat) (uncapped);",
              f"   the cap binds in {len(bench)} benchmark flows (" + " ".join(short(c) for c in bench) + ")"
              + (" and " + " ".join(short(c) for c in dns) if dns else "") + ". The uncapped rate is picked among the "
@@ -773,15 +773,15 @@ def section_time_cap(runs, table=()):
          SINGLE12_NC, None, []),
         ("split_over_single", "(ii) split chain / single (same total steps), picked rates", es, es, SINGLE, SINGLE_NC,
          None, []),
-        ("wano_over_single_x12", "(ii) WANO as deployed (sigma1 < 0.8: its one network, the capped same-steps single "
-         "network, as train.py --method wano trains it) / single x1.2", wano_c, wano_c, SINGLE12, SINGLE12_NC, None,
-         []),
+        ("wano_over_single_x12", "(ii) WANO as deployed (sigma1 < 0.8: WANO's single network, the capped same-steps "
+         "single network, as train.py --method wano trains it) / single x1.2", wano_c, wano_c, SINGLE12, SINGLE12_NC,
+         None, []),
         ("wano_over_single", "(ii) WANO as deployed / single (same total steps)", wano_c, wano_c, SINGLE, SINGLE_NC,
          None, []),
-        ("wano_better_one_over_single_x12", "(ii) WANO with the better-of one network (sigma1 < 0.8: the better of the "
-         "capped and the uncapped same-steps single network) / single x1.2", None, wano_b, SINGLE12, SINGLE12_NC, None,
-         pend_one),
-        ("wano_better_one_over_single", "(ii) WANO with the better-of one network / single (same total steps)", None,
+        ("wano_better_one_over_single_x12", "(ii) WANO with the better-of single network (sigma1 < 0.8: the better of "
+         "the capped and the uncapped same-steps single network) / single x1.2", None, wano_b, SINGLE12, SINGLE12_NC,
+         None, pend_one),
+        ("wano_better_one_over_single", "(ii) WANO with the better-of single network / single (same total steps)", None,
          wano_b, SINGLE, SINGLE_NC, None, pend_one),
         ("table1_equal_over_single", "(ii) Table 1, lr 1e-3: equal windows / single", eu1, eu1, SINGLE, SINGLE_NC,
          1e-3, []),
@@ -880,13 +880,13 @@ def section_matched_rate(runs):
 # ----------------------------- the fixed training budget -----------------------------
 def section_budget(runs):
     """The split chain and the single network at a common BUDGET = 30,000 total steps, seed 0, lr 1e-3 (budget_labels:
-    the chain keeps the plan's N and cuts with round(BUDGET / N) steps per window; at N = 10 the paper's runs serve):
-    per flow r = split / single, the Spearman rho of sigma1 and log r over the flows with both runs and its exact
-    two-sided permutation P, and the pooled ratios by sigma1 band with the Holm adjustment. Pending while a flow lacks
-    either run."""
+    the split chain keeps the plan's N and cuts with round(BUDGET / N) steps per window; at N = 10 the paper's runs
+    serve): per flow r = split / single, the Spearman rho of sigma1 and log r over the flows with both runs and its
+    exact two-sided permutation P, and the pooled ratios by sigma1 band with the Holm adjustment. Pending while a flow
+    lacks either run."""
     out = dict(flows={})
-    lines = [f"9. Fixed budget: split chain and single network at {BUDGET:,} total steps, seed 0, lr 1e-3 (the chain "
-             "with the plan's N and cuts, round(30,000 / N) steps per window)"]
+    lines = [f"9. Fixed budget: split chain and single network at {BUDGET:,} total steps, seed 0, lr 1e-3 (the split "
+             "chain with the plan's N and cuts, round(30,000 / N) steps per window)"]
     em, eb, missing = {}, {}, []
     for c in FLOWS:
         if c not in runs.sigma1:

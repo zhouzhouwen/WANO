@@ -68,7 +68,7 @@ def test_bandwidths_and_seeds():
 
 
 def test_time_cap():
-    """time_cap=False removes the cap of 48 on the single network's time bandwidth: where 1.5 kappa_t_hat > 48 (T1)
+    """time_cap=False removes the cap of 48 on the time bandwidth of a single network: where 1.5 kappa_t_hat > 48 (T1)
     only the time row of the Fourier matrix changes (by the ratio of the two bandwidths); where it does not bind (T4)
     the networks are the same; a window of a chain is never capped."""
     case = CASES["T1_lamb_oseen_shuttle"]

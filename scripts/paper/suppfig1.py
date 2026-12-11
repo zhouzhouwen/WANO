@@ -7,9 +7,10 @@ a  velocity: streamlines coloured by speed, from the same seeds for the referenc
 b  pressure and c  temperature: the periodic box with the octant nearest the viewer cut away, reference and WANO,
    with the light shading of the side faces that the other cut-away renders of the paper carry
    Under every column of a block, the relative error at that instant of WANO and of the single network at equal GPU
-   time. The single network is shown by its errors only. Every column has its own colour scale, shared by its two
-   renders (limits in the source data of panel d): the speed over the range of the lines drawn, the pressure centred
-   on the mean of the reference, the temperature symmetric about zero. The four times head every block.
+   time. The single network at equal GPU time is shown by its errors only. Every column has its own color scale,
+   shared by its two renders (limits in the source data of panel d): the speed over the range of the lines drawn, the
+   pressure centered on the mean of the reference, the temperature symmetric about zero. The four times head every
+   block.
 d  relative error of both methods against time (logarithmic axis) for the three field groups, with the four instants
    (dotted lines, rings on the curves) and the six amplitude switches (slender triangles, so that the switches
    0.7 time units apart stay separate)

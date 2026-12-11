@@ -54,7 +54,7 @@ def test_plan_matches_paper(plans, key):
 
 
 def test_paper_plans_summary():
-    """8 flows below sigma1 = 0.8 train one network; the other 21 split into 9 to 20 windows, 320 in all."""
+    """8 flows with sigma1 < 0.8 train a single network; the other 21 split into 9 to 20 windows, 320 in all."""
     bench = {k: PAPER[k] for k in FLOWS}
     one = sorted(short(k) for k, v in bench.items() if v["one_network"])
     assert one == ["I1", "I2", "I3", "P1", "P2", "S1", "S2", "S3"]

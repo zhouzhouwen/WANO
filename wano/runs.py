@@ -25,7 +25,7 @@ SIGMA_GAIN, SIGMA_MIN, SIGMA_MAX = 1.5, 1.0, 48.0      # Fourier bandwidth = cli
 
 def time_bandwidth(kappa_t_hat: float, n_eff: int = 1, time_cap: bool = True) -> float:
     """Fourier bandwidth of the time axis of every window of an n_eff-window chain, whatever its length (n_eff = 1:
-    one network over [0, T]): clip(1.5 kappa_t_hat / n_eff, 1, 48), or max(1, 1.5 kappa_t_hat / n_eff) with
+    a single network over [0, T]): clip(1.5 kappa_t_hat / n_eff, 1, 48), or max(1, 1.5 kappa_t_hat / n_eff) with
     time_cap=False."""
     s = SIGMA_GAIN * kappa_t_hat / n_eff
     return float(min(max(s, SIGMA_MIN), SIGMA_MAX) if time_cap else max(s, SIGMA_MIN))

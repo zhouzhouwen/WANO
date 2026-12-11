@@ -262,7 +262,7 @@ eq(fig, B2X, YB + 16.0, r"N=\mathrm{clip}\left(\mathrm{round}(10\,\sigma_1),\;4,
 b2 = axes_mm(fig, B2X + 9.0, YB + 22.6, 38.0, 16.6)
 XMAX2 = 2.5
 assert THR == BAND_EDGES[0]
-shade_bands(b2, 0, XMAX2)            # the sigma1 bands: grey below 0.8, white to 1.2, lavender from 1.2
+shade_bands(b2, 0, XMAX2)            # the bands: sigma1 < 0.8 gray, 0.8 <= sigma1 < 1.2 white, sigma1 >= 1.2 lavender
 rule = el(B_, "N_rule").sort_values("a")
 for a_, b_, n_ in rule[["a", "b", "value"]].itertuples(index=False):
     b2.plot([a_, min(b_, XMAX2)], [n_, n_], color=SINGLE_DARK if n_ == 1 else WANO, lw=LW_MAX,
@@ -331,8 +331,8 @@ A_OUT = 2.0                          # gap from the output arrow of a network to
 A_IN = 6.0                           # room of the black arrow from an initial state to the network of its window
 EQW = 6.0                            # room of the "=" between the two copies of a state
 ARC_LIFT = 1.0                       # the weight arcs start and end this far above the networks
-ZX0 = X1                             # the chain starts under the panel title and ends at ZX1
-CY = YC + 47.0                       # centre line of the chain
+ZX0 = X1                             # the split chain starts under the panel title and ends at ZX1
+CY = YC + 47.0                       # center line of the split chain
 STEP = GW + A_OUT + CS + EQW + CS + A_IN                                     # from one network to the next
 gx = [ZX0 + i * STEP for i in range(3)]
 ex = [x_ + GW + A_OUT + CS + EQW / 2 for x_ in gx[:2]]                        # the two cuts
@@ -382,7 +382,7 @@ for j, (k, x_e) in enumerate(zip(K_MAG[1:], ex)):
         txt(x0 + CS / 2, CY + CS / 2 + 1.0, lab, ha="center", linespacing=1.25, va="top")
     txt(x_e, CY - 0.2, "=", size=13.5, ha="center", va="center")
     arrow(cv, (x_e + EQW / 2 + CS + 0.5, CY), (glyphs[j + 1]["left"][0] - 0.9, CY), lw=LW)    # into the next network
-KY = CY + CS / 2 + 12.4              # the row under the chain: what "=" hands over, and the two colour scales
+KY = CY + CS / 2 + 12.4              # the row under the split chain: what "=" hands over, and the two color scales
 txt(ex[0] - EQW / 2 - CS, KY, r"=  $\mathbf{u}$ and $\theta$ handed over exactly, $p$ free")
 r3.colorbar(fig, CMAP_TEMPERATURE, TH_C, (ex[1] - 19.0, KY - 2.0, 18.0, 1.6), FIELD_SYMBOL["th"], label_on="left",
             ticks=TH_C_TICKS, lighten=LIGHT_C)

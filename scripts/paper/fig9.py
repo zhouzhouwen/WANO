@@ -482,7 +482,7 @@ for k in range(1, N_ICON):
 
 plan_box(CX0, CX1, 2, r"Equal-load cuts $t_k$ that minimize", F_J, icon=False, size=FS_EQ - 0.5)   # the longest
 
-# --- connectors: the sensor index decides between the single network and the split chain
+# --- connectors: the sensor index decides between a single network and the split chain
 CXL, CXR = 0.5 * (WX0 + LX1), 0.5 * (CX0 + CX1)
 for cx in (CXL, CXR):
     flow_arrow((cx, QB1), (cx, ROW_Y[0]))

@@ -4,7 +4,7 @@ a  error ratio r = split chain / single network at equal GPU time against sigma1
    DNS flows (open hexagons, each named by the number of its id), three-seed geometric means with the range over the
    seeds; the Spearman rho of the benchmark flows and its exact two-sided permutation P
    (wano.statistics.spearman_exact_p)
-b  pooled r by sigma1 band (three seeds) and, for sigma1 < 0.8, the split chain over the single network that WANO trains
+b  pooled r by sigma1 band (three seeds) and, for sigma1 < 0.8, the split chain over WANO's single network
    there (same steps, three seeds), with W/T/L and the Wilcoxon P
 c  test error of the split chain against that of the single network at equal GPU time, one point per test pair (flow x
    test Re x field group, seed 0), one axes per sigma1 band, with the band geometric means, under a heading that names
@@ -299,7 +299,7 @@ panel_letter(fig, "a", 1.0, 1.0)
 
 # ===== b: pooled r by band ======================================================================================
 B_TOP, B_SLOT = 102.0, 6.4                      # top of the first slot (mm) and slot height
-SLOTS = 6                                       # 0 header 1, 1-3 bands, 4 header 2, 5 one-network row
+SLOTS = 6                                       # 0 header 1, 1-3 bands, 4 header 2, 5 row of WANO's single network
 B_X0, B_W = 50.0, 54.0                          # the ratio axis (mm)
 bx = axes_mm(fig, B_X0, B_TOP, B_W, SLOTS * B_SLOT)
 bx.set_xscale("log")
@@ -350,7 +350,7 @@ for e, k in ROWS.items():
     cell(COL_WTL, k, wtl_text, ha="center")
     cell(COL_P, k, p_text)
 cell(HEAD_X, 0, f"Split chain ÷ single network, equal GPU time, {src_b.seeds[1]}", color=MUTED)
-cell(HEAD_X, 4, f"Split chain ÷ the single network that WANO trains, same steps, {src_b.seeds[4]}", color=MUTED)
+cell(HEAD_X, 4, f"Split chain ÷ WANO’s single network, same steps, {src_b.seeds[4]}", color=MUTED)
 cell(COL_RATIO, 0, "Pooled ratio [95% CI]")                # the column heads share the line of the first group head
 cell(COL_WTL, 0, "W/T/L", ha="center")
 cell(COL_P, 0, r"$P$")

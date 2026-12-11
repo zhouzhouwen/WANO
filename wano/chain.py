@@ -1,11 +1,11 @@
 """Run one method on one flow: plan before training, then train the window chain or the single network.
 
 Methods (scripts/train.py --method):
-  wano    the plan decides: one network over [0, T] when sigma1 < 0.8, otherwise the window chain at WANO's cuts;
-          guard=False always trains the chain (the paper's split chain)
-  single  one network over [0, T] for round(steps_factor x N x window_steps) steps (steps_factor 1.2: equal GPU time);
-          time_cap=False removes the cap of 48 on its time bandwidth (sigma_t = max(1, 1.5 kappa_t_hat))
-  equal   the window chain at N equal-length windows, with WANO's N, steps per window, overlap and hand-off
+  wano    the plan decides: a single network over [0, T] when sigma1 < 0.8, otherwise the window chain at WANO's cuts;
+          guard=False always trains the split chain
+  single  a single network over [0, T] for round(steps_factor x N x window_steps) steps (steps_factor 1.2: equal GPU
+          time); time_cap=False removes the cap of 48 on its time bandwidth (sigma_t = max(1, 1.5 kappa_t_hat))
+  equal   the window chain at N equal windows, with WANO's N, steps per window, overlap and hand-off
 
 The chain: window k trains on [t_k, t_{k+1} + 0.2 (t_{k+1} - t_k)] (the last window on [t_{N-1}, T]) and owns
 [t_k, t_{k+1}); it learns the increment from the state handed over at t_k, the previous window's field frozen there

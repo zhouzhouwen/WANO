@@ -1,5 +1,5 @@
 """The plan of a flow, made before any training from the training sensors alone: sigma1, the window count N, whether
-WANO trains one network (sigma1 < 0.8), WANO's cuts and the equal-length cuts of the same N."""
+WANO trains a single network (sigma1 < 0.8), WANO's cuts and the equal-window cuts of the same N."""
 from __future__ import annotations
 
 import time
@@ -20,7 +20,7 @@ class Plan:
     T: float
     sigma1: float
     N: int
-    one_network: bool              # sigma1 < 0.8: WANO trains one network over [0, T]
+    one_network: bool              # sigma1 < 0.8: WANO trains a single network over [0, T]
     edges: list                    # WANO's N + 1 window edges (the split chain)
     equal_edges: list              # N equal windows
     monitor_t: list

@@ -414,8 +414,8 @@ def panel_d(fig):
         ax.plot([xa, xb], [ge, ge], color=EQUAL, lw=1.4, ls=(0, (3.0, 1.6)), zorder=5, dash_capstyle="butt")
         val[band] = (f"{ge:.2f}", f"{gw:.2f}")
     assert val == {"<0.8": ("0.98", "0.56"), "0.8-1.2": ("1.09", "0.64"), ">=1.2": ("0.61", "0.79")}, val
-    # pooled values of the two outer bands: in the free left part of the band below 0.8, and right of the plot
-    # area for the band from 1.2
+    # pooled values of the two outer bands: in the free left part of the band sigma1 < 0.8, and right of the plot
+    # area for the band sigma1 >= 1.2
     ge, gw = float(val["<0.8"][0]), float(val["<0.8"][1])
     ax.text(0.15, ge * 1.10, val["<0.8"][0], ha="center", va="bottom", color=EQUAL)
     ax.text(0.26, gw / 1.10, val["<0.8"][1], ha="center", va="top", color=SINGLE_DARK)

@@ -8,14 +8,14 @@ bounded (periodic forcing, bursts that return). With q the sensor series at the 
     sigma1  = I(0, T) / mean(I(0, T/2), I(T/2, T)),
     N       = clip(round(10 sigma1), 4, 20),
 
-and one network over [0, T] (no split) when sigma1 < 0.8. sigma1 is about 2 for a steady drift on a large mean,
+and a single network over [0, T] (no split) when sigma1 < 0.8. sigma1 is about 2 for a steady drift on a large mean,
 sqrt(2) for a random walk on a large mean, 1 for a periodic signal and below 1 for a burst in mid-horizon that dies out.
 """
 from __future__ import annotations
 
 import numpy as np
 
-ONE_NETWORK_BELOW = 0.8          # sigma1 below this: WANO trains one network over [0, T]
+ONE_NETWORK_BELOW = 0.8          # sigma1 below this: WANO trains a single network over [0, T]
 N_REF, N_MIN, N_MAX = 10.0, 4, 20
 ETA = 0.1                        # energy floor, as in the error metric
 

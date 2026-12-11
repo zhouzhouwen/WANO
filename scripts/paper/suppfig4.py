@@ -222,7 +222,7 @@ ax.tick_params(axis="y", length=0, pad=4)
 fixed_axis(ax.xaxis, [0.6, 0.7, 0.8, 0.9, 1, 1.2, 1.4, 1.6, 1.8, 2],
            minor=[0.65, 0.75, 0.85, 0.95, 1.1, 1.3, 1.5, 1.7, 1.9])
 fixed_axis(ax2.xaxis, [6, 7], minor=[6.5, 7.5])
-ax.set_xlabel("Test error ÷ WANO's test error", x=0.5 * A_W / W_MAIN)
+ax.set_xlabel("Test error ÷ WANO’s test error", x=0.5 * A_W / W_MAIN)
 ax.set_ylabel(r"Count coefficient $c$")
 panel_letter(fig, "a", 0.5, A_Y - TITLE_DY)
 title(fig, 6.5, A_Y - TITLE_DY, "Count coefficient")
@@ -238,7 +238,7 @@ arrow(cv, (x_cue + 1.4, y_cue), (x_cue + 8.4, y_cue), color=WANO_DARK, lw=LW, he
 # key of the markers, on the title line
 x_key = key_row(fig, cv, A_X + A_W, A_Y - TITLE_DY + TITLE_BASE, [
     (lambda x0, x1, y: cv.plot([0.5 * (x0 + x1)], [y], **FLOW), 1.8, "Flow"),
-    (lambda x0, x1, y: cv.plot([0.5 * (x0 + x1)], [y], **REUSED), 1.8, "$N$ unchanged, WANO's run reused"),
+    (lambda x0, x1, y: cv.plot([0.5 * (x0 + x1)], [y], **REUSED), 1.8, "$N$ unchanged, WANO’s run reused"),
     (lambda x0, x1, y: (cv.plot([x0, x1], [y, y], color=POOL_COLOR, lw=1.3, solid_capstyle="butt"),
                         cv.plot([0.5 * (x0 + x1)], [y], **POOLED)), 7.0, "Pooled ratio, 95% interval"),
 ])

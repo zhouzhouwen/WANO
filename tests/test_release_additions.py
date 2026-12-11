@@ -1,5 +1,5 @@
 """The exact permutation P of the paper's rank statistics, the runs of Table 1 and Supplementary Tables 3a-3c at three
-seeds and of the fixed 30,000-step check in the error table, and the sensor-robustness study (Supplementary Table 9).
+seeds and of the fixed 30,000-step check in the error table, and the sensor-robustness study (Supplementary Table 6).
 
 - wano.statistics: the least completion of the exact Spearman count against its scalar definition, the tail counts
   against all permutations and against the integer count at n = 29, K = 390 (P = 1.5e-10), spearman_p with and
@@ -9,7 +9,7 @@ seeds and of the fixed 30,000-step check in the error table, and the sensor-robu
   (Fig. 6c and 6d and the fixed-budget check, about 7 minutes with 4 processes).
 - scripts/paper/supp_table3.py: Supplementary Tables 3a to 3c with the rows and values of the Supplementary
   Information.
-- scripts/paper/sensor_robustness.py: Supplementary Table 9 from the shipped draws, and four flows recomputed from the
+- scripts/paper/sensor_robustness.py: Supplementary Table 6 from the shipped draws, and four flows recomputed from the
   closed forms (the first draws of every test), equal to the shipped draws bit for bit.
 """
 from __future__ import annotations
@@ -314,7 +314,7 @@ def test_supp_table3():
             "5.49% to 3.87%, pooled ratio 0.70 [0.56, 0.86], 18/0/11, P = 0.011") in lines
 
 
-# ------------------------------------------------ Supplementary Table 9 ------------------------------------------------
+# ------------------------------------------------ Supplementary Table 6 ------------------------------------------------
 TABLE9 = """None (the plan) 1 -0.904
 Savitzky-Golay derivative, no noise 29 1 -0.904 100.0 100.0 100.0 100.0 0.00 / 0.44 None
 Noise 1% 29 100 -0.904 [-0.904, -0.904] 100.0 100.0 100.0 100.0 0.00 / 0.58 None
@@ -335,7 +335,7 @@ def test_sensor_robustness_table_from_the_draws():
     res = run([PAPER / "sensor_robustness.py", "--draws", DRAWS])
     assert res.returncode == 0, res.stderr[-3000:]
     lines = lines_of(res.stdout)
-    rows = lines[lines.index("Supplementary Table 9 | The plan under sensor noise, fewer sensors, and other sensor "
+    rows = lines[lines.index("Supplementary Table 6 | The plan under sensor noise, fewer sensors, and other sensor "
                              "placements") + 2:]
     assert rows[:14] == TABLE9.splitlines()
 

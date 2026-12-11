@@ -1,7 +1,7 @@
 """Supplementary Fig. 8 - Time-averaged error maps of the temperature in the 15 DNS flows (drawn from
 source_data/SuppFig8_a.csv.gz and SuppFig8_b.csv). Flows by ascending sigma1, row by row, in the order of the source
-data; the line above each flow is tinted by its sigma1 band as in Fig. 4 (grey: sigma1 < 0.8, where WANO trains one
-network; lavender: sigma1 >= 1.2).
+data; the line above each flow is tinted by its sigma1 band as in Fig. 4 (gray: sigma1 < 0.8, where WANO trains a
+single network; lavender: sigma1 >= 1.2).
 
 a  per flow, maps of the pointwise error of theta of the split chain (left) and of the single network at equal GPU time
    (right) in the periodic box [0, 2 pi)^2: at each grid point the absolute error divided by the denominator of the
@@ -16,7 +16,8 @@ b  per flow, the relative error of theta behind these numbers at each test Re (1
    and the last, which lie outside the range of the training Re, are grey: column Re_role of the source data) and over
    all of them: markers are geometric means over the three seeds (All: over the 15 values), lines the range over the
    seeds (All: of the per-seed geometric means over the five test Re). A line shorter than its marker is hidden by it.
-   The ratio printed above each plot is the split chain's number of panel a over the single network's.
+   The ratio printed above each plot is the split chain's number of panel a over that of the single network at equal
+   GPU time.
 The source data hold the errors as fractions. The figure prints 100 times these values.
 
     python scripts/paper/suppfig8.py    # writes si/SuppFig8 into the figure folder (wano_style.py)
@@ -80,7 +81,8 @@ B_H = 24.0                                          # b: plot height (six rows)
 PITCH_B = LBL_H + B_H + 5.4
 Y_ROWS = {Re: 5.0 - k for k, Re in enumerate(RE_TEST)}
 Y_ALL = -0.45
-DY = 0.19                                           # the split chain above, the single network below the row line
+DY = 0.19                                           # the split chain above, the single network at equal GPU time
+                                                    # below the row line
 
 
 def block_xy(k: int) -> tuple[float, float]:

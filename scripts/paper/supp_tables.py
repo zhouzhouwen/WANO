@@ -18,21 +18,23 @@
 - Supplementary Note 6: the Spearman rho of sigma1 and the three-seed log r with its exact two-sided permutation P
   and its range when each flow is left out in turn, the leave-one-out sign test with its exact P, the ordering by
   sigma1 within the five families with its exact P (Fig4_a), and splitting against
-  widening (Fig6_d, with the permutation P of its rank correlation).
-- Supplementary Table 8: the time bandwidth of the single network (scripts/analyze.py, section 7).
-- Supplementary Note 6 (the DNS flows) and Supplementary Tables 10 and 11: the 15 DNS flows over the three seeds by
+  widening (Fig6_d, with the permutation P of its rank correlation). Then the threshold of the leave-one-out test
+  learned on four families and applied to the fifth, and sigma1 from the sensor records of one field alone, the records
+  rebuilt from the closed forms as the plan reads them (wano/sensors.py and wano/sigma.py, about 30 seconds).
+- Supplementary Note 6 (the DNS flows) and Supplementary Tables 9 and 10: the 15 DNS flows over the three seeds by
   sigma1 band, per seed, per flow and per field, and the three sigma1 bands of the benchmark flows, the DNS flows and
   all 44 flows (scripts/analyze.py, section 6).
+- Supplementary Table 11: the time bandwidth of single networks (scripts/analyze.py, section 7).
 
-Supplementary Tables 6, 7 and 9 are not rebuilt here (scripts/paper/README.md names their sources).
+Supplementary Tables 6 to 8 are not rebuilt here (scripts/paper/README.md names their sources).
 
 Seed 0 unless a line names three seeds. An error ratio is WANO's error over the comparator's, so values below 1 favor
-WANO. WANO is its split chain. WANO as deployed is the split chain where sigma1 >= 0.8 and the single network at the
-same steps where sigma1 < 0.8. Pooled ratios use the statistics of the paper (wano/statistics.py): pair-weighted
+WANO. WANO is its split chain. WANO as deployed is the split chain where sigma1 >= 0.8 and WANO's single network
+where sigma1 < 0.8. Pooled ratios use the statistics of the paper (wano/statistics.py): pair-weighted
 geometric mean over the flows, case-bootstrap 95% interval (100,000 resamples, the flows in the analysis order of
 wano/keys.py), W/T/L at +-2 % from the side of the first-named method and the two-sided Wilcoxon signed-rank P. The
 count-coefficient ratios are the error with c = 5 or 20 over the error with c = 10, pooled the same way with 10,000
-resamples (numpy default_rng(7)) and W/T/L from the side of c = 10. The rows of Supplementary Table 8 take the capped
+resamples (numpy default_rng(7)) and W/T/L from the side of c = 10. The rows of Supplementary Table 11 take the capped
 single network of the paper, gamma_t = clip(1.5 kappa_t_hat, 1, 48), and the uncapped one, max(1, 1.5 kappa_t_hat),
 from section 7 of the analysis.
 
@@ -45,7 +47,10 @@ import csv
 import importlib.util
 import json
 import math
+import multiprocessing
+import os
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
@@ -439,18 +444,154 @@ def split_vs_widen():
     return lines
 
 
-def note6():
-    """Supplementary Note 6: the ordering by sigma1 (all flows and within the families) and splitting against
-    widening."""
-    lines = within_family() + split_vs_widen()
-    print("\nSupplementary Note 6 | sigma1 and the gain from splitting, splitting against widening\n"
-          + "\n".join(lines))
+def benchmark_flows():
+    """sigma1, the three-seed log r (Fig4_a, r_gm) and the family letter of the 29 benchmark flows in the analysis order
+    of wano/keys.py."""
+    src = source("Fig4_a")
+    a = src[src.is_dns == 0].set_index("flow").loc[[short(c) for c in FLOWS]]
+    return a.sigma1.to_numpy(), np.log(a.r_gm.to_numpy()), np.array([c[0] for c in FLOWS])
+
+
+def flow_ids(names) -> str:
+    """The flows named, in the order of the paper's tables (wano.keys.by_family)."""
+    names = set(names)
+    return ", ".join(short(k) for k in by_family([k for k in FLOWS if short(k) in names]))
+
+
+def leave_one_family_out():
+    """The threshold of the leave-one-out sign test learned on the flows of four families and applied to the fifth, the
+    family of a flow being the letter of its id: wano.statistics.best_threshold on ln sigma1 and the sign of the
+    three-seed r (Fig4_a, the flows that tie left out as in the test), the cut with the most right signs midway between
+    two neighboring flows, the middle cut where several tie (the lower of the two middle cuts where an even number tie,
+    as best_threshold takes them). The threshold per held-out family, the right signs by sigma1 band and, over every
+    cut with as many right signs on the four families, the range of the right signs outside and inside
+    0.8 <= sigma1 < 1.2."""
+    s1, lr, fam = benchmark_flows()
+    o = st.outcome(lr)
+    ids, s1, win, fam = np.array([short(c) for c in FLOWS])[o != 0], s1[o != 0], o[o != 0] == 1, fam[o != 0]
+    x, band = np.log(s1), np.digitize(s1, [0.8, 1.2])      # band 0, 1, 2: sigma1 < 0.8, 0.8 <= sigma1 < 1.2, >= 1.2
+    mid = band == 1
+    right, lo, hi, thresholds, tied = np.zeros(x.size, bool), np.zeros(2, int), np.zeros(2, int), [], []
+    for f in FAMILIES:
+        out = fam == f
+        xs = np.sort(x[~out])
+        cuts = np.concatenate([[-np.inf], (xs[:-1] + xs[1:]) / 2, [np.inf]])          # the cuts of best_threshold
+        n_right = ((x[~out][:, None] >= cuts) == win[~out][:, None]).sum(0)
+        best = cuts[n_right == n_right.max()]
+        th = st.best_threshold(x[~out], win[~out])
+        assert th == best[(len(best) - 1) // 2]
+        right[out] = (x[out] >= th) == win[out]
+        ok = (x[out] >= best[:, None]) == win[out]                                     # [cut, held-out flow]
+        k = np.stack([ok[:, ~mid[out]].sum(1), ok[:, mid[out]].sum(1)], 1)             # outside and inside the band
+        lo, hi = lo + k.min(0), hi + k.max(0)
+        thresholds.append(f"{f} {math.exp(th):.3f}")
+        if best.size > 1:
+            tied.append(f"{f} held out " + ", ".join(f"{math.exp(c):.3f}" for c in best))
+    n = np.bincount(band, minlength=3)
+    r = np.bincount(band, weights=right, minlength=3).astype(int)
+    lines = ["   threshold with the family held out: " + ", ".join(thresholds),
+             "   right signs of the gain: " + ", ".join(f"{r[i]} of {n[i]} at {BANDS[i][0]}" for i in range(3)),
+             f"   {BANDS[1][0]}: the split chain won in {flow_ids(ids[mid & win])} and lost in "
+             f"{flow_ids(ids[mid & ~win])}"]
+    if tied:
+        lines.append("   cuts with as many right signs on the four families: " + "; ".join(tied))
+    span = [f"{a} of {m}" if a == b else f"{a} to {b} of {m}" for a, b, m in zip(lo, hi, ((~mid).sum(), mid.sum()))]
+    lines.append(f"   with any of these cuts: right signs {span[0]} outside {BANDS[1][0]}, {span[1]} inside")
     return lines
 
 
-# ------------------------------ Supplementary Table 8 ------------------------------
+ONE_FIELD = {"velocity": "velocity", "p": "pressure", "th": "temperature"}         # field group, name
+
+
+def field_sigma1(key):
+    """Worker: sigma1 of a benchmark flow from its training-sensor record as the plan reads it (wano.sensors), with all
+    field groups and with each group alone, the other groups set to zero, so that wano.sigma.sigma1 drops them as it
+    drops a group with a mean energy below 1e-20. A group gives no sigma1 where its own energy is below that floor
+    ("zero") or its record never changes ("steady")."""
+    sys.path.insert(0, str(REPO))
+    import torch
+    torch.set_num_threads(1)
+    from wano.cases import lookup
+    from wano.sensors import sensor_points, sensor_series
+    from wano.sigma import sigma1
+    case = lookup(key)
+    q = sensor_series(case, sensor_points(case))
+    d = q.shape[-1] - 2
+    out = {"all": sigma1(q, case.T), "none": {}}
+    for g, cols in zip(ONE_FIELD, (list(range(d)), [d], [d + 1])):
+        v = q[..., cols]
+        if np.mean(np.sum(v ** 2, -1)) <= 1e-20:
+            out["none"][g] = "zero"
+        elif np.all(v == v[:, :1]):
+            out["none"][g] = "steady"
+        else:
+            one = np.zeros_like(q)
+            one[..., cols] = v
+            out[g] = sigma1(one, case.T)
+    return out
+
+
+def one_field():
+    """sigma1 from the sensor records of one field group alone with the constants of the plan unchanged (field_sigma1,
+    the flows in parallel, the slowest first), with the sigma1 of all groups checked against data/paper_plans.json. Per
+    group the flows that give a sigma1, its Spearman rho with the three-seed log r (Fig4_a) and that of the plan's
+    sigma1 over the same flows, and the flows where it changes the decision to split (sigma1 >= 0.8), against the
+    measured gain where it splits a flow in which the split chain lost (r > 1) or trains a single network where the
+    split chain won (r < 1)."""
+    keys = sorted(FLOWS, key=lambda k: k not in ("I1_surge_pipe_heat_3d", "I2_couette_startstop_heat_2d"))
+    with ProcessPoolExecutor(max_workers=max(1, min(8, os.cpu_count() or 1)),
+                             mp_context=multiprocessing.get_context("spawn")) as ex:
+        rec = dict(zip(keys, ex.map(field_sigma1, keys)))
+    s1, lr, _ = benchmark_flows()
+    plans = json.loads((REPO / "data" / "paper_plans.json").read_text())["flows"]
+    plan = np.array([plans[c]["sigma1"] for c in FLOWS])
+    assert np.allclose([rec[c]["all"] for c in FLOWS], plan, rtol=1e-9, atol=0)
+    assert np.allclose(s1, plan, rtol=1e-12, atol=0)
+    ids = [short(c) for c in FLOWS]
+    lines, changes = [], []                  # changes: field group, flow index, split, against the measured gain
+    for g, name in ONE_FIELD.items():
+        fl = [i for i, c in enumerate(FLOWS) if g in rec[c]]
+        v = np.array([rec[FLOWS[i]][g] for i in fl])
+        changed = [(g, i, s >= 0.8, bool(lr[i] > 0 if s >= 0.8 else lr[i] < 0))
+                   for i, s in zip(fl, v) if (s >= 0.8) != (s1[i] >= 0.8)]
+        lines.append(f"   {name:11s}  n = {len(fl)}  rho = {spearmanr(v, lr[fl])[0]:.2f}  all fields on the same flows "
+                     f"{spearmanr(s1[fl], lr[fl])[0]:.2f}  decision changed in {len(changed)} flows "
+                     f"({flow_ids(ids[ch[1]] for ch in changed)}), against the measured gain in "
+                     f"{sum(ch[3] for ch in changed)} ({flow_ids(ids[ch[1]] for ch in changed if ch[3])})")
+        changes += changed
+    none = [(g, why, [ids[i] for i, c in enumerate(FLOWS) if rec[c]["none"].get(g) == why])
+            for g in ONE_FIELD for why in ("steady", "zero")]
+    lines.append("   no sigma1: " + "; ".join(f"the {ONE_FIELD[g]} of {flow_ids(f)} ({why})"
+                                             for g, why, f in none if f))
+    lost = [ids[i] for _, i, split, against in changes if against and split]
+    won = [ids[i] for _, i, split, against in changes if against and not split]
+    lines.append(f"   all three fields: {len(changes)} changed decisions, {len(lost) + len(won)} against the measured "
+                 f"gain: {len(lost)} split {flow_ids(lost)}, where the split chain lost, and {len(won)} trained a "
+                 f"single network in {flow_ids(won)}, where it won")
+    lines += [f"   not against the measured gain: {ids[i]}, {ONE_FIELD[g]} alone sigma1 = {rec[FLOWS[i]][g]:.2f}, "
+              f"{'split' if split else 'a single network'} where the split chain {'lost' if lr[i] > 0 else 'won'} "
+              f"(r = {math.exp(lr[i]):.2f})" for g, i, split, against in changes if not against]
+    return lines
+
+
+def note6():
+    """Supplementary Note 6: the ordering by sigma1 (all flows and within the families) and splitting against
+    widening, the threshold learned on four families and applied to the fifth, and sigma1 from one field."""
+    lines = within_family() + split_vs_widen()
+    print("\nSupplementary Note 6 | sigma1 and the gain from splitting, splitting against widening\n"
+          + "\n".join(lines))
+    family = leave_one_family_out()
+    print("\nSupplementary Note 6 | leave one family out (the threshold of the leave-one-out test learned on four "
+          "families and applied to the fifth, three-seed r)\n" + "\n".join(family))
+    field = one_field()
+    print("\nSupplementary Note 6 | sigma1 from one field (the records of one field group alone, the constants of the "
+          "plan unchanged; rho with the three-seed log r)\n" + "\n".join(field))
+    return lines + family + field
+
+
+# ------------------------------ Supplementary Table 11 ------------------------------
 CONFIGS8 = (("single", "Same steps"), ("single_x1.2", "Equal GPU time"), ("single_lr1e-3", "1e-3"))
-# the comparisons of Supplementary Table 8b in its order: its label, the comparison of section 7 and the bands shown
+# the comparisons of Supplementary Table 11b in its order: its label, the comparison of section 7 and the bands shown
 TABLE8B = (("WANO, equal GPU time", "split_over_single_x12", (0, 1, 2, 3)),
            ("WANO as deployed, equal GPU time", "wano_over_single_x12", (0, 3)),
            ("Equal windows, Table 1", "table1_equal_over_single", (0, 1, 2, 3)),
@@ -466,8 +607,8 @@ def same_result(a, b) -> bool:
 
 
 def check_left_out8(t) -> int:
-    """The comparisons of section 7 that Supplementary Table 8b leaves out repeat its values: those with the single
-    network at the same steps are the same with either single network, the better-of one network for sigma1 < 0.8
+    """The comparisons of section 7 that Supplementary Table 11b leaves out repeat its values: those with the single
+    network at the same steps are the same with either single network, the better-of single network for sigma1 < 0.8
     gives the better-of column of WANO as deployed, and WANO as deployed equals WANO where sigma1 >= 0.8. Returns the
     number of comparisons left out."""
     left = [k for k, v in t.items() if isinstance(v, dict) and "better_of" in v and k not in {c for _, c, _ in TABLE8B}]
@@ -485,7 +626,7 @@ def check_left_out8(t) -> int:
 
 
 def table8(an, runs, table):
-    """Supplementary Table 8 from section 7 of scripts/analyze.py. Part a, per flow where the cap of the time
+    """Supplementary Table 11 from section 7 of scripts/analyze.py. Part a, per flow where the cap of the time
     bandwidth binds, by sigma1 with the DNS flow last: the uncapped bandwidth and, per configuration, the picks of
     the capped and the uncapped network in units of 1e-3, the test-error ratio uncapped / capped and the better of the
     two networks by the training-Re error. Part b: the pooled ratios by sigma1 band with the capped and with the
@@ -505,8 +646,8 @@ def table8(an, runs, table):
     head = ["Flow", "sigma1", "Uncapped gamma_t"]
     head += [f"{name}, {col}" for _, name in CONFIGS8[:2] for col in ("picks", "uncapped / capped", "better of")]
     head += [f"{CONFIGS8[2][1]}, {col}" for col in ("uncapped / capped", "better of")]
-    show("Supplementary Table 8a | Single network over [0, T] with and without the cap on its time bandwidth (seed 0): "
-         "capped gamma_t = 48, uncapped gamma_t = max(1, 1.5 kappa_t_hat), picks in units of 1e-3", head, rows_a,
+    show("Supplementary Table 11a | Single network over [0, T] with and without the cap on its time bandwidth (seed 0):"
+         " capped gamma_t = 48, uncapped gamma_t = max(1, 1.5 kappa_t_hat), picks in units of 1e-3", head, rows_a,
          right=(1, 2, 3, 4, 6, 7, 9))
     rows_b = []
     for label, key, bands in TABLE8B:
@@ -522,10 +663,10 @@ def table8(an, runs, table):
     rows_b += [["WANO, equal GPU time, DNS flows" if i == 0 and not dns["pooled"]["better_of"] else "",
                 f"{short(c)} (1)", f"{dns[c]['capped']['ratio']:.3f}", f"{dns[c]['better_of']['ratio']:.3f}"]
                for i, c in enumerate(both)]
-    show("Supplementary Table 8b | Pooled ratios to the capped and to the better-of single network by sigma1 band "
+    show("Supplementary Table 11b | Pooled ratios to the capped and to the better-of single network by sigma1 band "
          "(seed 0)", ["Comparison", "Band (n)", "Capped single network", "Better-of single network"], rows_b)
     print(f"   Left out of the table, as the same values appear in it: the {check_left_out8(t)} comparisons of "
-          "section 7 with the single network at the same steps or with the better-of one network for sigma1 < 0.8, "
+          "section 7 with the single network at the same steps or with the better-of single network for sigma1 < 0.8, "
           "and WANO as deployed at sigma1 >= 0.8")
     only = [short(c) for c in DNS_FLOWS if c in dns.get("pending", [])]
     if only:
@@ -533,14 +674,15 @@ def table8(an, runs, table):
     return rows_a, rows_b
 
 
-# ------------------------------ Supplementary Note 6 (DNS) and Tables 10 and 11 ------------------------------
-BAND10 = (("sigma1 < 0.8", "sigma1 < 0.8, where WANO trains one network"), ("0.8 <= sigma1 < 1.2", "0.8 <= sigma1 < 1.2"),
-          ("sigma1 >= 1.2", "sigma1 >= 1.2"), ("all", "All 15 DNS flows"))
+# ------------------------------ Supplementary Note 6 (DNS) and Tables 9 and 10 ------------------------------
+BAND10 = (("sigma1 < 0.8", "sigma1 < 0.8, where WANO trains a single network"),
+          ("0.8 <= sigma1 < 1.2", "0.8 <= sigma1 < 1.2"), ("sigma1 >= 1.2", "sigma1 >= 1.2"),
+          ("all", "All 15 DNS flows"))
 FIELD_GROUPS = ("velocity", "p", "th")
 
 
 def fmt_p11(p) -> str:
-    """The Wilcoxon P of Supplementary Tables 10 and 11: 1.00 from 0.995, 0.125 (the least P of four flows) as it is,
+    """The Wilcoxon P of Supplementary Tables 9 and 10: 1.00 from 0.995, 0.125 (the least P of four flows) as it is,
     two decimals from 0.1, two significant digits from 0.01, one from 0.001 and one times a power of ten below."""
     if p >= 0.995:
         return "1.00"
@@ -570,7 +712,7 @@ def note6_dns(an, runs, b):
     lines = []
     for key, text in BAND10[:3]:
         r = d["split_over_single_x12"][key]
-        lines.append(f"   {text:43s} (n = {r['n']}) pooled r per seed " + ", ".join(f"{x:.3f}" for x in r["per_seed"])
+        lines.append(f"   {text:48s} (n = {r['n']}) pooled r per seed " + ", ".join(f"{x:.3f}" for x in r["per_seed"])
                      + "; W/T/L per seed " + ", ".join("/".join(map(str, w)) for w in r["wtl_per_seed"]))
     names = {1: "win", 0: "tie", -1: "loss"}
     for c, row in d["per_flow"].items():
@@ -584,7 +726,7 @@ def note6_dns(an, runs, b):
 
 
 def table10(an, runs, b):
-    """Supplementary Table 10: per DNS flow by sigma1 band, sigma1, N, r per seed and over the three seeds, r per field
+    """Supplementary Table 9: per DNS flow by sigma1 band, sigma1, N, r per seed and over the three seeds, r per field
     group, WANO as deployed / single network at equal GPU time and the split chain (picked rate) / equal windows
     (1e-3), all over the three seeds; per band the pooled values (pooled_seeds, two-level bootstrap with the band's
     seed) and over all 15 flows."""
@@ -607,11 +749,11 @@ def table10(an, runs, b):
                      f"{r['ratio']:.3f} [{r['ci'][0]:.2f}, {r['ci'][1]:.2f}]"]
                     + [f"{d['split_over_single_x12_' + g][key]['ratio']:.3f}" for g in FIELD_GROUPS]
                     + [f"{w['ratio']:.3f}", f"{e['ratio']:.3f}"])
-    show("Supplementary Table 10 | Results of the 15 DNS flows by sigma1 band (three seeds; r: split chain / single "
+    show("Supplementary Table 9 | Results of the 15 DNS flows by sigma1 band (three seeds; r: split chain / single "
          "network at equal GPU time)", ["Band", "Flow", "sigma1", "N", "r per seed", "r, three seeds", "r, velocity",
                                         "r, pressure", "r, theta", "WANO as deployed / single network",
                                         "Split chain / equal windows"], rows, right=(2, 3))
-    lines = [f"   sigma1 < 0.8: split chain / the one network WANO trains {fmt_res(d['split_over_one_network'])} "
+    lines = [f"   sigma1 < 0.8: split chain / WANO's single network {fmt_res(d['split_over_one_network'])} "
              f"(n = {d['split_over_one_network']['n']})",
              f"   WANO as deployed / single network at equal GPU time: sigma1 < 0.8 "
              f"{fmt_res(d['wano_over_single_x12']['sigma1 < 0.8'])}; all 15 {fmt_res(d['wano_over_single_x12']['all'])}",
@@ -622,7 +764,7 @@ def table10(an, runs, b):
 
 
 def table11(an, runs, b):
-    """Supplementary Table 11: per sigma1 band and over all flows, the pooled ratio of the split chain to the single
+    """Supplementary Table 10: per sigma1 band and over all flows, the pooled ratio of the split chain to the single
     network at equal GPU time with its two-level bootstrap interval, W/T/L and the Wilcoxon P, for the 29 benchmark
     flows, the 15 DNS flows and all 44 flows (the bootstrap draws the flows in the order of wano/keys.py, the
     benchmark flows first); and WANO as deployed against the same single network."""
@@ -640,8 +782,8 @@ def table11(an, runs, b):
     for key, label in (("sigma1 < 0.8", "WANO as deployed, sigma1 < 0.8"), ("all", "WANO as deployed, all flows")):
         rs = [b[g]["wano_over_single_x12"][key] for g in groups]
         rows.append([f"{label} ({', '.join(str(r['n']) for r in rs)})"] + [cell(r) for r in rs])
-    show("Supplementary Table 11 | Error ratio of the split chain to the single network by sigma1 band in the "
-         "benchmark flows, the DNS flows and all 44 flows (three seeds)",
+    show("Supplementary Table 10 | Error ratio of the split chain to the single network at equal GPU time by sigma1 "
+         "band in the benchmark flows, the DNS flows, and all 44 flows (three seeds)",
          ["sigma1 band (n: benchmark, DNS, all)", "29 benchmark flows", "15 DNS flows", "All 44 flows"], rows)
     holm = [", ".join(fmt_p11(b[g]["split_over_single_x12"][k]["wilcoxon_p_holm"]) for k in
                       ("sigma1 < 0.8", "0.8 <= sigma1 < 1.2", "sigma1 >= 1.2")) for g in groups]
@@ -669,9 +811,9 @@ def main():
     note6()
     b = dns_tables(an, runs)
     note6_dns(an, runs, b)
-    table8(an, runs, table)
-    table10(an, runs, b)
-    table11(an, runs, b)
+    table10(an, runs, b)        # Supplementary Table 9
+    table11(an, runs, b)        # Supplementary Table 10
+    table8(an, runs, table)     # Supplementary Tables 11a and 11b
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 """Print the plan of each flow, made before any training from the training sensors: sigma1, the window count N,
-whether WANO trains one network (sigma1 < 0.8), and WANO's cuts.
+whether WANO trains a single network (sigma1 < 0.8), and WANO's cuts.
 
     python scripts/plan.py                                  # the 29 benchmark flows (and the 15 DNS flows if present)
     python scripts/plan.py --flow I5_pulsed_lattice_switching_2d --equal
@@ -63,16 +63,17 @@ def main(argv=None):
                              mp_context=multiprocessing.get_context("spawn")) as pool:
         plans = dict(zip(keys, pool.map(plan_one, keys)))
     paper = json.loads((REPO / "data" / "paper_plans.json").read_text())["flows"] if a.check else {}
-    print(f"{'flow':8s} {'sigma1':>7s} {'N':>3s}  {'decision':12s} {'data s':>7s} {'plan ms':>8s}  cuts of the chain")
+    print(f"{'flow':8s} {'sigma1':>7s} {'N':>3s}  {'decision':14s} {'data s':>7s} {'plan ms':>8s}  "
+          "cuts of the split chain")
     bad = []
     for k, p in plans.items():
-        decision = "one network" if p["one_network"] else f"{p['N']} windows"
+        decision = "single network" if p["one_network"] else f"{p['N']} windows"
         ms = 1000 * (p["timing"]["sigma1_s"] + p["timing"]["cuts_s"])
         cuts = " ".join(f"{e:.3g}" for e in p["edges"])
-        print(f"{short(k):8s} {p['sigma1']:7.3f} {p['N']:3d}  {decision:12s} {p['timing']['sensor_data_s']:7.2f} "
+        print(f"{short(k):8s} {p['sigma1']:7.3f} {p['N']:3d}  {decision:14s} {p['timing']['sensor_data_s']:7.2f} "
               f"{ms:8.1f}  {cuts}")
         if a.equal:
-            print(f"{'':42s}equal: " + " ".join(f"{e:.3g}" for e in p["equal_edges"]))
+            print(f"{'':44s}equal: " + " ".join(f"{e:.3g}" for e in p["equal_edges"]))
         if a.check and k in paper:
             ref = paper[k]
             same = (p["N"] == ref["N"] and abs(p["sigma1"] - ref["sigma1"]) <= 1e-9 * ref["sigma1"]

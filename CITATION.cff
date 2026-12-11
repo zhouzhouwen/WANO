@@ -4,7 +4,7 @@ title: "WANO: window-adaptive neural operator"
 abstract: >-
   WANO (window-adaptive neural operator) plans the time windows of a physics-informed neural operator from sparse
   sensor records in milliseconds, before training. Its sensor index, σ₁, decides whether to split and into how many
-  windows, and a normalized rate of change, M(t), places equal-load cuts. The repository holds the planner, the window
+  windows, and a rate of change, M(t), places equal-load cuts. The repository holds the planner, the window
   chain and its comparators, the 29 benchmark flows, the 15 DNS flows with their solver, the interactive walkthrough
   of the paper with a worked example for every flow, and the scripts that rebuild the paper's statistics, tables and
   figures.

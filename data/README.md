@@ -3,9 +3,9 @@
 | Path | Content |
 |---|---|
 | `scales/<flow>.json` | Per-flow scales of the 29 benchmark flows and the 15 DNS flows: field RMS, residual normalizers, Fourier bandwidths, and the field energy and rate-of-change monitor at the training Re on 241 times. `wano/scales.py` computes them for a closed-form flow, `dns/postprocess.py` for a DNS flow. |
-| `paper_plans.json` | σ₁, N, the one-network decision, WANO's window edges and the equal-window edges of the 29 benchmark flows and the 15 DNS flows, as stored by the paper's training runs. `scripts/plan.py --check` and `tests/test_planner.py` compare the planner with it. |
+| `paper_plans.json` | σ₁, N, the single-network decision, WANO's window edges and the equal-window edges of the 29 benchmark flows and the 15 DNS flows, as stored by the paper's training runs. `scripts/plan.py --check` and `tests/test_planner.py` compare the planner with it. |
 | `paper_errors.csv` | The errors of the paper's 1039 training runs (`scripts/paper_runs.csv`), one row per run and Reynolds number. |
-| `sensor_robustness_draws.csv.gz` | Every draw of the sensor-robustness study of Supplementary Note 11 (29 benchmark flows; noise, fewer sensors, clustered and near-wall sensors): per test, flow and draw, sigma1, N and the cuts. `scripts/paper/sensor_robustness.py` recomputes it from the closed forms and prints Supplementary Table 9 from it. |
+| `sensor_robustness_draws.csv.gz` | Every draw of the sensor-robustness study of Supplementary Note 7 (29 benchmark flows; noise, fewer sensors, clustered and near-wall sensors): per test, flow and draw, sigma1, N and the cuts. `scripts/paper/sensor_robustness.py` recomputes it from the closed forms and prints Supplementary Table 6 from it. |
 | `dns/` | The DNS data, archived at https://doi.org/10.5281/zenodo.25051233 and not kept in git (see below). |
 
 `paper_errors.csv` has the columns flow, label (`wano_noguard` for the split chain, `single`, `single_x1.2`, `equal`,

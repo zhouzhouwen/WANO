@@ -1,4 +1,4 @@
-"""Supplementary Table 9 (Supplementary Note 11): the plan of the 29 benchmark flows recomputed from perturbed records
+"""Supplementary Table 6 (Supplementary Note 7): the plan of the 29 benchmark flows recomputed from perturbed records
 of the training sensors, with the code of the plan unchanged and no network retrained.
 
     python scripts/paper/sensor_robustness.py --procs 4          # every draw from the closed forms (about 10 min)
@@ -21,12 +21,13 @@ Tests (draws, seeds numpy.random.SeedSequence([20261207, code, flow index in wan
                O4, O5) and, as a variant, also in S1 and S6 with their impermeable planes y = +-1 (one draw)
 Each draw gives sigma1, N and the cuts (wano.sigma.sigma1, window_count, wano.partition.planned_edges).
 
-Table 9, per test: the flows it perturbs and the draws; rho, the Spearman correlation of sigma1 with the three-seed log r
+Table 6, per test: the flows it perturbs and the draws; rho, the Spearman correlation of sigma1 with the three-seed log r
 (split chain / single network at equal GPU time, data/paper_errors.csv) over the 29 flows, the unperturbed flows keeping
 their sigma1, as the median over the draws with the central 95% (numpy percentiles); over the draws of the perturbed
-flows the shares that keep the plan's decision (sigma1 < 0.8 or not), band (< 0.8, 0.8-1.2, >= 1.2), N, and N within
-one window; the shift of each interior cut from the plan's cut in units of T/N, over the draws that keep N, as median /
-95th percentile; and the (up to four) flows whose band changed most often with their share of the draws.
+flows the shares that keep the plan's decision (sigma1 < 0.8 or not), band (sigma1 < 0.8, 0.8 <= sigma1 < 1.2,
+sigma1 >= 1.2), N, and N within one window; the shift of each interior cut from the plan's cut in units of T/N, over
+the draws that keep N, as median / 95th percentile; and the (up to four) flows whose band changed most often with
+their share of the draws.
 
 The closed forms are evaluated with one thread (WANO_EXACT_THREADS=1) and numpy with one BLAS thread, as for the shipped
 draws (data/sensor_robustness_draws.csv.gz), which the script then reproduces bit for bit. --draws prints the table
@@ -89,7 +90,7 @@ WALLS = {
 }
 WALLS_VARIANT = {"S1_shear_echo_2d": [(1, -1.0), (1, 1.0)], "S6_couette_filaments": [(1, -1.0), (1, 1.0)]}
 SG = dict(window_length=21, polyorder=2, deriv=1, mode="interp")
-# the rows of Supplementary Table 9: (row, label, test, flows the row perturbs: None = every flow the test ran)
+# the rows of Supplementary Table 6: (row, label, test, flows the row perturbs: None = every flow the test ran)
 ROWS = (("plan", "None (the plan)", None, None),
         ("sg0", "Savitzky-Golay derivative, no noise", "sg0", None),
         ("noise01", "Noise 1%", "noise01", None), ("noise05", "Noise 5%", "noise05", None),
@@ -305,7 +306,7 @@ def read_draws(path: Path):
         return [(t, fl, int(d), s, int(n), c) for t, fl, d, s, n, c in r]
 
 
-# ------------------------------------------------ Supplementary Table 9 ------------------------------------------------
+# ------------------------------------------------ Supplementary Table 6 ------------------------------------------------
 def three_seed_log_r():
     """The three-seed log r of the 29 flows (scripts/analyze.py, section 5), in the order of wano.keys.FLOWS."""
     import importlib.util
@@ -325,7 +326,7 @@ def band(s1):
 
 
 def table9(rows, log_r=None):
-    """The rows of Supplementary Table 9 from the draws (dict per row and its printed cells)."""
+    """The rows of Supplementary Table 6 from the draws (dict per row and its printed cells)."""
     from scipy.stats import spearmanr
     plans = json.loads((REPO / "data" / "paper_plans.json").read_text())["flows"]
     log_r = three_seed_log_r() if log_r is None else log_r
@@ -378,7 +379,7 @@ def print_table(table):
             "N within one (%)", "Cut shift (T/N)", "Band changes (share of draws)"]
     rows = [head] + [r["cells"] for r in table]
     width = [max(len(r[i]) for r in rows) for i in range(len(head))]
-    print("\nSupplementary Table 9 | The plan under sensor noise, fewer sensors, and other sensor placements")
+    print("\nSupplementary Table 6 | The plan under sensor noise, fewer sensors, and other sensor placements")
     for r in rows:
         print("  ".join(c.ljust(w) for c, w in zip(r, width)).rstrip())
 
@@ -402,7 +403,7 @@ def main(argv=None):
         if a.write_draws:
             write_draws(rows, a.write_draws)
             print(f"wrote {a.write_draws}")
-    table = table9(rows)
+    table = table9(rows)        # the rows of Supplementary Table 6
     print_table(table)
     return rows, table
 

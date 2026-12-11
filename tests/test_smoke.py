@@ -1,6 +1,6 @@
-"""A 20-step CPU run of every method on one small flow (S1, sigma1 0.11, N = 4: 4 windows of 5 steps, or one network
-of 20 steps; the single network also without the time cap, which binds in S1), evaluated on a reduced evaluation set;
-rebuilding a run from its folder; the command-line scripts."""
+"""A 20-step CPU run of every method on one small flow (S1, sigma1 0.11, N = 4: 4 windows of 5 steps, or a single
+network of 20 steps, 24 at equal GPU time; the single network also without the time cap, which binds in S1),
+evaluated on a reduced evaluation set; rebuilding a run from its folder; the command-line scripts."""
 from __future__ import annotations
 
 import csv

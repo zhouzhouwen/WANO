@@ -4,7 +4,7 @@
   a  six tiles, one flow per family and one DNS flow. Each tile names the flow and its family, gives its sensor index
      sigma1 and its plan (N windows or a single network), shows the flow at one instant (closed-form fields at one
      training Re, for DNS2 a snapshot of the simulation at the middle test Re) and, under the render, the sensed rate
-     of change M(t)/<M> over [0, T] with WANO's windows (or the bar of the single network) and the instant shown
+     of change M(t)/<M> over [0, T] with WANO's windows (or the bar of WANO's single network) and the instant shown
      (a dot on the record with a dotted line through the strip; where the record rises above the dot right beside
      the instant, the line runs from the baseline to the dot only, so that it never doubles a peak).
        P5    periodic or pulsating   box: pressure about its box mean on the far faces, streamlines (a fast ring
@@ -21,11 +21,11 @@
      maps), so the three colour bars of the key run from -max to max (speed: 0 to max).
   b  sigma1 of the 29 benchmark flows and the 15 DNS flows by family (logarithmic axis): open markers where WANO
      trains a single network (sigma1 < 0.8), bold ids for 3D flows, the number of flows per row. The three sigma1
-     bands are tinted (grey below 0.8, white from 0.8, lavender from 1.2) and 0.8 and 1.2 are ticked. No threshold
-     line crosses the rows, where it would run through ids. Markers that would hide each other move apart
-     vertically. Filled markers carry a thin white edge, so two that touch on a row stay two shapes. Every flow keeps
-     its id, on a line above or below its row and within 0.9 mm of its marker sideways (else a thin leader). A DNS
-     flow is named by the number of its id (4 for DNS4). In the DNS row, the markers of the two clusters of three
+     bands are tinted (gray: sigma1 < 0.8, white: 0.8 <= sigma1 < 1.2, lavender: sigma1 >= 1.2) and 0.8 and 1.2 are
+     ticked. No threshold line crosses the rows, where it would run through ids. Markers that would hide each other
+     move apart vertically. Filled markers carry a thin white edge, so two that touch on a row stay two shapes. Every
+     flow keeps its id, on a line above or below its row and within 0.9 mm of its marker sideways (else a thin leader).
+     A DNS flow is named by the number of its id (4 for DNS4). In the DNS row, the markers of the two clusters of three
      and more that would hide each other take three lanes one marker height apart (DNS_LANE), and the id of a
      marker in the middle lane stands beside it (DNS_SIDE).
 
@@ -208,7 +208,7 @@ def box_outline(ax, flow, n=41):
 
 
 def strip(flow, x0, y0, instants, ylabel):
-    """M(t)/<M> over [0, T] with WANO's windows (or the single network) and the instants of the render."""
+    """M(t)/<M> over [0, T] with WANO's windows (or WANO's single network) and the instants of the render."""
     T = scal(flow, "T")
     mon = rows_of(flow, "monitor")
     t, m = mon.t.to_numpy(float), mon.value.to_numpy(float)

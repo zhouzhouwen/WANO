@@ -131,7 +131,7 @@ def load_flows():
 
 
 def horizon(T: float) -> str:
-    """The horizon as Supplementary Table 7 prints it: an integer as such, else two decimals, or one where the second
+    """The horizon as Supplementary Table 8a prints it: an integer as such, else two decimals, or one where the second
     is a zero of an exact tenth (49.6)."""
     if abs(T - round(T)) < 1e-9:
         return f"{T:.0f}"

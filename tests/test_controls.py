@@ -248,7 +248,7 @@ def test_control_values(paper):
                                                                     1.026, 0.873, 1.005, 1.073, 1.004, 0.807, 0.858,
                                                                     0.593]
     assert round(r["pooled"]["ratio"], 3) == 0.943 and r["pooled"]["wtl"] == [8, 2, 5]
-    # Supplementary Tables 10 and 11: r and WANO as deployed by sigma1 band
+    # Supplementary Tables 9 and 10: r and WANO as deployed by sigma1 band
     b = n["dns"]["bands"]
 
     def cell(x):
@@ -330,7 +330,7 @@ def test_time_cap_on_synthetic_runs(synthetic, base):
             assert q["uncapped_over_capped"] == pytest.approx(f, rel=1e-12)
             assert q["lr_uncapped"] == q["lr_capped"]
             assert q["bracket"] == (None if k == "single_lr1e-3" else "closed")
-    # WANO as deployed keeps its capped one network (sigma1 < 0.8), so against the better-of baseline it moves like
+    # WANO as deployed trains the capped single network (sigma1 < 0.8), so against the better-of baseline it moves like
     # the split chain: by 1 / 0.8 in the flows where the uncapped network is better, P1 among them
     for key in ("split_over_single_x12", "split_over_single", "wano_over_single_x12", "wano_over_single",
                 "table1_split_over_single", "table1_equal_over_single"):
@@ -344,7 +344,7 @@ def test_time_cap_on_synthetic_runs(synthetic, base):
     low = tc["wano_over_single"]["better_of"]["sigma1 < 0.8"]["per_flow"]
     assert low["P1_womersley_heat"] == pytest.approx(1.25, rel=1e-12)
     assert all(v == 1.0 for c, v in low.items() if c != "P1_womersley_heat")
-    # WANO with the better-of one network: there its one network is the better-of single network itself
+    # WANO with the better-of single network: there WANO's single network is the better-of single network itself
     for key in ("wano_better_one_over_single", "wano_better_one_over_single_x12"):
         assert tc[key]["capped"] is None and tc[key]["pending"] == []
     low = tc["wano_better_one_over_single"]["better_of"]["sigma1 < 0.8"]

@@ -404,7 +404,8 @@ def auc(pos, neg) -> float:
 
 
 def best_threshold(x, win):
-    """Maximum-accuracy threshold on x (predict a win iff x >= theta); the middle of tied cut positions."""
+    """Maximum-accuracy threshold on x (predict a win iff x >= theta), midway between neighboring sorted values (or
+    -inf, inf beyond the ends); where several cuts tie, the middle one, or the lower of the two middle ones."""
     o = np.argsort(x); xs = x[o]; w = win[o].astype(int); n = x.size
     cw = np.concatenate([[0], np.cumsum(w)])
     k = np.arange(n + 1)

@@ -154,8 +154,8 @@ def test_error_table_round_trip(tmp_path):
 
 def test_analyze_reproduces_the_paper(tmp_path):
     """analyze.py on the errors of the paper's 1039 runs: Table 1 at seed 0 and, as --table1-csv, its source-data table
-    over three seeds (byte for byte), equal GPU
-    time, the one-network rule, the three seeds with the bootstrap intervals of every band and the sigma1 relation (with
+    over three seeds (byte for byte), equal GPU time,
+    the single-network rule, the three seeds with the bootstrap intervals of every band and the sigma1 relation (with
     the t-approximation P of rho and its range with each flow left out in turn), the Holm-adjusted P, the DNS ratios
     and the learning-rate picks of scripts/paper_runs.csv."""
     out = tmp_path / "paper_numbers.json"

@@ -450,10 +450,10 @@ def fig_label(fig, letter: str, x: float, y: float):
 
 
 def shade_bands(ax, xmin: float, xmax: float, labels: bool = False, y_text: float = 0.97, va: str = "top"):
-    """Background tints for the sigma1 bands on an axis whose x is sigma1: grey below 0.8 (WANO trains a single
-    network), lavender from 1.2. With labels, "single network" is centred in the grey band and "split" starts at the
-    0.8 edge (WANO splits whenever sigma1 >= 0.8). y_text is in axes fraction, with va="bottom" and y_text >= 1 for
-    labels above the plot area."""
+    """Background tints for the sigma1 bands on an axis whose x is sigma1: gray for sigma1 < 0.8 (WANO trains a single
+    network), lavender for sigma1 >= 1.2. With labels, "single network" is centered in the gray band and "split" starts
+    at the 0.8 edge (WANO splits whenever sigma1 >= 0.8). y_text is in axes fraction, with va="bottom" and y_text >= 1
+    for labels above the plot area."""
     lo, hi = BAND_EDGES
     ax.axvspan(xmin, lo, color=BAND_ONE_NET, lw=0, zorder=0)
     ax.axvspan(hi, xmax, color=BAND_SPLIT, lw=0, zorder=0)

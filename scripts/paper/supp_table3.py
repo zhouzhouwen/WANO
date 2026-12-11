@@ -123,9 +123,9 @@ def table3b(an, runs):
             name = (f"All {kind.lower() if kind == 'Benchmark' else kind} flows ({len(fl)})" if band == "all"
                     else f"{kind}, {band} ({len(fl)})")
             rows.append([name, ""] + [fmt_sig(100 * v) for v in vals])
-    T.show("Supplementary Table 3b | Test errors per flow of the single network and the split chain (three seeds; "
-           "errors in %)", ["Flow", "sigma1"] + [f"{m}, {t}" for m in ("Single network", "Split chain")
-                                                for _, t in FIELDS], rows, right=tuple(range(1, 8)))
+    T.show("Supplementary Table 3b | Test errors per flow of the single network at equal GPU time and the split chain "
+           "(three seeds; errors in %)", ["Flow", "sigma1"] + [f"{m}, {t}" for m in ("Single network", "Split chain")
+                                                              for _, t in FIELDS], rows, right=tuple(range(1, 8)))
     return per, groups
 
 

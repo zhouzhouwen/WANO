@@ -2,7 +2,7 @@
 
 Every figure script (Figs. 1-9, Supplementary Figs. 1-9) runs without a display and writes its PDF and its 800 dpi
 PNG, the main figures into the figure folder and the Supplementary Figures into its folder si. Fig. 9 is also drawn in
-each of the four formats. scripts/paper/supp_tables.py rebuilds Supplementary Tables 1 to 5, 8, 10 and 11 and the
+each of the four formats. scripts/paper/supp_tables.py rebuilds Supplementary Tables 1 to 5 and 9 to 11 and the
 statistics of Supplementary Notes 1, 4 and 6.
 
 The numbers of the source data equal those recomputed from data/paper_errors.csv with scripts/analyze.py: the error
@@ -151,15 +151,17 @@ def test_supp_tables():
     for head in ("Supplementary Table 1 |", "Supplementary Note 1 |", "Supplementary Table 2 |",
                  "Supplementary Table 3a |", "Supplementary Table 3b |", "Supplementary Table 3c |",
                  "Supplementary Table 3 |", "Supplementary Table 4 |", "Supplementary Note 4 |",
-                 "Supplementary Table 5 |", "Supplementary Note 6 |", "Supplementary Note 6, the DNS flows |",
-                 "Supplementary Table 8a |", "Supplementary Table 8b |", "Supplementary Table 10 |",
-                 "Supplementary Table 11 |"):
+                 "Supplementary Table 5 |", "Supplementary Note 6 | sigma1 and the gain from splitting",
+                 "Supplementary Note 6 | leave one family out", "Supplementary Note 6 | sigma1 from one field",
+                 "Supplementary Note 6, the DNS flows |", "Supplementary Table 9 |", "Supplementary Table 10 |",
+                 "Supplementary Table 11a |", "Supplementary Table 11b |"):
         assert out.count(head) == 1, head
+    assert out.count("Supplementary Note 6 |") == 3
     block = {m.group(1): m.group(2).splitlines() for m in
              re.finditer(r"\nSupplementary (\w+ \w+) \|[^\n]*\n(.*?)(?=\n\n|\Z)", out, flags=re.S)}
     assert [len(block[k]) for k in ("Table 1", "Table 2", "Table 3b", "Table 3c", "Table 3", "Table 4", "Table 5",
-                                    "Table 8a", "Table 10", "Table 11")] == \
-        [30, 30, 53, 19, 25, 15, 36, 18, 23, 8]   # with the heading row; Tables 5, 10 and 11 with the lines after them
+                                    "Table 9", "Table 10", "Table 11a")] == \
+        [30, 30, 53, 19, 25, 15, 36, 23, 8, 18]   # with the heading row; Tables 5, 9 and 10 with the lines after them
     lines = [" ".join(ln.split()) for ln in out.splitlines()]
     for line in (
             # Supplementary Table 1 and Note 1
@@ -205,31 +207,41 @@ def test_supp_tables():
             "Equal windows / width 512 (seed 0, learning rate 1e-3, same steps, 29 flows): Spearman rho with sigma1 "
             "= -0.64, P = 2.6 × 10^-4 (permutation test)",
             "sigma1 < 0.8 pooled 0.56 [0.46, 0.67], 8/0/0, P = 0.008 (Holm 0.023) (n = 8)",
-            # Supplementary Table 8a (flows by sigma1, the DNS flow last) and 8b
-            "T1 1.72 112.1 1 / 1 1.715 Capped 1 / 1 1.690 Capped 1.715 Capped",
-            "DNS1 0.92 55.8 1 / 1 2.247 Uncapped",
-            "WANO, equal GPU time sigma1 < 0.8 (8) 1.653 [1.38, 2.05], 0/0/8, P = 0.008 1.658 [1.38, 2.06], 0/0/8, "
-            "P = 0.008",
-            "sigma1 >= 1.2 (13) 0.463 [0.34, 0.62], 13/0/0, P = 2 × 10^-4 0.463 [0.34, 0.62], 13/0/0, P = 2 × 10^-4",
-            "DNS5 0.51 113.1", "DNS9 0.62 98.5",
-            "WANO, equal GPU time, DNS flows DNS1 (1) 0.837 0.372",
-            "DNS flows where only the capped single network was trained (no better-of value): DNS5, DNS6, DNS7, DNS8, "
-            "DNS9",
+            # Supplementary Note 6, the threshold learned on four families and sigma1 from one field (records rebuilt
+            # from the closed forms; the velocity of S6 never changes and gives no sigma1)
+            "threshold with the family held out: P 0.996, I 1.158, T 1.158, S 0.854, O 1.185",
+            "right signs of the gain: 8 of 8 at sigma1 < 0.8, 0 of 8 at 0.8 <= sigma1 < 1.2, 13 of 13 at "
+            "sigma1 >= 1.2",
+            "0.8 <= sigma1 < 1.2: the split chain won in I4, I5, O1, O2 and lost in P3, P4, S4, S5",
+            "cuts with as many right signs on the four families: P held out 0.854, 0.996, 1.158; S held out 0.854, "
+            "1.141",
+            "with any of these cuts: right signs 21 of 21 outside 0.8 <= sigma1 < 1.2, 0 to 3 of 8 inside",
+            "velocity n = 28 rho = -0.71 all fields on the same flows -0.91 decision changed in 5 flows (I3, I7, S2, "
+            "S3, S4), against the measured gain in 4 (I3, I7, S2, S3)",
+            "pressure n = 24 rho = -0.78 all fields on the same flows -0.89 decision changed in 2 flows (P1, P2), "
+            "against the measured gain in 2 (P1, P2)",
+            "temperature n = 29 rho = -0.72 all fields on the same flows -0.90 decision changed in 5 flows (P1, P2, "
+            "S1, S2, S3), against the measured gain in 5 (P1, P2, S1, S2, S3)",
+            "no sigma1: the velocity of S6 (steady); the pressure of P4, I2, S1, S6, O4 (zero)",
+            "all three fields: 12 changed decisions, 11 against the measured gain: 10 split P1, P2, I3, S1, S2, S3, "
+            "where the split chain lost, and 1 trained a single network in I7, where it won",
+            "not against the measured gain: S4, velocity alone sigma1 = 0.58, a single network where the split chain "
+            "lost (r = 1.30)",
             # Supplementary Tables 3b and 3c, DNS rows (three seeds)
             "DNS15 1.52 0.00171 0.141 0.000621 0.204", "All DNS flows (15) 0.886 13.8 5.79 0.994 13.1 6.13",
             "DNS8 0.62 1 5.10 47.4 24.9 5.28 46.9 25.3", "All DNS flows (15) 0.805 13.9 5.46 0.790 13.7 5.27",
             # Supplementary Note 6, the DNS flows
-            "sigma1 < 0.8, where WANO trains one network (n = 6) pooled r per seed 1.337, 1.329, 1.269; W/T/L per seed "
-            "0/0/6, 0/0/6, 0/0/6",
+            "sigma1 < 0.8, where WANO trains a single network (n = 6) pooled r per seed 1.337, 1.329, 1.269; W/T/L "
+            "per seed 0/0/6, 0/0/6, 0/0/6",
             "DNS10 (sigma1 0.90): r per seed 0.926, 1.037, 0.646 (win, loss, win)",
             "DNS14 (sigma1 1.50): r per seed 0.903, 1.007, 0.830 (win, tie, win)",
-            # Supplementary Tables 10 and 11
-            "sigma1 < 0.8, where WANO trains one network DNS4 0.17 4 1.240/1.580/1.080 1.284 2.760 0.768 0.999 1.033 "
-            "1.126",
+            # Supplementary Tables 9 and 10
+            "sigma1 < 0.8, where WANO trains a single network DNS4 0.17 4 1.240/1.580/1.080 1.284 2.760 0.768 0.999 "
+            "1.033 1.126",
             "DNS15 1.52 15 0.637/0.869/0.683 0.723 0.362 1.444 0.723 0.593",
             "Pooled 1.337/1.329/1.269 1.311 [1.15, 1.52] 1.789 0.875 1.441 1.047 0.965",
             "All 15 DNS flows Pooled 1.060/1.061/1.007 1.042 [0.88, 1.23] 1.121 0.946 1.059 0.951 0.943",
-            "sigma1 < 0.8: split chain / the one network WANO trains 1.25 [1.11, 1.42], 0/1/5, P = 0.031 (n = 6)",
+            "sigma1 < 0.8: split chain / WANO's single network 1.25 [1.11, 1.42], 0/1/5, P = 0.031 (n = 6)",
             "split chain / equal windows at 1e-3: the 9 flows that WANO splits 0.93 [0.83, 1.01], 5/2/2, P = 0.30; "
             "all 15 0.94 [0.88, 1.01], 8/2/5, P = 0.14",
             "sigma1 < 0.8 (8, 6, 14) 1.62 [1.35, 2.00], 0/0/8, P = 0.008 1.31 [1.15, 1.52], 0/0/6, P = 0.031 "
@@ -239,9 +251,19 @@ def test_supp_tables():
             "WANO as deployed, all flows (29, 15, 44) 0.70 [0.56, 0.86], 18/0/11, P = 0.011 0.95 [0.84, 1.09], 8/0/7, "
             "P = 0.39 0.78 [0.67, 0.90], 26/0/18, P = 0.009",
             "Holm-adjusted P over the three bands: benchmark flows 0.016, 0.55, 7 × 10^-4; DNS flows 0.094, 1.00, "
-            "0.25; all 44 flows 2 × 10^-4, 0.54, 5 × 10^-5"):
+            "0.25; all 44 flows 2 × 10^-4, 0.54, 5 × 10^-5",
+            # Supplementary Table 11a (flows by sigma1, the DNS flow last) and 11b
+            "T1 1.72 112.1 1 / 1 1.715 Capped 1 / 1 1.690 Capped 1.715 Capped",
+            "DNS1 0.92 55.8 1 / 1 2.247 Uncapped",
+            "WANO, equal GPU time sigma1 < 0.8 (8) 1.653 [1.38, 2.05], 0/0/8, P = 0.008 1.658 [1.38, 2.06], 0/0/8, "
+            "P = 0.008",
+            "sigma1 >= 1.2 (13) 0.463 [0.34, 0.62], 13/0/0, P = 2 × 10^-4 0.463 [0.34, 0.62], 13/0/0, P = 2 × 10^-4",
+            "DNS5 0.51 113.1", "DNS9 0.62 98.5",
+            "WANO, equal GPU time, DNS flows DNS1 (1) 0.837 0.372",
+            "DNS flows where only the capped single network was trained (no better-of value): DNS5, DNS6, DNS7, DNS8, "
+            "DNS9"):
         assert line in lines, line
-    assert [ln.split()[0] for ln in block["Table 8a"][1:]] == ["S1", "P1", "P2", "I3", "S4", "P4", "S5", "O3", "I7",
+    assert [ln.split()[0] for ln in block["Table 11a"][1:]] == ["S1", "P1", "P2", "I3", "S4", "P4", "S5", "O3", "I7",
                                                                "T1", "P5", "DNS5", "DNS6", "DNS7", "DNS8", "DNS9",
                                                                "DNS1"]
     assert "Left out of the table, as the same values appear in it: the 4 comparisons of section 7" in out
@@ -346,8 +368,8 @@ def test_fig4bc_against_the_error_table(table_runs):
     """Fig4_c: the seed-0 test errors of WANO's split chain and of the single network at equal GPU time, both at their
     picked learning rates, in the 410 test pairs of the 29 benchmark flows. Their geometric means in the band
     sigma1 >= 1.2 are the 3.2% and 7.3% of the paper. Fig4_b: the pooled ratios of the split chain over the single
-    network at equal GPU time in the three sigma1 bands (three seeds, scripts/analyze.py, section 5) and over the
-    single network that WANO trains where sigma1 < 0.8 (three seeds; seed 0 is the reciprocal of section 4, and the
+    network at equal GPU time in the three sigma1 bands (three seeds, scripts/analyze.py, section 5) and over
+    WANO's single network where sigma1 < 0.8 (three seeds; seed 0 is the reciprocal of section 4, and the
     whole entry is recomputed when the error table holds all three seeds), each pooled ratio the geometric mean of the
     pooled ratios of the three seeds, with the values as the figure prints them."""
     an, runs = table_runs
@@ -539,7 +561,7 @@ def test_table1_against_the_error_table(table_runs):
     checked for every run pair that the error table holds (seed 0 is section 2 of scripts/analyze.py), and over the
     seeds; the pooled rows from the per-seed flow ratios with
     wano.statistics.pooled_seeds and the Holm adjustment over the three sigma1 bands; the cells as Table 1 prints
-    them. The column of equal windows over the single network at seed 0 is also the one that Fig. 6d draws."""
+    them. The column of equal windows over the width-192 single network at seed 0 is also the one that Fig. 6d draws."""
     an, runs = table_runs
     t1, _ = an.section_table1(runs)
     t = pd.read_csv(SOURCE / "Table1.csv")

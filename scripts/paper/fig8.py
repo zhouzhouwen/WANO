@@ -1,8 +1,8 @@
 """Fig. 8 - The plan carries over to direct numerical simulations (drawn from source_data/Fig8_{a,b,c,d}).
 
 Rows of a and b and strips of c: one DNS flow per sigma1 band, by ascending sigma1: DNS4 (torque-and-heat pulse,
-sigma1 0.17, where WANO trains one network over [0, T] and the split chain is the comparison), DNS1 (oscillating heat
-source, 0.92) and DNS3 (decaying vortices, 1.72).
+sigma1 0.17, where WANO trains a single network over [0, T] and the split chain is the comparison), DNS1 (oscillating
+heat source, 0.92) and DNS3 (decaying vortices, 1.72).
   a  temperature theta at one instant (t = T/2 in DNS4, the centre of its pulse; t = T/4 in DNS1 and DNS3; printed
      below the reference tile) and Re = 400 (the middle test Re): DNS reference with the 32 training sensors (key on
      the heading line), the split chain and the single network at equal GPU time (seed-0 weights), colour limits
@@ -10,10 +10,10 @@ source, 0.92) and DNS3 (decaying vortices, 1.72).
      seed, in percent.
   b  the plan read from the sensors: M / <M> on the planner grid with a dashed line at 1, and the split chain's windows
      (bars in two alternating shades, every other window shaded in the plot), with sigma1 and N. Below the bars of
-     DNS4: WANO trains one network there.
+     DNS4: WANO trains a single network there.
   c  relative test error (percent) against time, geometric mean over the 15 test pairs (5 test Re x 3 field groups),
-     split chain and single network at seed 0, the split chain's windows as a strip above each plot. The dotted
-     vertical line of each strip marks the instant of a.
+     split chain and single network at equal GPU time, seed 0, the split chain's windows as a strip above each plot.
+     The dotted vertical line of each strip marks the instant of a.
   d  the 15 DNS flows by sigma1 band (rows by ascending sigma1 within a band, the band's decision in its heading):
      error ratio r of the split chain to the single network at equal GPU time, three-seed geometric mean over all test
      pairs (black hexagons, value in the column r), the three seeds (black ticks on the line of their range) and the
@@ -58,7 +58,7 @@ FIELD_MARK = {"velocity": "o", "p": "s", "th": "^"}  # open grey markers of the 
 FIELD_SYMBOL = {"velocity": r"$\mathbf{u}$", "p": r"$p$", "th": r"$\theta$"}
 BANDS = ("<0.8", "0.8-1.2", ">=1.2")
 BAND_SHADE = {"<0.8": BAND_ONE_NET, "0.8-1.2": "#FFFFFF", ">=1.2": BAND_SPLIT}
-BAND_DECISION = {"<0.8": "WANO trains one network", "0.8-1.2": "WANO splits", ">=1.2": "WANO splits"}
+BAND_DECISION = {"<0.8": "WANO trains a single network", "0.8-1.2": "WANO splits", ">=1.2": "WANO splits"}
 GUIDE_GREY = GREYS[3]                               # the lines at M / <M> = 1 (b) and at r = 1 (d)
 FRAME_GREY = "#9AA0A8"
 FIELD_GREY = GREYS[2]                               # markers of the field groups in panel d
@@ -300,9 +300,8 @@ def panel_b(fig, chk):
             time_axis(axb, True)
         else:
             axb.tick_params(axis="x", bottom=False, labelbottom=False)
-        if z["one_network"]:                         # below the bars: what WANO trains in this band
-            text_mm(fig, BX + BW + 2.0, y0 + S + 0.9, rf"$\sigma_1$ < 0.8: WANO trains one network", ha="right",
-                    va="top", color=MUTED)
+        if z["one_network"]:                         # below the bars: what WANO trains in this band (sigma1 < 0.8)
+            text_mm(fig, BX + BW + 2.0, y0 + S + 0.9, "WANO trains a single network", ha="right", va="top", color=MUTED)
     text_mm(fig, BX - 9.2, tile_top(1) + M_H / 2, r"Rate of change $M/\langle M\rangle$", rotation=90, ha="center",
             va="center", fontsize=FS_LABEL)
 

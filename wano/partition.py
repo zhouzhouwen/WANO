@@ -73,5 +73,5 @@ def planned_edges(t, M, N: int, k0: float | None = FIRST_WINDOW_DIVISOR, beta: f
 
 
 def equal_edges(T: float, N: int) -> np.ndarray:
-    """N windows of equal length."""
+    """N equal windows."""
     return np.linspace(0.0, float(T), N + 1)

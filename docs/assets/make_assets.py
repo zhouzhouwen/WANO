@@ -198,7 +198,7 @@ def banner(out: Path):
     ax.set_yticklabels(["0.2", "0.5", "1", "2", "4"])
     ax.set_xlabel(f"sensor index {SIG}", color=MUTED, fontsize=13, labelpad=3)
     ax.set_ylabel(r"error ratio $r$, split ÷ single", color=MUTED, fontsize=13, labelpad=2)
-    ax.text(0.30, 0.975, "one network", transform=ax.get_xaxis_transform(), ha="center", va="top", color=MUTED,
+    ax.text(0.30, 0.975, "single network", transform=ax.get_xaxis_transform(), ha="center", va="top", color=MUTED,
             fontsize=12.5)
     ax.text(2.8, 0.975, "split", transform=ax.get_xaxis_transform(), ha="center", va="top", color=PURPLE_LIGHT,
             fontsize=12.5, weight="bold")
@@ -400,8 +400,8 @@ def refresh_index(banner_png: Path):
     uri = "data:image/png;base64," + base64.b64encode(banner_png.read_bytes()).decode("ascii")
     blocks = {"banner": f'<img class="banner" src="{uri}" width="1280" height="500" alt="WANO, the window-adaptive '
                         'neural operator. Left, the sensor index &#963;1 against the error ratio of the split '
-                        'chain to a single network for the 29 benchmark flows and the 15 DNS flows. Right, the '
-                        'rate of change M(t) of flow I6 with its 12 equal-load windows.">',
+                        'chain to the single network at equal GPU time for the 29 benchmark flows and the 15 DNS '
+                        'flows. Right, the rate of change M(t) of flow I6 with its 12 equal-load windows.">',
               "cuts": cuts_svg()}
     for name, body in blocks.items():
         pat = re.compile(rf"(<!-- generated:{name} -->).*?(<!-- /generated:{name} -->)", re.S)
