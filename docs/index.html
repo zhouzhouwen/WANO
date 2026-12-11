@@ -185,7 +185,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; justify-content: 
     </div>
     <p class="eyebrow">WANO, the window-adaptive neural operator</p>
     <h1><span class="grad">Sparse sensors reveal before training whether time windows help or hurt <span class="nw">physics-informed</span> neural operators</span></h1>
-    <p class="idea">A single physics-informed network degrades over long horizons, and only costly training reveals whether time windows help or hurt. <b>WANO plans them from the sparse sensor records that train the network, in milliseconds and before training:</b> whether to split the horizon, into how many windows, and where to cut.</p>
+    <p class="idea">A single physics-informed network degrades over long horizons, and only costly training reveals whether time windows help or hurt. <b>WANO plans them from sparse sensor records in milliseconds, before training:</b> whether to split the horizon, into how many windows, and where to cut. The plan transferred unchanged to 15 direct numerical simulations and may help digital twins track long transients.</p>
     <div class="cta">
       <a class="btn primary" href="WANO_interactive_walkthrough.html">Open the interactive walkthrough &#8594;</a>
       <a class="btn" href="https://github.com/zhouzhouwen/WANO">Code on GitHub</a>
@@ -318,7 +318,7 @@ python scripts/plan.py --check --flow T5_tg_chirp_sweep \
       </div>
       <div class="card">
         <h3>Explore without installing</h3>
-        <p>The interactive walkthrough computes &#963;<sub>1</sub>, <i>N</i> and the cuts of the 29 benchmark flows and the 15 DNS flows step by step, follows four worked examples from the training sensors to the test errors, and reports the results of the paper. It is one self-contained HTML file that also works offline.</p>
+        <p>The interactive walkthrough computes &#963;<sub>1</sub>, <i>N</i> and the cuts of the 29 benchmark flows and the 15 DNS flows step by step and reports the results of the paper. Every flow has a worked example, chosen in the top bar, that follows its data from the training sensors to the test errors. It is one self-contained HTML file that also works offline.</p>
         <div class="cta" style="justify-content:flex-start;margin:14px 0 0">
           <a class="btn primary" href="WANO_interactive_walkthrough.html">Open the walkthrough &#8594;</a>
           <a class="btn" href="https://github.com/zhouzhouwen/WANO#readme">Read the README</a>

@@ -34,17 +34,20 @@ A single physics-informed network degrades over long horizons, above all where t
 the horizon into time windows can help, but an error made in one window propagates to all later ones, so splitting can
 also raise the error. Only costly training reveals which of the two happens.
 
-WANO plans the windows before training, from the sensor records that already serve as training data. Its sensor index
-σ₁ compares the learning targets of the horizon and of its two halves to decide whether to split and into how many
-windows. A normalized rate of change, M(t), read from the same records, places equal-load boundaries. The plan needs no
-pilot run and no reference solution.
+WANO plans the windows before training, from the sensor records that already serve as training data. Its sensor index,
+σ₁, decides whether to split and into how many windows, and a normalized rate of change, M(t), read from the same
+records, places equal-load cuts. The plan needs no pilot run and no reference solution.
 
 - **It predicts the gain.** Across 29 benchmark flows in two and three dimensions, σ₁ ordered the gain from splitting
   (Spearman ρ = −0.90).
-- **It pays where it splits.** Where σ₁ ≥ 1.2, WANO lowered the error of a single network at equal computing time in
-  all 13 flows, by 55% overall.
+- **It pays where it splits.** Where σ₁ ≥ 1.2, WANO lowered a single network's error at equal computing time in all 13
+  flows, by 55% overall.
 - **It knows when not to split.** Below σ₁ = 0.8, where splitting raised the error 1.6-fold, WANO keeps one network.
-- **It carries over.** The plan carried over unchanged to 15 direct numerical simulations (DNS).
+- **It transfers.** The plan transferred unchanged to 15 direct numerical simulations (DNS): splitting lost below
+  σ₁ = 0.8 and won above 1.2 in every flow.
+
+These results provide a step forward in scientific machine learning for long-horizon simulation and may help
+digital twins track transients.
 
 This repository holds the planner, the window chain and its comparators, the 29 benchmark flows (closed-form
 solutions, 20 in 2D and 9 in 3D), the 15 DNS flows with the solver that produced them, the interactive walkthrough
@@ -546,11 +549,12 @@ its values at the 1e-16 level. σ₁ can move in its last bits, while N and the 
 ## Interactive walkthrough (Supplementary Software 1)
 
 `docs/WANO_interactive_walkthrough.html` is Supplementary Software 1 of the paper. The page computes σ₁, N and the
-cuts of the 29 benchmark flows and the 15 DNS flows step by step, follows four worked examples (I6, T6, I5 and I1)
-from the training sensors to the test errors and reports the results of the paper. Its top bar links the 11 sections
-and switches between the worked examples:
+cuts of the 29 benchmark flows and the 15 DNS flows step by step and reports the results of the paper. Every flow has
+a worked example that follows its data from the training sensors to the test errors. The top bar links the 11
+sections and holds a flow picker, which lists the benchmark flows by family and then DNS1 to DNS15. The page opens
+with I6, and the charts and tables of sections 2 to 6 follow the chosen flow:
 
-1. Overview: the three decisions of the plan, the steps from the sensors to the errors and the four worked examples.
+1. Overview: the three decisions of the plan, the steps from the sensors to the errors and the card of the chosen flow.
 2. Training data: sensors and Reynolds numbers.
 3. σ₁ and the window count N, with three signals to try.
 4. Where to cut: load density and dynamic program, with a calculation card for every flow.

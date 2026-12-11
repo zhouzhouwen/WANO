@@ -127,7 +127,7 @@ sigma1 band (Note 6, from `data/paper_errors.csv`).
 | Supplementary Note | Tables and figures |
 |---|---|
 | 1, The 29 benchmark flows | Supplementary Table 1, Supplementary Figs. 1 and 2 |
-| 2, Training recipe and learning-rate protocol | Supplementary Table 2 |
+| 2, Training recipe and learning rates | Supplementary Table 2 |
 | 3, Errors by field and by Reynolds number | Supplementary Tables 3a to 3c, Supplementary Fig. 3 |
 | 4, Single networks at other budgets and sizes | Supplementary Table 4 |
 | 5, Count coefficient | Supplementary Table 5 |

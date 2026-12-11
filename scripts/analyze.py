@@ -73,7 +73,7 @@ SINGLE_NC, SINGLE12_NC = "single_nocap", "single_x1.2_nocap"        # the single
 NO_CAP = {SINGLE: SINGLE_NC, SINGLE12: SINGLE12_NC}
 MATCHED_FLOWS = ("I5_pulsed_lattice_switching_2d", "I6_abc_switching_3d")
 SCALES_DIR = REPO / "data" / "scales"
-LR_ORDER = (1e-3, 2e-3, 4e-3, 5e-4, 8e-3, 2.5e-4, 1.25e-4, 6.25e-5)   # the order in which the protocol runs the rates
+LR_ORDER = (1e-3, 2e-3, 4e-3, 5e-4, 8e-3, 2.5e-4, 1.25e-4, 6.25e-5)   # the order in which the learning rates are run
 LR_MIN, LR_MAX = min(LR_ORDER), max(LR_ORDER)                       # the ends of the grid (rates a factor 2 apart)
 BANDS = (("sigma1 < 0.8", 0.0, 0.8), ("0.8 <= sigma1 < 1.2", 0.8, 1.2), ("sigma1 >= 1.2", 1.2, math.inf),
          ("all", 0.0, math.inf))
