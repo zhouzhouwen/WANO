@@ -438,7 +438,7 @@ and the 18 figures take about 2.5 minutes on an Intel Core i9-13900K.
 | Supplementary Fig. 1 | Flow I6 through time |
 | Supplementary Fig. 2 | The plans of the 29 benchmark flows |
 | Supplementary Fig. 3 | Test errors of the 29 benchmark flows by field |
-| Supplementary Fig. 4 | Other count coefficients do not lower the error, and the sensor index σ₁ orders the gain better than nine other indicators |
+| Supplementary Fig. 4 | The count coefficient of 10 and the sensor index σ₁ match or outperform their alternatives |
 | Supplementary Fig. 5 | Robustness of the sensor index σ₁ to the sensors and to its constants |
 | Supplementary Fig. 6 | Error ratio through the horizon and error growth, by band of the sensor index σ₁ |
 | Supplementary Fig. 7 | Temperature fields of the 15 direct numerical simulation (DNS) flows |

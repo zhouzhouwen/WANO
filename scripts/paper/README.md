@@ -85,7 +85,7 @@ flows are DNS1 to DNS15. Error ratios are WANO's error over a comparator's, so v
 | Supplementary Fig. 3, Test errors of the 29 benchmark flows by field | `suppfig3.py` | a | `SuppFig3_a.csv` | velocity: errors of the split chain and of the single network at equal GPU time per flow at the interpolation and the extrapolation Re (seed 0) |
 | | | b | `SuppFig3_b.csv` | pressure |
 | | | c | `SuppFig3_c.csv` | temperature |
-| Supplementary Fig. 4, Other count coefficients do not lower the error, and the sensor index sigma1 orders the gain better than nine other indicators | `suppfig4.py` | a | `SuppFig4_a.csv` | the count coefficients c = 5 and 20 against WANO's c = 10, per flow and pooled |
+| Supplementary Fig. 4, The count coefficient of 10 and the sensor index sigma1 match or outperform their alternatives | `suppfig4.py` | a | `SuppFig4_a.csv` | the count coefficients c = 5 and 20 against WANO's c = 10, per flow and pooled |
 | | | b | `SuppFig4_b.csv` | the Spearman rho of log r (seed 0) with sigma1 and with nine other indicators |
 | | | c | `SuppFig4_c.csv` | rho of sigma1 under 2,000 resamples of the training sensors |
 | Supplementary Fig. 5, Robustness of the sensor index sigma1 to the sensors and to its constants | `suppfig5.py` | a | `SuppFig5_a.csv` | sigma1 per flow under 2,000 resamples of the training sensors |
